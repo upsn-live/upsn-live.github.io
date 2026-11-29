@@ -422,7 +422,7 @@ views.crew=()=>{
   const C=S.crew;
   const ppl=a=>'<div class="people">'+(a||[]).map(([n,r])=>'<div class="person"><b>'+esc(n)+'</b><span>'+esc(r)+'</span></div>').join('')+'</div>';
   return '<a class="back" href="#more">&lsaquo; More</a><h1 class="vt">The crew</h1><p class="sub">UPSN is built and run by UPrep students, with faculty and staff supervising every broadcast.</p>'+
-  '<h2 class="st">Founders</h2>'+ppl(C.leads)+'<h2 class="st">On air</h2>'+ppl(C.onair)+'<h2 class="st">Production</h2>'+ppl(C.prod)+'<h2 class="st">Faculty and staff supervisors</h2>'+ppl(C.sup)+
+  '<h2 class="st">Founders</h2>'+ppl(C.leads)+'<h2 class="st">On air</h2>'+ppl(C.onair)+'<h2 class="st">Production</h2>'+ppl(C.prod)+
   '<p style="margin-top:20px"><a class="btn ink" href="#join">Join the crew</a></p>';
 };
 const EMAIL='pumasports@universityprep.org';
@@ -550,7 +550,7 @@ views.update=()=>{
     body='<form class="eg" id="newcodef"><div class="n">Crew code</div><label>New code<input id="newcode" autocomplete="off" autocapitalize="none"></label><button class="btn line small" type="submit">Set code</button><p class="note" style="margin:0">Keeps casual visitors out of the Crew hub. Not real security: never put anything private there.</p></form><p class="note" style="margin:0">Separate names with commas. First names are fine; crew pick their name the first time they open the hub.</p>'+gs.map(g=>{const k=gkey(g),a=(S.assign||{})[k]||{};return '<div class="eg"><div class="n">'+parts(g.date).dow+' '+parts(g.date).md+' &middot; '+esc(team(g.team).short)+' '+vsat(g)+'</div><div class="in2">'+ROLES.map(([r,n])=>'<label>'+n+'<input data-as="'+k+'" data-k="'+r+'" value="'+esc(a[r])+'"></label>').join('')+'</div></div>'}).join('')+
     '<h2 class="st">Resources</h2>'+(S.resources||[]).map((r,i)=>'<div class="eg"><div class="n"><span>'+esc(r[0])+'</span><button class="x" type="button" data-delr="'+i+'">Remove</button></div></div>').join('')+'<div class="eg"><div class="in2"><label>Title<input id="nr-t"></label><label>Link<input id="nr-u" placeholder="https://..."></label></div><label>Note<input id="nr-d"></label><button class="btn line small" type="button" id="nr-add">Add resource</button></div>';
   }else if(edSeg==='crew'){
-    const SEC=[['leads','Founders'],['onair','On air'],['prod','Production'],['sup','Faculty and staff supervisors']];
+    const SEC=[['leads','Founders'],['onair','On air'],['prod','Production']];
     body=SEC.map(([k,n])=>'<h2 class="st">'+n+'</h2>'+(S.crew[k]||[]).map((p,i)=>'<div class="eg"><div class="n"><span>'+esc(p[0])+' &middot; '+esc(p[1])+'</span><button class="x" type="button" data-delc="'+k+':'+i+'">Remove</button></div></div>').join('')+'<div class="eg"><div class="in2"><label>Name<input id="nc-name-'+k+'"></label><label>Role<input id="nc-role-'+k+'"></label></div><button class="btn line small" type="button" data-addc="'+k+'">Add</button></div>').join('');
   }else if(edSeg==='announce'){
     const an=S.announce||{};body='<div class="eg"><div class="n">Home page banner</div><label>Text<input id="an-text" value="'+esc(an.text)+'" placeholder="Senior night Friday, wear pink"></label><label>Second line (optional)<input id="an-sub" value="'+esc(an.sub)+'"></label><label class="ck"><input type="checkbox" id="an-style"'+(an.style==='bftw'?' checked':'')+'> Back for the Winter style</label><label>Link (optional)<input type="url" id="an-url" value="'+esc(an.url)+'" placeholder="https://..."></label><p class="note" style="margin:0">Leave the text empty to hide the banner.</p></div>';

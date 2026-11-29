@@ -414,7 +414,7 @@ views.replays=()=>{
 views.scouting=()=>{
   const eps=(S.episodes||[]).slice().sort((a,b)=>a.date<b.date?1:-1);
   return '<a class="back" href="#more">&lsaquo; More</a><h1 class="vt">The Scouting Report</h1><p class="sub">UPSN\'s weekly preview show. Every Sunday: the week\'s games for every team, what to watch for, and the Play of the Week winner.</p>'+
-  '<div class="grid2"><a class="card" href="'+YT+'/shorts"><h3>Watch on YouTube</h3><div class="big" style="font-size:22px">Shorts</div></a><a class="card" href="'+IG+'"><h3>Watch on Instagram</h3><div class="big" style="font-size:22px">Stories and Reels</div></a></div>'+
+  '<div class="grid2"><a class="card" href="'+YT+'/shorts"><div class="big" style="font-size:20px;white-space:normal">Watch on YouTube</div></a><a class="card" href="'+IG+'"><div class="big" style="font-size:20px;white-space:normal">Watch on Instagram</div></a></div>'+
   '<h2 class="st">Episodes</h2>'+(eps.length?'<div class="list">'+eps.map(e=>'<div class="row"><div class="d"><b>'+parts(e.date).md+'</b><span>'+parts(e.date).dow+'</span></div><div class="g"><span class="opp">'+esc(e.title)+'</span></div><div class="r">'+(safeUrl(e.url)?'<a class="btn line small" href="'+esc(e.url)+'">Watch</a>':'')+'</div></div>').join('')+'</div>':'<div class="list"><div class="empty">Episodes will be listed here each Sunday.</div></div>')+
   '<h2 class="st">Play of the Week</h2><div class="card"><p style="margin:0">Three plays from the week go up as an Instagram story poll. Vote on @upsn_live, and the winner is announced on the next Scouting Report.</p></div>';
 };

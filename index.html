@@ -401,7 +401,7 @@ function teamView(id){
   return html;
 }
 views.more=()=>'<h1 class="vt">More</h1><p class="sub">Everything else UPSN.</p><div class="mlist">'+
-  [['crewhub','Crew hub','Sign in for your games and prep checklists'],['replays','Replays','Past broadcasts by team'],['scouting','Scouting Report','Weekly preview show and Play of the Week'],['crew','Crew','Everyone behind every broadcast'],['join','Join the crew','No experience needed'],['supervise','Supervise a game','For UPrep faculty, staff and parents'],['contact','Contact','Story tips, shoutouts and corrections'],['thanks','Thanks','The people who make UPSN possible'],['about','About','Mission, how to watch, guidelines, FAQ'],['update','Update the site','For the UPSN team']]
+  [['crewhub','Crew hub','Sign in for your games and prep checklists'],['replays','Replays','Past broadcasts by team'],['scouting','Scouting Report','Weekly preview show and Play of the Week'],['crew','Crew','Everyone behind every broadcast'],['join','Join the crew','No experience needed'],['contact','Contact','Story tips, shoutouts and corrections'],['thanks','Thanks','The people who make UPSN possible'],['about','About','Mission, how to watch, guidelines, FAQ'],['update','Update the site','For the UPSN team']]
   .filter(([h])=>h!=='update'||onClaude).map(([h,b,s])=>'<a href="#'+h+'"><span><b>'+b+'</b><span>'+s+'</span></span><em>&rsaquo;</em></a>').join('')+'</div>';
 views.replays=()=>{
   const now=new Date(),past=replayList(now);
@@ -431,7 +431,7 @@ views.join=()=>'<a class="back" href="#more">&lsaquo; More</a><h1 class="vt">Joi
   '<form class="ed" id="joinf"><label>Name<input name="name" required></label><label>Grade<select name="grade"><option>9</option><option>10</option><option>11</option><option>12</option><option>Middle school</option></select></label>'+
   '<fieldset class="eg"><legend class="n" style="padding:0">What do you want to do?</legend>'+['Commentary','Directing','Camera','Spotting and stats','Social media','Graphics and video editing'].map(r=>'<label class="ck"><input type="checkbox" name="role" value="'+r+'"> '+r+'</label>').join('')+'</fieldset>'+
   '<label>Sports you know well<input name="sports" placeholder="Basketball, soccer"></label><label>Anything else<input name="extra"></label><button class="btn sky" type="submit">Write my message</button></form>'+sendBox('joinsend');
-views.supervise=()=>{
+if(onClaude)views.supervise=()=>{
   const now=new Date(),SU=S.supervise||{},open=new Set(SU.open||[]),url=safeUrl(SU.url);
   const games=sorted().filter(g=>g.upsn&&start(g)>now);
   const row=g=>{const t=team(g.team),p=parts(g.date),need=open.has(g.date+'_'+g.team);return '<div class="setrow"><span><b>'+p.dow+' '+p.md+' &middot; '+esc(t.short||t.name)+' '+vsat(g)+'</b><small>'+esc(g.time)+' &middot; Pumadome</small></span>'+(need?'<span class="pill" style="background:var(--win);color:#fff;white-space:nowrap;flex:none">Needs an adult</span>':'<span class="pill" style="background:var(--sunk);color:var(--muted);white-space:nowrap;flex:none">Covered</span>')+'</div>'};

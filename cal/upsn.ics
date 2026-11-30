@@ -1,0 +1,208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UPSN//upsn-live.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UPSN broadcasts
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2026-11-30_bjv_lynnwood@upsn-live.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20261201T000000Z
+DTEND:20261201T020000Z
+SUMMARY:UPrep Boys JV Basketball vs Lynnwood
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/live/HNzaOKijOGU\
+ nGame page: https://upsn-live.github.io/#g-2026-11-30_bjv_lynnwood
+URL:https://upsn-live.github.io/#g-2026-11-30_bjv_lynnwood
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30_bv_lynnwood@upsn-live.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20261201T013000Z
+DTEND:20261201T033000Z
+SUMMARY:UPrep Boys Varsity Basketball vs Lynnwood
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/live/rym_jXujjIw\
+ nGame page: https://upsn-live.github.io/#g-2026-11-30_bv_lynnwood
+URL:https://upsn-live.github.io/#g-2026-11-30_bv_lynnwood
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-01_gv_summitclassical@upsn-live.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261202T010000Z
+DTEND:20261202T030000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Summit Classical
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/live/MlWQKXfkMC4\
+ nGame page: https://upsn-live.github.io/#g-2026-12-01_gv_summitclassical
+URL:https://upsn-live.github.io/#g-2026-12-01_gv_summitclassical
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11_bjv_kings@upsn-live.github.io
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:UPrep Boys JV Basketball vs King's
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2026-12-11_bjv_kings
+URL:https://upsn-live.github.io/#g-2026-12-11_bjv_kings
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11_bv_kings@upsn-live.github.io
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
+SUMMARY:UPrep Boys Varsity Basketball vs King's
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2026-12-11_bv_kings
+URL:https://upsn-live.github.io/#g-2026-12-11_bv_kings
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18_gv_overlake@upsn-live.github.io
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T233000Z
+DTEND:20261219T013000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Overlake
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2026-12-18_gv_overlake
+URL:https://upsn-live.github.io/#g-2026-12-18_gv_overlake
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18_bv_overlake@upsn-live.github.io
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:UPrep Boys Varsity Basketball vs Overlake
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2026-12-18_bv_overlake
+URL:https://upsn-live.github.io/#g-2026-12-18_bv_overlake
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05_gv_northwest@upsn-live.github.io
+DTSTAMP:20270105T000000Z
+DTSTART:20270106T023000Z
+DTEND:20270106T043000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Northwest
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-05_gv_northwest
+URL:https://upsn-live.github.io/#g-2027-01-05_gv_northwest
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08_bjv_eastsideprep@upsn-live.github.io
+DTSTAMP:20270108T000000Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+SUMMARY:UPrep Boys JV Basketball vs Eastside Prep
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-08_bjv_eastsideprep
+URL:https://upsn-live.github.io/#g-2027-01-08_bjv_eastsideprep
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08_bv_eastsideprep@upsn-live.github.io
+DTSTAMP:20270108T000000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T033000Z
+SUMMARY:UPrep Boys Varsity Basketball vs Eastside Prep
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-08_bv_eastsideprep
+URL:https://upsn-live.github.io/#g-2027-01-08_bv_eastsideprep
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12_gv_cedarcrest@upsn-live.github.io
+DTSTAMP:20270112T000000Z
+DTSTART:20270113T010000Z
+DTEND:20270113T030000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Cedarcrest
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-12_gv_cedarcrest
+URL:https://upsn-live.github.io/#g-2027-01-12_gv_cedarcrest
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19_bv_bearcreek@upsn-live.github.io
+DTSTAMP:20270119T000000Z
+DTSTART:20270120T023000Z
+DTEND:20270120T043000Z
+SUMMARY:UPrep Boys Varsity Basketball vs Bear Creek
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-19_bv_bearcreek
+URL:https://upsn-live.github.io/#g-2027-01-19_bv_bearcreek
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21_gjv_bush@upsn-live.github.io
+DTSTAMP:20270121T000000Z
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+SUMMARY:UPrep Girls JV Basketball vs Bush
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-21_gjv_bush
+URL:https://upsn-live.github.io/#g-2027-01-21_gjv_bush
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21_gv_bush@upsn-live.github.io
+DTSTAMP:20270121T000000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T030000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Bush
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-21_gv_bush
+URL:https://upsn-live.github.io/#g-2027-01-21_gv_bush
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26_bjv_cedarpark@upsn-live.github.io
+DTSTAMP:20270126T000000Z
+DTSTART:20270127T010000Z
+DTEND:20270127T030000Z
+SUMMARY:UPrep Boys JV Basketball vs Cedar Park
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-26_bjv_cedarpark
+URL:https://upsn-live.github.io/#g-2027-01-26_bjv_cedarpark
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26_bv_cedarpark@upsn-live.github.io
+DTSTAMP:20270126T000000Z
+DTSTART:20270127T023000Z
+DTEND:20270127T043000Z
+SUMMARY:UPrep Boys Varsity Basketball vs Cedar Park
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-26_bv_cedarpark
+URL:https://upsn-live.github.io/#g-2027-01-26_bv_cedarpark
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29_gv_granitefalls@upsn-live.github.io
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T003000Z
+DTEND:20270130T023000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Granite Falls
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-29_gv_granitefalls
+URL:https://upsn-live.github.io/#g-2027-01-29_gv_granitefalls
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29_bv_northwest@upsn-live.github.io
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T020000Z
+DTEND:20270130T040000Z
+SUMMARY:UPrep Boys Varsity Basketball vs Northwest
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-29_bv_northwest
+URL:https://upsn-live.github.io/#g-2027-01-29_bv_northwest
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+END:VCALENDAR

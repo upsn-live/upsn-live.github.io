@@ -1,0 +1,237 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UPSN//upsn-live.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UPrep Girls Varsity Volleyball
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2026-09-08_gvb_bearcreek@upsn-live.github.io
+DTSTAMP:20260908T000000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:UPrep Girls Varsity Volleyball at Bear Creek (3-1)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-08_gvb_bearc
+ reek
+URL:https://upsn-live.github.io/#g-2026-09-08_gvb_bearcreek
+LOCATION:The Bear Creek School\, Redmond\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-14_gvb_eastsideprep@upsn-live.github.io
+DTSTAMP:20260914T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:UPrep Girls Varsity Volleyball at Eastside Prep (2-3)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-14_gvb_easts
+ ideprep
+URL:https://upsn-live.github.io/#g-2026-09-14_gvb_eastsideprep
+LOCATION:Eastside Preparatory School\, Kirkland\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-16_gvb_kings@upsn-live.github.io
+DTSTAMP:20260916T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:UPrep Girls Varsity Volleyball vs King's (2-3)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-16_gvb_kings
+URL:https://upsn-live.github.io/#g-2026-09-16_gvb_kings
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-18_gvb_overlake@upsn-live.github.io
+DTSTAMP:20260918T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:UPrep Girls Varsity Volleyball vs Overlake (3-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-18_gvb_overl
+ ake
+URL:https://upsn-live.github.io/#g-2026-09-18_gvb_overlake
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-19_gvb_chimacum@upsn-live.github.io
+DTSTAMP:20260919T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:UPrep Girls Varsity Volleyball vs Chimacum (3-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-19_gvb_chima
+ cum
+URL:https://upsn-live.github.io/#g-2026-09-19_gvb_chimacum
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-23_gvb_southwhidbey@upsn-live.github.io
+DTSTAMP:20260923T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:UPrep Girls Varsity Volleyball at South Whidbey (3-1)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-23_gvb_south
+ whidbey
+URL:https://upsn-live.github.io/#g-2026-09-23_gvb_southwhidbey
+LOCATION:South Whidbey High School\, Langley\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-25_gvb_cedarpark@upsn-live.github.io
+DTSTAMP:20260925T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:UPrep Girls Varsity Volleyball at Cedar Park (1-3)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-25_gvb_cedar
+ park
+URL:https://upsn-live.github.io/#g-2026-09-25_gvb_cedarpark
+LOCATION:Cedar Park Christian School\, Bothell\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-30_gvb_bush@upsn-live.github.io
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:UPrep Girls Varsity Volleyball vs Bush (3-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-30_gvb_bush
+URL:https://upsn-live.github.io/#g-2026-09-30_gvb_bush
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-02_gvb_overlake@upsn-live.github.io
+DTSTAMP:20261002T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:UPrep Girls Varsity Volleyball at Overlake (0-3)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-02_gvb_overl
+ ake
+URL:https://upsn-live.github.io/#g-2026-10-02_gvb_overlake
+LOCATION:The Overlake School\, Redmond\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-06_gvb_nooksackvalley@upsn-live.github.io
+DTSTAMP:20261006T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:UPrep Girls Varsity Volleyball at Nooksack Valley (3-1)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-06_gvb_nooks
+ ackvalley
+URL:https://upsn-live.github.io/#g-2026-10-06_gvb_nooksackvalley
+LOCATION:Nooksack Valley High School\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-07_gvb_eastsideprep@upsn-live.github.io
+DTSTAMP:20261007T000000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:UPrep Girls Varsity Volleyball vs Eastside Prep (3-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-07_gvb_easts
+ ideprep
+URL:https://upsn-live.github.io/#g-2026-10-07_gvb_eastsideprep
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-12_gvb_kings@upsn-live.github.io
+DTSTAMP:20261012T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:UPrep Girls Varsity Volleyball at King's (0-3)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-12_gvb_kings
+URL:https://upsn-live.github.io/#g-2026-10-12_gvb_kings
+LOCATION:King's High School\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-19_gvb_granitefalls@upsn-live.github.io
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:UPrep Girls Varsity Volleyball vs Granite Falls (3-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-19_gvb_grani
+ tefalls
+URL:https://upsn-live.github.io/#g-2026-10-19_gvb_granitefalls
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-20_gvb_bearcreek@upsn-live.github.io
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:UPrep Girls Varsity Volleyball vs Bear Creek (2-3)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-20_gvb_bearc
+ reek
+URL:https://upsn-live.github.io/#g-2026-10-20_gvb_bearcreek
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-21_gvb_cedarpark@upsn-live.github.io
+DTSTAMP:20261021T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:UPrep Girls Varsity Volleyball vs Cedar Park (3-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-21_gvb_cedar
+ park
+URL:https://upsn-live.github.io/#g-2026-10-21_gvb_cedarpark
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-26_gvb_lynnwood@upsn-live.github.io
+DTSTAMP:20261026T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:UPrep Girls Varsity Volleyball at Lynnwood (1-3)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-26_gvb_lynnw
+ ood
+URL:https://upsn-live.github.io/#g-2026-10-26_gvb_lynnwood
+LOCATION:Lynnwood High School\, Bothell\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-30_gvb_southwhidbey@upsn-live.github.io
+DTSTAMP:20261030T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:UPrep Girls Varsity Volleyball vs South Whidbey (3-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-30_gvb_south
+ whidbey
+URL:https://upsn-live.github.io/#g-2026-10-30_gvb_southwhidbey
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-31_gvb_bearcreek@upsn-live.github.io
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:UPrep Girls Varsity Volleyball at Bear Creek (3-2)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-31_gvb_bearc
+ reek
+URL:https://upsn-live.github.io/#g-2026-10-31_gvb_bearcreek
+LOCATION:The Bear Creek School\, Redmond\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-07_gvb_kings@upsn-live.github.io
+DTSTAMP:20261107T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:UPrep Girls Varsity Volleyball at King's (1-3)
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/kings-school-seattle
+ -wa/gam76e7202e89\nGame page: https://upsn-live.github.io/#g-2026-11-07_g
+ vb_kings
+URL:https://upsn-live.github.io/#g-2026-11-07_gvb_kings
+LOCATION:King's High School\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-13_gvb_lacenter@upsn-live.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:UPrep Girls Varsity Volleyball vs La Center (0-3)
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/wiaa-wa/gam9f43e99d6
+ 9\nGame page: https://upsn-live.github.io/#g-2026-11-13_gvb_lacenter
+URL:https://upsn-live.github.io/#g-2026-11-13_gvb_lacenter
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-13_gvb_kalama@upsn-live.github.io
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:UPrep Girls Varsity Volleyball vs Kalama (2-3)
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/wiaa-wa/gamd993cbd1b
+ 7\nGame page: https://upsn-live.github.io/#g-2026-11-13_gvb_kalama
+URL:https://upsn-live.github.io/#g-2026-11-13_gvb_kalama
+END:VEVENT
+END:VCALENDAR

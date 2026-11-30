@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UPSN//upsn-live.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UPrep JV Blue Volleyball
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2026-10-26_jvbvb_lynnwood@upsn-live.github.io
+DTSTAMP:20261026T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:UPrep JV Blue Volleyball at Lynnwood (1-2)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-26_jvbvb_lyn
+ nwood
+URL:https://upsn-live.github.io/#g-2026-10-26_jvbvb_lynnwood
+LOCATION:Lynnwood High School\, Bothell\, WA
+END:VEVENT
+END:VCALENDAR

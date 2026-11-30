@@ -1,0 +1,219 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UPSN//upsn-live.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UPrep Girls Varsity Basketball
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2026-11-30_gv_lynnwood@upsn-live.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20261201T031500Z
+DTEND:20261201T051500Z
+SUMMARY:UPrep Girls Varsity Basketball at Lynnwood
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-11-30_gv_lynnwo
+ od
+URL:https://upsn-live.github.io/#g-2026-11-30_gv_lynnwood
+LOCATION:Lynnwood High School\, Bothell\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-01_gv_summitclassical@upsn-live.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261202T010000Z
+DTEND:20261202T030000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Summit Classical
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/live/MlWQKXfkMC4\
+ nGame page: https://upsn-live.github.io/#g-2026-12-01_gv_summitclassical
+URL:https://upsn-live.github.io/#g-2026-12-01_gv_summitclassical
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04_gv_bush@upsn-live.github.io
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:UPrep Girls Varsity Basketball at Bush
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/the-bush-school-seat
+ tle-wa/gam37a9289d11\nGame page: https://upsn-live.github.io/#g-2026-12-0
+ 4_gv_bush
+URL:https://upsn-live.github.io/#g-2026-12-04_gv_bush
+LOCATION:The Bush School\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05_gv_highline@upsn-live.github.io
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T223000Z
+DTEND:20261206T003000Z
+SUMMARY:UPrep Girls Varsity Basketball at Highline
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-05_gv_highli
+ ne
+URL:https://upsn-live.github.io/#g-2026-12-05_gv_highline
+LOCATION:Highline High School\, Burien\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08_gv_eastsideprep@upsn-live.github.io
+DTSTAMP:20261208T000000Z
+DTSTART:20261209T030000Z
+DTEND:20261209T050000Z
+SUMMARY:UPrep Girls Varsity Basketball at Eastside Prep
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-08_gv_eastsi
+ deprep
+URL:https://upsn-live.github.io/#g-2026-12-08_gv_eastsideprep
+LOCATION:Eastside Preparatory School\, Kirkland\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09_gv_vashonisland@upsn-live.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261210T010000Z
+DTEND:20261210T030000Z
+SUMMARY:UPrep Girls Varsity Basketball at Vashon Island
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-09_gv_vashon
+ island
+URL:https://upsn-live.github.io/#g-2026-12-09_gv_vashonisland
+LOCATION:Vashon Island High School\, Vashon\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11_gv_granitefalls@upsn-live.github.io
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+SUMMARY:UPrep Girls Varsity Basketball at Granite Falls
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-11_gv_granit
+ efalls
+URL:https://upsn-live.github.io/#g-2026-12-11_gv_granitefalls
+LOCATION:Granite Falls High School\, Granite Falls\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16_gv_klahowya@upsn-live.github.io
+DTSTAMP:20261216T000000Z
+DTSTART:20261217T013000Z
+DTEND:20261217T033000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Klahowya
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-16_gv_klahow
+ ya
+URL:https://upsn-live.github.io/#g-2026-12-16_gv_klahowya
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18_gv_overlake@upsn-live.github.io
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T233000Z
+DTEND:20261219T013000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Overlake
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2026-12-18_gv_overlake
+URL:https://upsn-live.github.io/#g-2026-12-18_gv_overlake
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05_gv_northwest@upsn-live.github.io
+DTSTAMP:20270105T000000Z
+DTSTART:20270106T023000Z
+DTEND:20270106T043000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Northwest
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-05_gv_northwest
+URL:https://upsn-live.github.io/#g-2027-01-05_gv_northwest
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07_gv_mountvernonchristian@upsn-live.github.io
+DTSTAMP:20270107T000000Z
+DTSTART:20270108T030000Z
+DTEND:20270108T050000Z
+SUMMARY:UPrep Girls Varsity Basketball at Mount Vernon Christian
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-07_gv_mountv
+ ernonchristian
+URL:https://upsn-live.github.io/#g-2027-01-07_gv_mountvernonchristian
+LOCATION:Mount Vernon Christian High School\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09_gv_eastjefferson@upsn-live.github.io
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T210000Z
+DTEND:20270109T230000Z
+SUMMARY:UPrep Girls Varsity Basketball vs East Jefferson
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-09_gv_eastje
+ fferson
+URL:https://upsn-live.github.io/#g-2027-01-09_gv_eastjefferson
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12_gv_cedarcrest@upsn-live.github.io
+DTSTAMP:20270112T000000Z
+DTSTART:20270113T010000Z
+DTEND:20270113T030000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Cedarcrest
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-12_gv_cedarcrest
+URL:https://upsn-live.github.io/#g-2027-01-12_gv_cedarcrest
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15_gv_overlake@upsn-live.github.io
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T013000Z
+DTEND:20270116T033000Z
+SUMMARY:UPrep Girls Varsity Basketball at Overlake
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-15_gv_overla
+ ke
+URL:https://upsn-live.github.io/#g-2027-01-15_gv_overlake
+LOCATION:The Overlake School\, Redmond\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20_gv_tyee@upsn-live.github.io
+DTSTAMP:20270120T000000Z
+DTSTART:20270121T031500Z
+DTEND:20270121T051500Z
+SUMMARY:UPrep Girls Varsity Basketball at Tyee
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-20_gv_tyee
+URL:https://upsn-live.github.io/#g-2027-01-20_gv_tyee
+LOCATION:Tyee High School\, SeaTac\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21_gv_bush@upsn-live.github.io
+DTSTAMP:20270121T000000Z
+DTSTART:20270122T010000Z
+DTEND:20270122T030000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Bush
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-21_gv_bush
+URL:https://upsn-live.github.io/#g-2027-01-21_gv_bush
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29_gv_granitefalls@upsn-live.github.io
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T003000Z
+DTEND:20270130T023000Z
+SUMMARY:UPrep Girls Varsity Basketball vs Granite Falls
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
+ page: https://upsn-live.github.io/#g-2027-01-29_gv_granitefalls
+URL:https://upsn-live.github.io/#g-2027-01-29_gv_granitefalls
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-02_gv_southwhidbey@upsn-live.github.io
+DTSTAMP:20270202T000000Z
+DTSTART:20270203T024500Z
+DTEND:20270203T044500Z
+SUMMARY:UPrep Girls Varsity Basketball at South Whidbey
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-02-02_gv_southw
+ hidbey
+URL:https://upsn-live.github.io/#g-2027-02-02_gv_southwhidbey
+LOCATION:South Whidbey High School\, Langley\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05_gv_northwest@upsn-live.github.io
+DTSTAMP:20270205T000000Z
+DTSTART:20270206T013000Z
+DTEND:20270206T033000Z
+SUMMARY:UPrep Girls Varsity Basketball at Northwest
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-02-05_gv_northw
+ est
+URL:https://upsn-live.github.io/#g-2027-02-05_gv_northwest
+LOCATION:The Northwest School\, Seattle\, WA
+END:VEVENT
+END:VCALENDAR

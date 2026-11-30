@@ -1,0 +1,218 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UPSN//upsn-live.github.io//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UPrep Girls Varsity Soccer
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2026-09-03_gsoc_holynamesacademy@upsn-live.github.io
+DTSTAMP:20260903T000000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:UPrep Girls Varsity Soccer vs Holy Names Academy (2-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-03_gsoc_holy
+ namesacademy
+URL:https://upsn-live.github.io/#g-2026-09-03_gsoc_holynamesacademy
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-09_gsoc_lakeside@upsn-live.github.io
+DTSTAMP:20260909T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:UPrep Girls Varsity Soccer vs Lakeside (4-1)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-09_gsoc_lake
+ side
+URL:https://upsn-live.github.io/#g-2026-09-09_gsoc_lakeside
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-15_gsoc_granitefalls@upsn-live.github.io
+DTSTAMP:20260915T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:UPrep Girls Varsity Soccer vs Granite Falls (6-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-15_gsoc_gran
+ itefalls
+URL:https://upsn-live.github.io/#g-2026-09-15_gsoc_granitefalls
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-17_gsoc_bush@upsn-live.github.io
+DTSTAMP:20260917T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:UPrep Girls Varsity Soccer at Bush (3-1)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-17_gsoc_bush
+URL:https://upsn-live.github.io/#g-2026-09-17_gsoc_bush
+LOCATION:The Bush School\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-22_gsoc_overlake@upsn-live.github.io
+DTSTAMP:20260922T000000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:UPrep Girls Varsity Soccer at Overlake (3-5)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-22_gsoc_over
+ lake
+URL:https://upsn-live.github.io/#g-2026-09-22_gsoc_overlake
+LOCATION:The Overlake School\, Redmond\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-24_gsoc_kings@upsn-live.github.io
+DTSTAMP:20260924T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:UPrep Girls Varsity Soccer at King's (2-1)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-24_gsoc_king
+ s
+URL:https://upsn-live.github.io/#g-2026-09-24_gsoc_kings
+LOCATION:King's High School\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-29_gsoc_inglemoor@upsn-live.github.io
+DTSTAMP:20260929T000000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:UPrep Girls Varsity Soccer vs Inglemoor (1-3)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-09-29_gsoc_ingl
+ emoor
+URL:https://upsn-live.github.io/#g-2026-09-29_gsoc_inglemoor
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-06_gsoc_northwest@upsn-live.github.io
+DTSTAMP:20261006T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:UPrep Girls Varsity Soccer vs Northwest (3-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-06_gsoc_nort
+ hwest
+URL:https://upsn-live.github.io/#g-2026-10-06_gsoc_northwest
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-08_gsoc_bearcreek@upsn-live.github.io
+DTSTAMP:20261008T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:UPrep Girls Varsity Soccer vs Bear Creek (4-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-08_gsoc_bear
+ creek
+URL:https://upsn-live.github.io/#g-2026-10-08_gsoc_bearcreek
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-12_gsoc_eastsideprep@upsn-live.github.io
+DTSTAMP:20261012T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:UPrep Girls Varsity Soccer at Eastside Prep (10-2)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-12_gsoc_east
+ sideprep
+URL:https://upsn-live.github.io/#g-2026-10-12_gsoc_eastsideprep
+LOCATION:Eastside Preparatory School\, Kirkland\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-16_gsoc_cedarpark@upsn-live.github.io
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:UPrep Girls Varsity Soccer vs Cedar Park (2-1)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-16_gsoc_ceda
+ rpark
+URL:https://upsn-live.github.io/#g-2026-10-16_gsoc_cedarpark
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-20_gsoc_southwhidbey@upsn-live.github.io
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:UPrep Girls Varsity Soccer at South Whidbey (5-2)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-20_gsoc_sout
+ hwhidbey
+URL:https://upsn-live.github.io/#g-2026-10-20_gsoc_southwhidbey
+LOCATION:South Whidbey High School\, Langley\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-27_gsoc_eastsideprep@upsn-live.github.io
+DTSTAMP:20261027T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:UPrep Girls Varsity Soccer vs Eastside Prep (6-0)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-27_gsoc_east
+ sideprep
+URL:https://upsn-live.github.io/#g-2026-10-27_gsoc_eastsideprep
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-30_gsoc_overlake@upsn-live.github.io
+DTSTAMP:20261030T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:UPrep Girls Varsity Soccer vs Overlake (7-1)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-30_gsoc_over
+ lake
+URL:https://upsn-live.github.io/#g-2026-10-30_gsoc_overlake
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-03_gsoc_cedarpark@upsn-live.github.io
+DTSTAMP:20261103T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:UPrep Girls Varsity Soccer vs Cedar Park (2-1)
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-11-03_gsoc_ceda
+ rpark
+URL:https://upsn-live.github.io/#g-2026-11-03_gsoc_cedarpark
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-11_gsoc_wahluke@upsn-live.github.io
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:UPrep Girls Varsity Soccer vs Wahluke (8-1)
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/northshore-school-di
+ strict-bothell-wa/gamc8f28ec945\nGame page: https://upsn-live.github.io/#
+ g-2026-11-11_gsoc_wahluke
+URL:https://upsn-live.github.io/#g-2026-11-11_gsoc_wahluke
+LOCATION:Pop Keeney\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-14_gsoc_lyndenchristian@upsn-live.github.io
+DTSTAMP:20261114T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:UPrep Girls Varsity Soccer vs Lynden Christian (2-0)
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/kings-school-seattle
+ -wa/gama3a272be83\nGame page: https://upsn-live.github.io/#g-2026-11-14_g
+ soc_lyndenchristian
+URL:https://upsn-live.github.io/#g-2026-11-14_gsoc_lyndenchristian
+LOCATION:King's High School\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-20_gsoc_klahowya@upsn-live.github.io
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:UPrep Girls Varsity Soccer vs Klahowya (1-1)
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/wiaa-wa/gamcb770eb20
+ f\nGame page: https://upsn-live.github.io/#g-2026-11-20_gsoc_klahowya
+URL:https://upsn-live.github.io/#g-2026-11-20_gsoc_klahowya
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-21_gsoc_cedarpark@upsn-live.github.io
+DTSTAMP:20261121T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:UPrep Girls Varsity Soccer vs Cedar Park (1-2)
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/wiaa-wa/gama1c4d3235
+ f\nGame page: https://upsn-live.github.io/#g-2026-11-21_gsoc_cedarpark
+URL:https://upsn-live.github.io/#g-2026-11-21_gsoc_cedarpark
+END:VEVENT
+END:VCALENDAR

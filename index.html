@@ -97,6 +97,7 @@ fieldset.eg{margin:0}
 .pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 0 12px}.pick label{display:grid;gap:4px;font-size:13px;color:var(--muted);font-weight:600}
 .pick input{width:100%;height:44px;border:2px solid var(--line);border-radius:10px;background:none;padding:2px;cursor:pointer}
 .favs{display:grid;gap:2px;padding:6px 0}.favs label{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600}.favs input{width:20px;height:20px;accent-color:var(--navy)}
+.ttabs{display:flex;gap:4px;background:var(--sunk);border-radius:12px;padding:4px;margin:20px 0 14px}.ttabs button{flex:1;border:0;background:none;font:700 15px Raleway,sans-serif;color:var(--muted);padding:10px 6px;border-radius:9px;cursor:pointer;min-height:44px}.ttabs button[aria-selected=true]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .banner{display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--sky);color:var(--navy);border-radius:14px;padding:12px 16px;margin-bottom:12px;font-weight:700}.banner a{color:var(--navy);white-space:nowrap}
 .when{font-size:17px;font-weight:600;color:var(--onp2,#E3F1F8)}.when b{color:var(--sky)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font:700 15px Raleway,sans-serif;text-decoration:none;border:0;cursor:pointer}
@@ -383,19 +384,24 @@ function teamView(id){
   const t=team(id);if(!t)return views.teams();
   const now=new Date();
   let html='<a class="back" href="#teams">&lsaquo; Teams</a><div class="teamhead"><span class="swatch'+(t.dark?' dk':'')+'" style="--c:'+esc(t.color)+'">'+esc(t.abbr)+'</span><div><h1 class="vt" style="margin:0">'+esc(t.name)+'</h1><p class="sub" style="margin:0">'+esc(t.season)+' &middot; '+esc(t.league||'')+'</p></div></div>';
+  let schedH='',standH='',rosterH='';
   if(hasGames(id)){
-    const r=record(id),gs=sorted().filter(g=>g.team===id),up=gs.filter(g=>conf(g,now)).length;
+    const r=record(id),gs=sorted().filter(g=>g.team===id);
     html+='<div class="grid2" style="margin-top:14px"><div class="card"><h3>Record</h3><div class="big">'+recShow(id,r.w+'-'+r.l)+'</div><p>'+(t.recnote?esc(t.recnote):'League '+r.lw+'-'+r.ll)+'</p></div>'+('<div class="card"><h3>Head coach</h3><div class="big" style="font-size:22px;white-space:normal">'+esc(t.coach||'TBA')+'</div><p>'+esc(t.league)+'</p></div>')+'</div>';
     if(t.staff)html+='<p class="note">Assistant coaches: '+esc(t.staff)+'</p>';
-    if(S.standings[id])html+=standings(id);
-    html+='<h2 class="st">Schedule and results</h2>'+grouped(gs,now,{noTeam:true,noCal:false,empty:'Schedule coming soon.'});
-    if(t.upsnNote)html+='<p class="note">'+esc(t.upsnNote)+'</p>';
+    schedH=grouped(gs,now,{noTeam:true,noCal:false,empty:'Schedule coming soon.'})+(t.upsnNote?'<p class="note">'+esc(t.upsnNote)+'</p>':'');
+    standH=S.standings[id]?standings(id):'';
   }else{
     html+='<div class="grid2" style="margin-top:14px"><div class="card"><h3>'+(t.season==='Spring'?'Season':'Season result')+'</h3><div class="big" style="white-space:normal">'+esc(t.record||(t.season==='Spring'?'Season starts in March':'Season complete'))+'</div><p>'+esc(t.recnote||'')+'</p></div><div class="card"><h3>Head coach</h3><div class="big" style="font-size:22px;white-space:normal">'+esc(t.coach||'TBA')+'</div><p>'+esc(t.sub||'')+'</p></div></div>';
-    if(t.meets&&t.meets.length)html+='<h2 class="st">Meets</h2><div class="list">'+t.meets.map(m=>'<div class="row"><div class="d"><b>'+parts(m[0]).md+'</b><span>'+parts(m[0]).dow+'</span></div><div class="g"><span class="opp">'+esc(m[1])+'</span><span class="tag">'+esc(m[2])+'</span></div><div class="r"></div></div>').join('')+'</div>';
+    if(t.meets&&t.meets.length)schedH='<div class="list">'+t.meets.map(m=>'<div class="row"><div class="d"><b>'+parts(m[0]).md+'</b><span>'+parts(m[0]).dow+'</span></div><div class="g"><span class="opp">'+esc(m[1])+'</span><span class="tag">'+esc(m[2])+'</span></div><div class="r"></div></div>').join('')+'</div>';
   }
   const ro=(S.rosters||{})[id]||[];
-  html+='<h2 class="st">Roster</h2>'+(ro.length?'<div class="list"><table class="std ros"><thead><tr><th>#</th><th>Name</th><th>Pos</th><th>Ht</th><th>Gr</th></tr></thead><tbody>'+ro.slice().sort((a,b)=>(a.num===''?999:+a.num)-(b.num===''?999:+b.num)).map(p=>'<tr><td>'+esc(p.num)+'</td><td>'+esc(p.name)+(p.swing?' <span class="lg">Swing</span>':'')+'</td><td>'+esc(p.pos||'')+'</td><td>'+esc(p.ht||'')+'</td><td>'+esc(p.grade)+'</td></tr>').join('')+'</tbody></table></div>'+(ro.some(p=>p.swing)?'<p class="note">Swing players play for both varsity and JV.</p>':''):'<div class="list"><div class="empty">Roster coming soon.</div></div>');
+  rosterH=(ro.length?'<div class="list"><table class="std ros"><thead><tr><th>#</th><th>Name</th><th>Pos</th>'+(ro.some(p=>p.ht)?'<th>Ht</th>':'')+'<th>Gr</th></tr></thead><tbody>'+ro.slice().sort((a,b)=>(a.num===''?999:+a.num)-(b.num===''?999:+b.num)).map(p=>'<tr><td>'+esc(p.num)+'</td><td>'+esc(p.name)+(p.swing?' <span class="lg">Swing</span>':'')+'</td><td>'+esc(p.pos||'')+'</td>'+(ro.some(q=>q.ht)?'<td>'+esc(p.ht||'')+'</td>':'')+'<td>'+esc(p.grade)+'</td></tr>').join('')+'</tbody></table></div>'+(ro.some(p=>p.swing)?'<p class="note">Swing players play for both varsity and JV.</p>':''):'<div class="list"><div class="empty">Roster coming soon.</div></div>');
+  const empty=m=>'<div class="list"><div class="empty">'+m+'</div></div>';
+  if(!schedH)schedH=empty(t.season==='Spring'?'The schedule is posted closer to March.':'No games listed.');
+  if(!standH)standH=empty(t.league==='JV'||/JV/.test(t.name)?'JV teams don\'t have league standings.':'Standings show up once league games start.');
+  html+='<div class="ttabs" role="tablist">'+[['s','Schedule'],['t','Standings'],['r','Roster']].map(([k,n],i)=>'<button type="button" role="tab" data-tt="'+k+'" aria-selected="'+(i===0)+'">'+n+'</button>').join('')+'</div>'+
+    '<div class="tpane" data-tp="s">'+schedH+'</div><div class="tpane" data-tp="t" hidden>'+standH+'</div><div class="tpane" data-tp="r" hidden>'+rosterH+'</div>';
   if(t.past&&t.past.length)html+='<details class="past"><summary>Past seasons</summary><div class="list"><table class="std"><thead><tr><th></th><th>Season</th><th>League</th><th>Overall</th></tr></thead><tbody>'+t.past.map(p=>'<tr><td></td><td>'+esc(p[0])+'</td><td>'+esc(p[2])+'</td><td>'+esc(p[1])+'</td></tr>').join('')+'</tbody></table></div></details>';
   if(safeUrl(t.maxpreps))html+='<p style="margin-top:16px"><a class="btn line" href="'+esc(t.maxpreps)+'">Full stats on MaxPreps</a></p>';
   return html;
@@ -591,6 +597,7 @@ V.addEventListener('click',async e=>{
   if(e.target.id==='sharebtn'){try{await navigator.clipboard.writeText('https://upsn-live.github.io');e.target.textContent='Copied'}catch(err){e.target.textContent='upsn-live.github.io'}return}
   if(e.target.id==='resetset'){['mode','theme','cc','lastTheme','ts','rm','hide','fav','start','f','upsn'].forEach(k=>delete pref[k]);savePref();revealed.clear();document.documentElement.removeAttribute('data-theme');applyPrefs();show(true);return}
   const rv=e.target.closest('[data-rv]');if(rv){e.preventDefault();revealed.add(rv.dataset.rv);show(true);return}
+  const tt=e.target.closest('[data-tt]');if(tt){const k=tt.dataset.tt;tt.parentNode.querySelectorAll('[data-tt]').forEach(b=>b.setAttribute('aria-selected',b===tt));V.querySelectorAll('.tpane').forEach(p=>p.hidden=p.dataset.tp!==k);return}
   const rb=e.target.closest('[data-rs]');if(rb){const s=$('rstrip');if(s)s.scrollBy({left:(+rb.dataset.rs)*s.clientWidth*0.8,behavior:pref.rm?'auto':'smooth'});return}
   const w=e.target.closest('[data-wk]');if(w){const n=+w.dataset.wk;wk=n?addDays(wk,n):defaultWeek(new Date());show(true);return}
   const cb=e.target.closest('[data-cal]');if(cb){const i=+cb.dataset.cal,box=$('cal'+i),g=S.games[i];const open=box.hidden;box.hidden=!open;cb.setAttribute('aria-expanded',open);if(open)box.innerHTML='<button class="btn line small" type="button" data-ics="'+i+'">Apple or Outlook</button>'+'<a class="btn line small" href="'+gcal(g)+'">Google Calendar</a>';return}

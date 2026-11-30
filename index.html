@@ -317,7 +317,7 @@ function gameRow(g,now,opts={}){
   if(final(g))right=res(g)+(safeUrl(g.replay)?'<a href="'+esc(g.replay)+'">Replay</a>':'');
   else if(isLive(g,now))right='<a class="btn sky small" href="'+YT+'/live">Watch</a>';
   else if(past)right=conf(g,now)?'<a href="'+YT+'/streams">Replay</a>':'<span class="tm" style="color:var(--muted)">Final TBA</span>';
-  else right='<span class="tm">'+esc(g.time||'TBA')+'</span>'+(safeUrl(g.replay)&&g.upsn?'<a href="'+esc(g.replay)+'">Watch on YouTube</a>':safeUrl(g.nfhs)?'<a href="'+esc(g.nfhs)+'">Watch on NFHS</a>':'')+'';
+  else right='<span class="tm">'+esc(g.time||'TBA')+'</span>'+(safeUrl(g.replay)&&g.upsn?'<a href="'+esc(g.replay)+'">Watch</a>':safeUrl(g.nfhs)?'<a href="'+esc(g.nfhs)+'">Watch on NFHS</a>':'')+'';
   if(past&&!safeUrl(g.replay)&&safeUrl(g.nfhs))right+='<a href="'+esc(g.nfhs)+'">NFHS replay</a>';
   right+='<span class="ricons">'+(!past&&!opts.noCal?'<button class="sharei" type="button" data-cal="'+i+'" aria-expanded="false" aria-label="Add to calendar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg></button>':'')+'<button class="sharei" type="button" data-share="'+esc(gid(g))+'" aria-label="Share this game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button></span>';
   const where=g.ha==='at'?'Away':g.ha==='n'?(g.note?esc(g.note):'Neutral site'):'Home'+(t.venue?' &middot; '+esc(t.venue):'');

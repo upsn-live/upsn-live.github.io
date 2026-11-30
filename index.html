@@ -599,7 +599,7 @@ V.addEventListener('input',e=>{const el=e.target;
   else if(el.dataset.s){S.standings[el.dataset.s][+el.dataset.i][el.dataset.k]=el.value.replace(/\D/g,'');mark()}
 });
 V.addEventListener('click',async e=>{
-  const c=e.target.closest('[data-f]');if(c){pref.f=c.dataset.f;savePref();show(true);return}
+  const c=e.target.closest('[data-f]');if(c){pref.f=c.getAttribute('aria-pressed')==='true'&&c.dataset.f!=='all'?'all':c.dataset.f;savePref();show(true);return}
   const stb=e.target.closest('[data-set]');if(stb){const k=stb.dataset.set,v=stb.dataset.v;pref[k]=v;if(k==='theme'&&v==='custom'&&!pref.cc)pref.cc=(THEMES[pref.lastTheme]||THEMES.navy).slice(1);if(k==='theme'&&v!=='custom')pref.lastTheme=v;savePref();applyPrefs();show(true);return}
   if(e.target.id==='sharebtn'){try{await navigator.clipboard.writeText('https://upsn-live.github.io');e.target.textContent='Copied'}catch(err){e.target.textContent='upsn-live.github.io'}return}
   if(e.target.id==='resetset'){['mode','theme','cc','lastTheme','ts','rm','hide','fav','start','f','upsn'].forEach(k=>delete pref[k]);savePref();revealed.clear();document.documentElement.removeAttribute('data-theme');applyPrefs();show(true);return}

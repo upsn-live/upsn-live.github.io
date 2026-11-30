@@ -654,7 +654,7 @@ function show(keep){
   $('livebadge').innerHTML=lv?'<a class="live" href="'+YT+'/live"><i></i>LIVE</a>':'';
 }
 window.addEventListener('hashchange',()=>{show();try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:location.pathname+location.hash,title:document.title})}catch(e){}});
-if(location.hostname==='upsn-live.github.io'){try{const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://upsn-live.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.head.appendChild(s)}catch(e){}}
+if(location.hostname==='upsn-live.github.io'){try{const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://upsn.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.head.appendChild(s)}catch(e){}}
 V.addEventListener('keydown',e=>{if(e.target.id==='rstrip'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();e.target.scrollBy({left:(e.key==='ArrowRight'?1:-1)*e.target.clientWidth*0.8,behavior:'smooth'})}});
 show();
 setInterval(()=>{if(!/update/.test(location.hash))show(true)},60000);

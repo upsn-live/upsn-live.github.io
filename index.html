@@ -420,7 +420,7 @@ views.scores=()=>{
   const stOne=t=>{const h=standings(t.id);return '<h2 class="st">'+esc(t.name)+'</h2>'+(h?h.replace('<h2 class="st">Standings</h2>',''):'<div class="list"><div class="empty">Standings show up once league games start.</div></div>')};
   const standH=stW.map(stOne).join('')+(stP.length?'<details class="more"><summary>Fall standings</summary>'+stP.map(stOne).join('')+'</details>':'');
   const latestH=latest.length?'<div class="list">'+latest.map(g=>gameRow(g,now)).join('')+'</div>':'<div class="list"><div class="empty">No final scores yet.</div></div>';
-  return '<h1 class="vt">Scores</h1><p class="sub">Final scores, newest first.</p>'+recs+
+  return '<h1 class="vt">Scores</h1>'+recs+
   '<div class="ttabs" role="tablist">'+[['l','Latest'],['b','By team'],['t','Standings']].map(([k,n],i)=>'<button type="button" role="tab" data-tt="'+k+'" aria-selected="'+(i===0)+'">'+n+'</button>').join('')+'</div>'+
   '<div class="tpane" data-tp="l">'+latestH+'</div><div class="tpane" data-tp="b" hidden>'+sec+'</div><div class="tpane" data-tp="t" hidden>'+standH+'</div>';
 };

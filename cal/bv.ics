@@ -87,6 +87,16 @@ URL:https://upsn-live.github.io/#g-2026-12-18_bv_overlake
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28_bv_centralia@upsn-live.github.io
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T193000Z
+DTEND:20261228T213000Z
+SUMMARY:UPrep Boys Varsity Basketball vs Centralia
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-28_bv_centra
+ lia
+URL:https://upsn-live.github.io/#g-2026-12-28_bv_centralia
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-05_bv_southwhidbey@upsn-live.github.io
 DTSTAMP:20270105T000000Z
 DTSTART:20270106T024500Z

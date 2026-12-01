@@ -12,7 +12,7 @@ UID:2026-11-30_gv_lynnwood@upsn-live.github.io
 DTSTAMP:20261130T000000Z
 DTSTART:20261201T031500Z
 DTEND:20261201T051500Z
-SUMMARY:UPrep Girls Varsity Basketball at Lynnwood
+SUMMARY:UPrep Girls Varsity Basketball at Lynnwood (28-65)
 DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-11-30_gv_lynnwo
  od
 URL:https://upsn-live.github.io/#g-2026-11-30_gv_lynnwood
@@ -58,8 +58,9 @@ DTSTAMP:20261208T000000Z
 DTSTART:20261209T030000Z
 DTEND:20261209T050000Z
 SUMMARY:UPrep Girls Varsity Basketball at Eastside Prep
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-08_gv_eastsi
- deprep
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/eastside-preparatory
+ -high-school-kirkland-wa/gam0ffbc0a937\nGame page: https://upsn-live.gith
+ ub.io/#g-2026-12-08_gv_eastsideprep
 URL:https://upsn-live.github.io/#g-2026-12-08_gv_eastsideprep
 LOCATION:Eastside Preparatory School\, Kirkland\, WA
 END:VEVENT
@@ -69,8 +70,9 @@ DTSTAMP:20261209T000000Z
 DTSTART:20261210T010000Z
 DTEND:20261210T030000Z
 SUMMARY:UPrep Girls Varsity Basketball at Vashon Island
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-09_gv_vashon
- island
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/vashon-island-high-s
+ chool-vashon-island-wa/gam29e8d55c2c\nGame page: https://upsn-live.github
+ .io/#g-2026-12-09_gv_vashonisland
 URL:https://upsn-live.github.io/#g-2026-12-09_gv_vashonisland
 LOCATION:Vashon Island High School\, Vashon\, WA
 END:VEVENT

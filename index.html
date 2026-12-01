@@ -397,7 +397,7 @@ views.schedule=()=>{
     if(wk===cur&&list.some(isDone)){const done=list.filter(isDone),ahead=list.filter(g=>!isDone(g));
       body='<details class="earlier"><summary><span>Earlier this week</span><em>'+done.length+(done.length===1?' game':' games')+'</em></summary>'+byDay(done)+'<p class="note"><a href="#scores">All results in Scores &rsaquo;</a></p></details>'+(ahead.length?byDay(ahead):'<div class="list"><div class="empty">That\'s it for this week. Next week\'s games are one tap away.</div></div>')}
     else body=byDay(list)}
-  return '<h1 class="vt">Schedule</h1><p class="sub">Every game, home and away. Go back a few weeks for fall results. All times Pacific.</p>'+
+  return '<h1 class="vt">Schedule</h1><p class="sub">Every game, home and away. All times Pacific.</p>'+
   '<div class="chips" id="fchips">'+[['all','All']].concat(favs().length?[['mine','My teams']]:[]).concat(ST.map(t=>[t.id,t.short||t.name])).map(([id,n])=>'<button class="chip" data-f="'+id+'" aria-pressed="'+(id===f)+'">'+esc(n)+'</button>').join('')+'</div>'+
   '<label class="toggle"><input type="checkbox" id="onlyupsn"'+(only?' checked':'')+'> Only UPSN broadcasts</label>'+
   '<div class="wknav"><button class="btn line small" type="button" data-wk="-7"'+(wk<=lo?' disabled':'')+' aria-label="Previous week">&lsaquo;</button><div><b>'+label+'</b><span>'+sp.md+' to '+ep.md+(wk===cur?(()=>{const n=list.filter(g=>start(g)>now).length;return n?' &middot; '+n+' left':''})():'')+'</span></div><button class="btn line small" type="button" data-wk="7"'+(wk>=hi?' disabled':'')+' aria-label="Next week">&rsaquo;</button></div>'+

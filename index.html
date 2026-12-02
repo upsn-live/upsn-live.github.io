@@ -803,6 +803,7 @@ function show(keep){
 function liveBar(){try{const now=new Date(),L=S.games.filter(g=>g.upsn&&isLive(g,now)),r=(location.hash||'#home').slice(1),el=$('livebar');if(!el)return;
   const g=L.find(x=>r!=='g-'+gid(x));el.innerHTML=g?'<a class="lbar" href="'+(safeUrl(g.replay)||YT+'/live')+'"><i></i><b>LIVE</b><span>'+esc(team(g.team).short||team(g.team).name)+' '+vsat(g)+'</span><em>Watch &rsaquo;</em></a>':''}catch(e){}}
 setInterval(liveBar,60000);
+document.addEventListener('click',e=>{const l=e.target.closest&&e.target.closest('a[href]');if(!l)return;try{const u=new URL(l.getAttribute('href'),location.href);if(/^https?:$/.test(u.protocol)&&u.host!==location.host&&u.host!=='upsn-live.github.io'){l.target='_blank';l.rel='noopener'}}catch(err){}},true);
 window.addEventListener('hashchange',()=>{show();try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:location.pathname+location.hash,title:document.title})}catch(e){}});
 if(location.hostname==='upsn-live.github.io'){try{const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://upsn.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.head.appendChild(s)}catch(e){}}
 V.addEventListener('keydown',e=>{if(e.target.id==='rstrip'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();e.target.scrollBy({left:(e.key==='ArrowRight'?1:-1)*e.target.clientWidth*0.8,behavior:'smooth'})}});

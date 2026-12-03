@@ -47,8 +47,7 @@ DTSTAMP:20261211T000000Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:UPrep Boys JV Basketball vs King's
-DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
- page: https://upsn-live.github.io/#g-2026-12-11_bjv_kings
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-11_bjv_kings
 URL:https://upsn-live.github.io/#g-2026-12-11_bjv_kings
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT

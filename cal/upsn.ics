@@ -129,17 +129,6 @@ URL:https://upsn-live.github.io/#g-2027-01-19_bv_bearcreek
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-21_gjv_bush@upsn-live.github.io
-DTSTAMP:20270121T000000Z
-DTSTART:20270122T000000Z
-DTEND:20270122T020000Z
-SUMMARY:UPrep Girls JV Basketball vs Bush
-DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
- page: https://upsn-live.github.io/#g-2027-01-21_gjv_bush
-URL:https://upsn-live.github.io/#g-2027-01-21_gjv_bush
-LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-21_gv_bush@upsn-live.github.io
 DTSTAMP:20270121T000000Z
 DTSTART:20270122T010000Z

@@ -52,15 +52,15 @@ URL:https://upsn-live.github.io/#g-2026-12-16_gjv_klahowya
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-05_gjv_northwest@upsn-live.github.io
-DTSTAMP:20270105T000000Z
-DTSTART:20270106T010000Z
-DTEND:20270106T030000Z
-SUMMARY:UPrep Girls JV Basketball vs Northwest
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-05_gjv_north
- west
-URL:https://upsn-live.github.io/#g-2027-01-05_gjv_northwest
-LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+UID:2027-01-06_gjv_bearcreek@upsn-live.github.io
+DTSTAMP:20270106T000000Z
+DTSTART:20270107T010000Z
+DTEND:20270107T030000Z
+SUMMARY:UPrep Girls JV Basketball at Bear Creek
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-06_gjv_bearc
+ reek
+URL:https://upsn-live.github.io/#g-2027-01-06_gjv_bearcreek
+LOCATION:The Bear Creek School\, Redmond\, WA
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07_gjv_mountvernonchristian@upsn-live.github.io
@@ -93,17 +93,6 @@ SUMMARY:UPrep Girls JV Basketball at Tyee
 DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-20_gjv_tyee
 URL:https://upsn-live.github.io/#g-2027-01-20_gjv_tyee
 LOCATION:Tyee High School\, SeaTac\, WA
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-21_gjv_bush@upsn-live.github.io
-DTSTAMP:20270121T000000Z
-DTSTART:20270122T000000Z
-DTEND:20270122T020000Z
-SUMMARY:UPrep Girls JV Basketball vs Bush
-DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
- page: https://upsn-live.github.io/#g-2027-01-21_gjv_bush
-URL:https://upsn-live.github.io/#g-2027-01-21_gjv_bush
-LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01_gjv_bearcreek@upsn-live.github.io

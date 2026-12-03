@@ -186,6 +186,17 @@ URL:https://upsn-live.github.io/#g-2027-01-21_gv_bush
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-25_gv_highline@upsn-live.github.io
+DTSTAMP:20270125T000000Z
+DTSTART:20270126T011500Z
+DTEND:20270126T031500Z
+SUMMARY:UPrep Girls Varsity Basketball vs Highline
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-25_gv_highli
+ ne
+URL:https://upsn-live.github.io/#g-2027-01-25_gv_highline
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-29_gv_granitefalls@upsn-live.github.io
 DTSTAMP:20270129T000000Z
 DTSTART:20270130T003000Z

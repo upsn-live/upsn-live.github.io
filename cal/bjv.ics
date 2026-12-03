@@ -42,16 +42,6 @@ URL:https://upsn-live.github.io/#g-2026-12-07_bjv_cedarpark
 LOCATION:Cedar Park Christian School\, Bothell\, WA
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-11_bjv_kings@upsn-live.github.io
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T000000Z
-DTEND:20261212T020000Z
-SUMMARY:UPrep Boys JV Basketball vs King's
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-11_bjv_kings
-URL:https://upsn-live.github.io/#g-2026-12-11_bjv_kings
-LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-15_bjv_granitefalls@upsn-live.github.io
 DTSTAMP:20261215T000000Z
 DTSTART:20261216T010000Z
@@ -82,17 +72,6 @@ SUMMARY:UPrep Boys JV Basketball vs Eastside Prep
 DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
  page: https://upsn-live.github.io/#g-2027-01-08_bjv_eastsideprep
 URL:https://upsn-live.github.io/#g-2027-01-08_bjv_eastsideprep
-LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-01-09_bjv_granitefalls@upsn-live.github.io
-DTSTAMP:20270109T000000Z
-DTSTART:20270109T190000Z
-DTEND:20270109T210000Z
-SUMMARY:UPrep Boys JV Basketball vs Granite Falls
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-09_bjv_grani
- tefalls
-URL:https://upsn-live.github.io/#g-2027-01-09_bjv_granitefalls
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT

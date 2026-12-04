@@ -42,17 +42,6 @@ URL:https://upsn-live.github.io/#g-2026-12-04_gv_bush
 LOCATION:The Bush School\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-05_gv_highline@upsn-live.github.io
-DTSTAMP:20261205T000000Z
-DTSTART:20261205T223000Z
-DTEND:20261206T003000Z
-SUMMARY:UPrep Girls Varsity Basketball at Highline
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-05_gv_highli
- ne
-URL:https://upsn-live.github.io/#g-2026-12-05_gv_highline
-LOCATION:Highline High School\, Burien\, WA
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-08_gv_eastsideprep@upsn-live.github.io
 DTSTAMP:20261208T000000Z
 DTSTART:20261209T030000Z

@@ -366,7 +366,7 @@ function gameRow(g,now,opts={}){
   let right;
   if(final(g))right=res(g)+(safeUrl(g.replay)?'<a class="wpill" href="'+esc(g.replay)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Replay</a>':'');
   else if(isLive(g,now))right='<a class="btn sky small" href="'+YT+'/live">Watch</a>';
-  else if(past)right=conf(g,now)?'<a class="wpill" href="'+YT+'/streams"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Replay</a>':'<span class="tm" style="color:var(--muted)">Final TBA</span>';
+  else if(past)right='<span class="tm" style="color:var(--muted)">Score TBD</span>'+(conf(g,now)?'<a class="wpill" href="'+YT+'/streams"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Replay</a>':'');
   else right='<span class="tm">'+esc(g.time||'TBA')+'</span>'+(safeUrl(g.replay)&&g.upsn?'<a class="wpill" href="'+esc(g.replay)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Watch</a>':safeUrl(g.nfhs)?'<a class="wpill nf" href="'+esc(g.nfhs)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>NFHS</a>':'')+'';
   if(past&&!safeUrl(g.replay)&&safeUrl(g.nfhs))right+='<a class="wpill nf" href="'+esc(g.nfhs)+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>NFHS</a>';
   right+='<span class="ricons">'+(!past&&!opts.noCal?'<button class="sharei" type="button" data-cal="'+i+'" aria-expanded="false" aria-label="Add to calendar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg></button>':'')+'<button class="sharei" type="button" data-share="'+esc(gid(g))+'" aria-label="Share this game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button></span>';
@@ -461,7 +461,7 @@ const ics=g=>{const t=team(g.team),s0=start(g),e0=new Date(s0.getTime()+2*36e5),
 const gcal=g=>{const t=team(g.team),s0=start(g),e0=new Date(s0.getTime()+2*36e5),f=d=>d.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('UPrep '+t.name+' '+(g.ha==='at'?'at ':'vs ')+g.opp)+'&dates='+f(s0)+'/'+f(e0)+'&location='+encodeURIComponent(g.ha==='at'?g.opp:'UPrep Pumadome')+'&details='+encodeURIComponent('UPSN: '+YT)};
 let dl=null;if(window.claude&&claude.use)claude.use('downloads').then(d=>{dl=d}).catch(()=>{});
 views.scores=()=>{
-  const now=new Date(),done=sorted().filter(final).reverse();
+  const now=new Date(),done=sorted().filter(g=>final(g)||start(g).getTime()+2*36e5<now).reverse();
   const latest=done.slice(0,10);
   const first=sorted().find(g=>team(g.team).season==='Winter'&&start(g)>now);
   const ts=S.teams.filter(t=>t.sport==='Basketball'||done.some(g=>g.team===t.id));
@@ -473,7 +473,7 @@ views.scores=()=>{
   const stTeams=S.teams.filter(t=>S.standings[t.id]),stW=stTeams.filter(t=>t.season==='Winter'),stP=stTeams.filter(t=>t.season!=='Winter');
   const stOne=t=>{const h=standings(t.id);return '<h2 class="st">'+esc(t.name)+'</h2>'+(h?h.replace('<h2 class="st">Standings</h2>',''):'<div class="list"><div class="empty">Standings show up once league games start.</div></div>')};
   const standH=stW.map(stOne).join('')+(stP.length?'<details class="more"><summary>Fall standings</summary>'+stP.map(stOne).join('')+'</details>':'');
-  const latestH=latest.length?'<div class="list">'+latest.map(g=>gameRow(g,now)).join('')+'</div>':'<div class="list"><div class="empty">No final scores yet.</div></div>';
+  const latestH=latest.length?'<div class="list">'+latest.map(g=>gameRow(g,now)).join('')+'</div>':'<div class="list"><div class="empty">No results yet.</div></div>';
   return '<h1 class="vt">Scores</h1>'+recs+
   '<div class="ttabs" role="tablist">'+[['l','Latest'],['b','By team'],['t','Standings']].map(([k,n],i)=>'<button type="button" role="tab" data-tt="'+k+'" aria-selected="'+(i===0)+'">'+n+'</button>').join('')+'</div>'+
   '<div class="tpane" data-tp="l">'+latestH+'</div><div class="tpane" data-tp="b" hidden>'+sec+'</div><div class="tpane" data-tp="t" hidden>'+standH+'</div>';

@@ -19,6 +19,17 @@ URL:https://upsn-live.github.io/#g-2026-11-30_gjv_lynnwood
 LOCATION:Lynnwood High School\, Bothell\, WA
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-04_gjv_bearcreek@upsn-live.github.io
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:UPrep Girls JV Basketball at Bear Creek
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-04_gjv_bearc
+ reek
+URL:https://upsn-live.github.io/#g-2026-12-04_gjv_bearcreek
+LOCATION:The Bear Creek School\, Redmond\, WA
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11_gjv_granitefalls@upsn-live.github.io
 DTSTAMP:20261211T000000Z
 DTSTART:20261212T003000Z

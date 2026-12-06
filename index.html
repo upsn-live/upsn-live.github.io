@@ -375,7 +375,7 @@ function grouped(list,now,opts={}){
 
 /* ---------- views ---------- */
 const views={};
-function replayList(now){return sorted().filter(g=>start(g)<now&&(safeUrl(g.replay)||safeUrl(g.nfhs))).reverse()}
+function replayList(now){return sorted().filter(g=>start(g)<now&&g.upsn&&safeUrl(g.replay)).reverse()}
 function replaysStrip(now){
   const L=replayList(now).slice(0,10);if(!L.length)return '';
   return '<div class="rhead"><h2 class="st">Recent replays</h2><span><button class="rbtn" type="button" data-rs="-1" aria-label="Previous">&lsaquo;</button><button class="rbtn" type="button" data-rs="1" aria-label="Next">&rsaquo;</button></span></div><div class="rstrip" id="rstrip" tabindex="0">'+L.map(g=>{const t=team(g.team),u=safeUrl(g.replay)||g.nfhs,src=safeUrl(g.replay)?'UPSN':'NFHS',p=parts(g.date);

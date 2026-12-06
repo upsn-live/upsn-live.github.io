@@ -383,7 +383,7 @@ function replaysStrip(now){
 }
 views.home=()=>{
   const now=new Date(),all=sorted(),up=all.filter(g=>conf(g,now));
-  const live=up.find(g=>isLive(g,now)),next=live||up.find(g=>start(g)>now);
+  const live=up.find(g=>isLive(g,now)),firstAny=all.find(g=>start(g)>now);let next=live||up.find(g=>start(g)>now);if(!live&&next&&firstAny&&laDay(start(firstAny))<next.date)next=null;
   let board;
   const gline=(g,big)=>'<div class="ng"><small>'+esc(team(g.team).name)+' &middot; '+esc(g.time)+'</small>'+glink(g,'<span class="'+(big?'match':'match m2')+'">UPrep '+vsat(g)+'</span>')+'</div>';
   if(next){

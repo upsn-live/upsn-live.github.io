@@ -35,7 +35,7 @@ UID:2026-12-07_bv_cedarpark@upsn-live.github.io
 DTSTAMP:20261207T000000Z
 DTSTART:20261208T030000Z
 DTEND:20261208T050000Z
-SUMMARY:UPrep Boys Varsity Basketball at Cedar Park
+SUMMARY:UPrep Boys Varsity Basketball at Cedar Park (52-43)
 DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/cedar-park-christian
  -school-bothell-wa/gam918f419269\nGame page: https://upsn-live.github.io/
  #g-2026-12-07_bv_cedarpark
@@ -164,8 +164,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29_bv_northwest@upsn-live.github.io
 DTSTAMP:20270129T000000Z
-DTSTART:20270130T020000Z
-DTEND:20270130T040000Z
+DTSTART:20270130T030000Z
+DTEND:20270130T050000Z
 SUMMARY:UPrep Boys Varsity Basketball vs Northwest
 DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/@UPSN_live\nGame 
  page: https://upsn-live.github.io/#g-2027-01-29_bv_northwest

@@ -85,6 +85,17 @@ URL:https://upsn-live.github.io/#g-2027-01-20_gjv_tyee
 LOCATION:Tyee High School\, SeaTac\, WA
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-29_gjv_granitefalls@upsn-live.github.io
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+SUMMARY:UPrep Girls JV Basketball vs Granite Falls
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-29_gjv_grani
+ tefalls
+URL:https://upsn-live.github.io/#g-2027-01-29_gjv_granitefalls
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-01_gjv_bearcreek@upsn-live.github.io
 DTSTAMP:20270201T000000Z
 DTSTART:20270201T233000Z

@@ -78,8 +78,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12_bjv_bush@upsn-live.github.io
 DTSTAMP:20270112T000000Z
-DTSTART:20270113T000000Z
-DTEND:20270113T020000Z
+DTSTART:20270113T014500Z
+DTEND:20270113T034500Z
 SUMMARY:UPrep Boys JV Basketball at Bush
 DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-12_bjv_bush
 URL:https://upsn-live.github.io/#g-2027-01-12_bjv_bush
@@ -106,6 +106,17 @@ DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-19_bjv_bearc
  reek
 URL:https://upsn-live.github.io/#g-2027-01-19_bjv_bearcreek
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20_bjv_northwest@upsn-live.github.io
+DTSTAMP:20270120T000000Z
+DTSTART:20270120T231500Z
+DTEND:20270121T011500Z
+SUMMARY:UPrep Boys JV Basketball at Northwest
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-01-20_bjv_north
+ west
+URL:https://upsn-live.github.io/#g-2027-01-20_bjv_northwest
+LOCATION:The Northwest School\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26_bjv_cedarpark@upsn-live.github.io

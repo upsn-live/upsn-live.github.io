@@ -141,14 +141,14 @@ URL:https://upsn-live.github.io/#g-2027-01-28_bjv_northwest
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-02_bjv_kings@upsn-live.github.io
+UID:2027-02-02_bjv_tba@upsn-live.github.io
 DTSTAMP:20270202T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:UPrep Boys JV Basketball at King's
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-02-02_bjv_kings
-URL:https://upsn-live.github.io/#g-2027-02-02_bjv_kings
-LOCATION:King's High School\, Shoreline\, WA
+SUMMARY:UPrep Boys JV Basketball at TBA
+DESCRIPTION:Game page: https://upsn-live.github.io/#g-2027-02-02_bjv_tba
+URL:https://upsn-live.github.io/#g-2027-02-02_bjv_tba
+LOCATION:TBA High School\, WA
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05_bjv_bearcreek@upsn-live.github.io

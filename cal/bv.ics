@@ -47,7 +47,7 @@ UID:2026-12-09_bv_vashonisland@upsn-live.github.io
 DTSTAMP:20261209T000000Z
 DTSTART:20261210T023000Z
 DTEND:20261210T043000Z
-SUMMARY:UPrep Boys Varsity Basketball at Vashon Island
+SUMMARY:UPrep Boys Varsity Basketball at Vashon Island (61-55)
 DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-09_bv_vashon
  island
 URL:https://upsn-live.github.io/#g-2026-12-09_bv_vashonisland
@@ -70,8 +70,9 @@ DTSTAMP:20261215T000000Z
 DTSTART:20261216T023000Z
 DTEND:20261216T043000Z
 SUMMARY:UPrep Boys Varsity Basketball vs Granite Falls
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-12-15_bv_granit
- efalls
+DESCRIPTION:Watch: https://www.nfhsnetwork.com/events/university-prep-seat
+ tle-wa/gamdff43e9331\nGame page: https://upsn-live.github.io/#g-2026-12-1
+ 5_bv_granitefalls
 URL:https://upsn-live.github.io/#g-2026-12-15_bv_granitefalls
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT

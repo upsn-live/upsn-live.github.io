@@ -379,6 +379,7 @@ const hasGames=id=>S.games.some(g=>g.team===id);
 const tagH=t=>'<span class="tag" style="--c:'+esc(t.color)+'"><i></i>'+esc(t.name)+'</span>';
 function weekEnd(now){const d=new Date(laDay(now)+'T00:00:00Z'),w=d.getUTCDay();let add=(7-w)%7;if(w===6||w===0)add+=7;if(w===0)add=7;d.setUTCDate(d.getUTCDate()+add);return d.toISOString().slice(0,10)}
 const conf=(g,now)=>g.upsn&&g.date<=weekEnd(now);
+const dh=(d,now)=>d>=laDay(now)&&S.games.filter(g=>g.date===d&&g.upsn).length>1;
 const isLive=(g,now)=>conf(g,now)&&!final(g)&&now>=start(g)&&now<start(g).getTime()+100*6e4;
 function record(id){let w=0,l=0,lw=0,ll=0;S.games.filter(g=>g.team===id&&final(g)).forEach(g=>{const win=won(g);win?w++:l++;if(g.league)win?lw++:ll++});return{w,l,lw,ll}}
 function rel(date,now){const a=new Date(laDay(now)+'T00:00:00Z'),b=new Date(date+'T00:00:00Z');const n=Math.round((b-a)/864e5);return n===0?'Today':n===1?'Tomorrow':'In '+n+' days'}
@@ -502,12 +503,12 @@ views.schedule=()=>{
   const weeks=[...new Set(base.map(g=>mondayOf(g.date)))].sort();
   const lo=weeks[0]||cur,hi=weeks[weeks.length-1]||cur;
   if(wk<lo&&lo<=hi)wk=lo<cur?cur:lo;if(wk>hi)wk=hi>cur?cur:hi;
-  const end=addDays(wk,6),list=base.filter(g=>g.date>=wk&&g.date<=end&&(!only||conf(g,now)));
+  const end=addDays(wk,6),list=base.filter(g=>g.date>=wk&&g.date<=end&&(!only||g.upsn));
   const sp=parts(wk),ep=parts(end);window._wk={list:list,from:wk,to:end};
   const label=wk===cur?'This week':wk===addDays(cur,7)?'Next week':wk===addDays(cur,-7)?'Last week':'Week of '+sp.md;
   let body='';
   if(!list.length)body='<div class="list"><div class="empty">'+(only?'No UPSN broadcasts this week.':'No games this week.')+'</div></div>';
-  else{const byDay=L=>[...new Set(L.map(g=>g.date))].map(d=>{const dt=new Date(d+'T00:00:00Z');return '<div class="month">'+LONGDAY[dt.getUTCDay()]+', '+MON[dt.getUTCMonth()]+' '+dt.getUTCDate()+'</div><div class="list">'+L.filter(g=>g.date===d).map(g=>gameRow(g,now,{noTeam:f!=='all'})).join('')+'</div>'}).join('');
+  else{const byDay=L=>[...new Set(L.map(g=>g.date))].map(d=>{const dt=new Date(d+'T00:00:00Z');return '<div class="month">'+LONGDAY[dt.getUTCDay()]+', '+MON[dt.getUTCMonth()]+' '+dt.getUTCDate()+(dh(d,now)?' &middot; UPSN doubleheader':'')+'</div><div class="list">'+L.filter(g=>g.date===d).map(g=>gameRow(g,now,{noTeam:f!=='all'})).join('')+'</div>'}).join('');
     const isDone=g=>final(g)||start(g).getTime()+2*36e5<now;
     if(wk===cur&&list.some(isDone)){const done=list.filter(isDone),ahead=list.filter(g=>!isDone(g));
       body='<details class="earlier"><summary><span>Earlier this week</span><em>'+done.length+(done.length===1?' game':' games')+'</em></summary>'+byDay(done)+'<p class="note"><a href="#scores">All results in Scores &rsaquo;</a></p></details>'+(ahead.length?byDay(ahead):'<div class="list"><div class="empty">That\'s it for this week. Next week\'s games are one tap away.</div></div>')}

@@ -710,7 +710,7 @@ function teamView(id){
   return html;
 }
 views.more=()=>'<h1 class="vt">More</h1><p class="sub">Everything else UPSN.</p><div class="mlist">'+
-  [['crewhub','Crew hub','Sign in for your games and prep checklists'],['replays','Replays','Past broadcasts by team'],['scouting','Scouting Report','Weekly preview show and Play of the Week'],['recap','Season recap','Winter so far, team by team'],['crew','Crew','Everyone behind every broadcast'],['join','Join the crew','No experience needed'],['signup','Crew sign-up','Pick your games and roles'],['contact','Contact','Story tips, shoutouts and corrections'],['about','About','Mission, how to watch, guidelines, FAQ'],['update','Update the site','For the UPSN team']]
+  [['crewhub','Crew hub','Sign in for your games and prep checklists'],['replays','Replays','Past broadcasts by team'],['scouting','Scouting Report','Weekly preview show and Play of the Week'],['recap','Season recap','Winter so far, team by team'],['crew','Crew','Everyone behind every broadcast'],['join','Join the crew','No experience needed'],['contact','Contact','Story tips, shoutouts and corrections'],['about','About','Mission, how to watch, guidelines, FAQ'],['update','Update the site','For the UPSN team']]
   .filter(([h])=>h!=='update'||onClaude).map(([h,b,s])=>'<a href="#'+h+'"><span><b>'+b+'</b><span>'+s+'</span></span><em>&rsaquo;</em></a>').join('')+'</div>';
 const recapPage=(sea)=>{
   const now=new Date(),T=sea===SEA?BB:S.teams.filter(t=>t.season===sea&&S.games.some(g=>g.team===t.id)),F=id=>sorted().filter(g=>g.team===id&&final(g));
@@ -762,9 +762,10 @@ const SROLES=['Play-by-play','Color','Director'];
 const signGames=()=>{const SU=S.signup||{},now=new Date();return sorted().filter(g=>g.upsn&&start(g)>now&&(!SU.month||g.date.startsWith(SU.month)))};
 const openRoles=g=>{const o=(S.signup&&S.signup.open)||{};return o[gid(g)]||SROLES};
 views.signup=()=>{const SU=S.signup||{},G=signGames();
-  const head='<a class="back" href="#more">&lsaquo; More</a><h1 class="vt">'+esc(SU.title||'Crew sign-up')+'</h1><p class="sub">Tick every role you want at each game. Taken spots are greyed out. All games are at the Pumadome.</p>';
+  if(!unlocked())return '<a class="back" href="#crewhub">&lsaquo; Crew hub</a><div class="list"><div class="empty">Enter the crew code in the Crew hub first.</div></div>';
+  const head='<a class="back" href="#crewhub">&lsaquo; Crew hub</a><h1 class="vt">'+esc(SU.title||'Crew sign-up')+'</h1><p class="sub">Tick every role you want at each game. Taken spots are greyed out. All games are at the Pumadome.</p>';
   if(!G.length)return head+'<div class="list"><div class="empty">No open games right now. Check back soon.</div></div>';
-  return head+'<form class="ed" id="signupf"><label>Name<input name="name" required autocomplete="name"></label>'+
+  return head+'<form class="ed" id="signupf"><label>Name<input name="name" required autocomplete="name" value="'+esc(me()||'')+'"></label>'+
     G.map(g=>{const t=team(g.team),p=parts(g.date),op=openRoles(g);return '<fieldset class="eg"><legend class="n" style="padding:0">'+p.dow+' '+p.md+' &middot; '+esc(t.short||t.name)+' '+vsat(g)+', '+esc(g.time)+'</legend>'+SROLES.map(r=>{const ok=op.includes(r);return '<label class="ck'+(ok?'':' off')+'"><input type="checkbox" name="pick" value="'+esc(gid(g)+'|'+r)+'"'+(ok?'':' disabled')+'> '+r+(ok?'':' (taken)')+'</label>'}).join('')+'</fieldset>'}).join('')+
     '<label>Anything else<input name="extra"></label><p class="note" id="signupmsg" style="margin:0" role="status"></p><button class="btn sky" type="submit">Write my message</button></form>'+sendBox('signupsend')};
 views.join=()=>'<a class="back" href="#more">&lsaquo; More</a><h1 class="vt">Join the crew</h1><p class="sub">No experience needed. Everything is learned on the job, with training before each season.</p>'+
@@ -813,6 +814,7 @@ views.crewhub=()=>{
   html+='<p class="sub">Hi '+esc(me())+'. <button class="linkbtn" type="button" id="whochange">Not you?</button></p>';
   html+='<h2 class="st">Your games</h2>'+(up.length?'<div class="tlist">'+up.map(card).join('')+'</div>':'<div class="list"><div class="empty">No games assigned yet.</div></div>');
   if(past.length)html+='<details class="more" style="margin-top:12px"><summary>Past games ('+past.length+')</summary><div class="tlist">'+past.map(card).join('')+'</div></details>';
+  if(signGames().length)html+='<h2 class="st">Sign up</h2><div class="mlist"><a href="#signup"><span><b>'+esc((S.signup&&S.signup.title)||'Crew sign-up')+'</b><span>Pick your games and roles</span></span><em>&rsaquo;</em></a></div>';
   const R=S.resources||[];
   html+='<h2 class="st">Resources</h2><div class="mlist">'+R.map(r=>'<a href="'+(safeUrl(r[1])||(String(r[1]).startsWith('#')?esc(r[1]):'#crewhub'))+'"><span><b>'+esc(r[0])+'</b><span>'+esc(r[2]||'')+'</span></span><em>&rsaquo;</em></a>').join('')+'</div>';
   html+='<p class="note"><button class="linkbtn" type="button" id="crewlock">Lock the crew hub on this device</button></p>';

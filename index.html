@@ -529,6 +529,67 @@ h2.st{letter-spacing:-.005em}
 .supst.need{background:#E5484D;color:#fff}.supst.ok{background:color-mix(in srgb,var(--win) 18%,var(--surface));color:var(--win)}
 .crow[style]{box-shadow:inset 4px 0 0 var(--tc)}
 @media (min-width:760px){.sup-top{grid-template-columns:minmax(0,1fr) auto;align-items:center}}
+
+/* ===== v2.2 custom Home ===== */
+.rs-card .rolebtn[data-r=custom]{grid-column:1/-1}
+.gdtag{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--sunk);border-radius:999px;padding:6px 12px;margin:0 0 10px}
+.gdtag i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.csec+.csec{margin-top:14px}.csec>.rhead:first-child h2.st,.csec>h2.st:first-child{margin-top:8px}
+.cuse{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}.cuse b{display:block}.cuse p{margin:2px 0 0}
+.cust .crw{display:grid;grid-template-columns:40px minmax(0,1fr);grid-template-areas:"m t" "m w";gap:8px 12px;align-items:center;padding:12px 14px;border-top:1px solid var(--line)}
+.cust .crw:first-child{border-top:0}
+.crm{grid-area:m;display:grid;gap:4px}
+.cmv{width:40px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--sunk);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.cmv:disabled{opacity:.35;cursor:default}
+.cmv svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.crt{grid-area:t}.crt b{display:block;font-size:16px;font-weight:800}.crt small{display:block;font-size:13px;color:var(--muted)}
+.cwhen{grid-area:w;justify-self:start}
+.crw.off .crt{opacity:.55}
+@media (min-width:640px){.cust .crw{grid-template-columns:40px minmax(0,1fr) auto;grid-template-areas:"m t w"}}
+
+/* ===== v2.2 motion: moments, once, short ===== */
+.added{border-color:var(--win)!important;color:var(--win)!important}
+.ck{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px;margin-right:4px}
+tr.climb td:nth-child(2)::after{content:"  \25B2 " attr(data-up);color:var(--win);font-weight:800;font-size:12px;white-space:nowrap}
+#toast{transition:opacity .2s,transform .32s cubic-bezier(.2,1.4,.4,1)}
+.burst{position:fixed;inset:0;pointer-events:none;z-index:70;overflow:hidden}
+.burst i{position:absolute;top:-16px;left:var(--x);width:9px;height:14px;border-radius:2px;opacity:0}
+@media (prefers-reduced-motion:no-preference){
+ :root:not(.rm) .ck path{stroke-dasharray:24;stroke-dashoffset:24;animation:draw .35s ease-out forwards}
+ :root:not(.rm) .cd b.flip{animation:flipd .38s cubic-bezier(.3,.7,.4,1)}
+ :root:not(.rm) .tabbar svg.bump{animation:bump .4s cubic-bezier(.3,1.6,.5,1)}
+ :root:not(.rm).enter .sbc::before{transform-origin:top;animation:filly .55s .15s cubic-bezier(.3,.7,.3,1) both}
+ :root:not(.rm).enter .row.v2r::before{transform-origin:top;animation:filly .45s cubic-bezier(.3,.7,.3,1) both}
+ :root:not(.rm).enter .mc-side.us{animation:inL .5s cubic-bezier(.2,.8,.3,1) both}
+ :root:not(.rm).enter .mc-side.them{animation:inR .5s cubic-bezier(.2,.8,.3,1) both}
+ :root:not(.rm).enter .mvs{animation:pop .4s .3s cubic-bezier(.3,1.6,.5,1) both}
+ :root:not(.rm).enter .holst i{animation:stripe .5s cubic-bezier(.2,.8,.3,1) both}
+ :root:not(.rm).enter .holst i:nth-child(2){animation-delay:.05s}:root:not(.rm).enter .holst i:nth-child(3){animation-delay:.1s}:root:not(.rm).enter .holst i:nth-child(4){animation-delay:.15s}:root:not(.rm).enter .holst i:nth-child(5){animation-delay:.2s}
+ :root:not(.rm).enter tr.climb{animation:climb .7s .2s cubic-bezier(.2,.8,.3,1) both}
+ :root:not(.rm).stag #view>*{animation:up .45s cubic-bezier(.2,.8,.3,1) both}
+ :root:not(.rm).stag #view>*:nth-child(2){animation-delay:.05s}:root:not(.rm).stag #view>*:nth-child(3){animation-delay:.1s}:root:not(.rm).stag #view>*:nth-child(4){animation-delay:.15s}:root:not(.rm).stag #view>*:nth-child(5){animation-delay:.2s}:root:not(.rm).stag #view>*:nth-child(6){animation-delay:.25s}:root:not(.rm).stag #view>*:nth-child(n+7){animation-delay:.3s}
+ :root:not(.rm) .flipin{animation:flipin .7s cubic-bezier(.3,.7,.3,1);transform-origin:center;backface-visibility:hidden}
+ :root:not(.rm) .dayh.today.glow{animation:glow 1.4s ease-out}
+ :root:not(.rm) .topbar.sheen{position:relative;overflow:hidden}
+ :root:not(.rm) .topbar.sheen::after{content:"";position:absolute;top:0;bottom:0;left:-30%;width:22%;background:linear-gradient(90deg,transparent,rgba(126,200,227,.45),transparent);transform:skewX(-18deg);animation:sheen 1.8s .4s ease-in-out both;pointer-events:none}
+ :root:not(.rm) .crw.moved{animation:moved .45s ease-out}
+ :root:not(.rm) .burst i{animation:fall 1.6s var(--d) cubic-bezier(.25,.6,.4,1) forwards}
+}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes flipd{0%{transform:perspective(200px) rotateX(70deg);opacity:.2}100%{transform:none;opacity:1}}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.22) translateY(-2px)}100%{transform:none}}
+@keyframes filly{from{transform:scaleY(0)}to{transform:none}}
+@keyframes inL{from{transform:translateX(-40px);opacity:0}to{transform:none;opacity:1}}
+@keyframes inR{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{from{transform:skewX(-10deg) scale(.4);opacity:0}to{transform:skewX(-10deg);opacity:1}}
+@keyframes stripe{from{transform:skewX(-14deg) translateX(120px);opacity:0}}
+@keyframes climb{from{transform:translateY(100%);background:color-mix(in srgb,var(--win) 25%,transparent)}to{transform:none}}
+@keyframes up{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@keyframes flipin{0%{transform:perspective(800px) rotateX(-90deg)}60%{transform:perspective(800px) rotateX(12deg)}100%{transform:none}}
+@keyframes glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--sky) 70%,transparent)}100%{box-shadow:0 0 0 14px transparent}}
+@keyframes sheen{to{left:120%}}
+@keyframes moved{from{background:color-mix(in srgb,var(--sky) 22%,transparent)}to{background:transparent}}
+@keyframes fall{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--dx),105vh) rotate(var(--r))}}
 </style></head><body><template id="shell">
 <header class="topbar" role="banner"><div class="wrap"><a href="#home" aria-label="UPSN home"><img src="data:image/webp;base64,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" alt="UPSN"></a><span class="tbr"><span id="livebadge"></span><a class="gear soc" href="https://www.youtube.com/@UPSN_live" target="_blank" rel="noopener" aria-label="UPSN on YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"></path></svg></a><a class="gear soc" href="https://www.instagram.com/upsn_live/" target="_blank" rel="noopener" aria-label="UPSN on Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"></circle></svg></a><a class="gear" href="#settings" aria-label="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg></a></span></div></header>
 <div id="livebar" role="region" aria-label="Live now" aria-live="polite"></div><main class="wrap" id="view"></main>
@@ -537,7 +598,7 @@ h2.st{letter-spacing:-.005em}
 <div class="fcol"><h2>Pumas</h2><a href="#games">Games</a><a href="#games-standings">Standings</a><a href="#teams">Teams</a><a href="#recap">Season recap</a><a href="https://www.universityprep.org" target="_blank" rel="noopener">UPrep site</a></div>
 <div class="fcol"><h2>About</h2><a href="#about">About UPSN</a><a href="#crew">Crew</a><a href="#join">Join the crew</a><a href="#contact">Contact</a></div></div>
 <div class="fcrew"><a href="#crewhub">Crew hub</a></div>
-<div class="fbot"><span>© 2026 University Prep Sports Network. Seattle, WA.</span><span>Founded by Zinedine Smith and Desmond Payne-Goldman &middot; v2.1.1</span></div></div></footer>
+<div class="fbot"><span>© 2026 University Prep Sports Network. Seattle, WA.</span><span>Founded by Zinedine Smith and Desmond Payne-Goldman &middot; v2.2</span></div></div></footer>
 <nav class="tabbar" aria-label="Sections"><div class="in">
 <a href="#home" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
 <a href="#games" data-tab="games"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Games</a>
@@ -778,7 +839,7 @@ views.home=()=>{
   '<h2 class="st">Follow UPSN</h2><div class="follow2"><a class="btn ink" href="'+YT+'">YouTube @UPSN_live</a><a class="btn line" href="'+IG+'">Instagram @upsn_live</a></div>'+(standalone()||!isMobile()?'':'<a class="getapp" href="#install"><span class="gi"></span><span><b>Get the UPSN app</b><span>Add it to your home screen in 3 taps</span></span><em>&rsaquo;</em></a>');
 };
 function tick(){const el=$('cd');if(!el)return;let ms=+el.dataset.t-Date.now();if(ms<=0){show(true);return}const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),sec=Math.floor(ms%6e4/1e3);el.innerHTML=[[d,'days'],[h,'hrs'],[m,'min']].concat(pref.rm?[]:[[sec,'sec']]).map(([v,l])=>'<span><b>'+String(v).padStart(2,'0')+'</b><i>'+l+'</i></span>').join('')}
-setInterval(tick,1000);
+setInterval(()=>tick(),1000);
 const mondayOf=ds=>{const d=new Date(ds+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10)};
 const addDays=(ds,n)=>{const d=new Date(ds+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const LONGDAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -1244,7 +1305,7 @@ window.addEventListener('hashchange',()=>{show();try{window.goatcounter&&window.
 if(location.hostname==='upsn-live.github.io'){try{const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://upsn.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.head.appendChild(s)}catch(e){}}
 V.addEventListener('keydown',e=>{if(e.target.id==='rstrip'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();e.target.scrollBy({left:(e.key==='ArrowRight'?1:-1)*e.target.clientWidth*0.8,behavior:'smooth'})}});
 /* ---------- v2.0: modes, Games, matchup cards, scoreboards, live takeover, game night ---------- */
-const VER='v2.1.1';
+const VER='v2.2';
 const IC={
  fan:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l6 4V6L6 10z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
  parent:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 20c.6-3.6 2.8-5.5 5.5-5.5s4.9 1.9 5.5 5.5M13.5 20c.4-2.6 1.8-4 3.5-4s3.1 1.4 3.5 4"/></svg>',
@@ -1336,12 +1397,11 @@ function sbStrip(L,title,more){if(!L.length)return '';return '<div class="rhead"
 const _home1=views.home;
 const homeParts=()=>{const h=_home1(),i=h.indexOf('<div class="hcols">');return{h,pre:i>=0?h.slice(0,i):'',full:h}};
 const pick=(h,re)=>{const m=h.match(re);return m?m[0]:''};
-const modeBar=()=>{const r=role();return '<div class="modebar"><span class="mb-i">'+IC[r]+'</span><span class="mb-t"><small>Viewing as</small><b>'+ROLE[r][0]+'</b></span><button type="button" class="mb-c" data-roleopen="1">Change</button></div>'};
+const modeBar=()=>{const r=role();return '<div class="modebar"><span class="mb-i">'+IC[r]+'</span><span class="mb-t"><small>Viewing as</small><b>'+ROLE[r][0]+'</b></span>'+(r==='custom'?'<a class="mb-c" href="#customize">Edit</a>':'')+'<button type="button" class="mb-c" data-roleopen="1">Change</button></div>'};
 const followBlock=()=>'<h2 class="st">Follow UPSN</h2><div class="follow2"><a class="btn ink" href="'+YT+'">YouTube @UPSN_live</a><a class="btn line" href="'+IG+'">Instagram @upsn_live</a></div>'+(standalone()||!isMobile()?'':'<a class="getapp" href="#install"><span class="gi"></span><span><b>Get the UPSN app</b><span>Add it to your home screen in 3 taps</span></span><em>&rsaquo;</em></a>');
 const teamPicker=(multi)=>'<div class="tpick">'+BB.map(t=>'<button type="button" class="tpb'+(favs().includes(t.id)?' on':'')+'" data-pfav="'+t.id+'" data-multi="'+(multi?1:0)+'"'+tstyle(t)+'><span class="swatch'+(t.dark?' dk':'')+'" style="--c:'+esc(t.color)+'">'+esc(t.abbr)+'</span><b>'+esc(t.name)+'</b></button>').join('')+'</div>';
 
-function homeFan(now){
-  const P=homeParts();let h=P.full;
+function heroFan(now){
   const all=sorted(),live=all.find(g=>g.upsn&&isLive(g,now)),nextAny=all.find(g=>start(g)>now);
   const nextU=all.find(g=>g.upsn&&conf(g,now)&&start(g)>now);
   let hero;
@@ -1350,6 +1410,11 @@ function homeFan(now){
   else if(nextAny){const nu=all.find(g=>g.upsn&&start(g)>now);
     hero=matchCard(nextAny,now,{eye:team(nextAny.team).name,tag:'Next UPrep game',rel:1,call:false,extra:nu&&nu!==nextAny?'<a class="nextupsn" href="#g-'+esc(gid(nu))+'"><small>Next on UPSN</small><b>'+esc(team(nu.team).short||team(nu.team).name)+' '+vsat(nu)+'</b><span>'+parts(nu.date).dow+' '+parts(nu.date).md+' &middot; '+esc(nu.time)+' &middot; '+rel(nu.date,now)+'</span><em>&rsaquo;</em></a>':''})}
   else hero='<div class="mcard"><div class="mc-eye"><span class="mc-team"><i></i>Season complete</span></div><h2 class="lto-h">Thanks for watching</h2><div class="mc-acts"><a class="mcb pri" href="'+YT+'">Watch replays</a></div></div>';
+  return hero;
+}
+function homeFan(now){
+  const P=homeParts();let h=P.full;
+  const hero=heroFan(now);
   const b0=h.indexOf('<div class="board'),b1=h.indexOf('<div class="grid2 hside">');
   if(b0>=0&&b1>b0)h=h.slice(0,b0)+hero+h.slice(b1);
   h=h.replace(/<a class="card lastres"[\s\S]*?<\/a>/,'');
@@ -1479,7 +1544,7 @@ const _tv1=teamView;teamView=function(id){const t=team(id);return '<div class="t
 /* settings: how you follow, game night */
 const _set1=views.settings;
 views.settings=()=>{let h=_set1();
-  const roles='<h2 class="st">How you follow</h2><div class="setsec rolesec"><div class="rolegrid one">'+Object.keys(ROLE).map(k=>'<button type="button" class="rolebtn" data-set="role" data-v="'+k+'" aria-pressed="'+(role()===k)+'">'+IC[k]+'<span><b>'+ROLE[k][0]+'</b><small>'+ROLE[k][1]+'</small></span></button>').join('')+'</div><p class="note" style="margin:10px 0 0">Changes what Home shows first. Pick your teams under My teams.</p></div>';
+  const roles='<h2 class="st">How you follow</h2><div class="setsec rolesec"><div class="rolegrid one">'+Object.keys(ROLE).map(k=>'<button type="button" class="rolebtn" data-set="role" data-v="'+k+'" aria-pressed="'+(role()===k)+'">'+IC[k]+'<span><b>'+ROLE[k][0]+'</b><small>'+ROLE[k][1]+'</small></span></button>').join('')+'</div><p class="note" style="margin:10px 0 0">Changes what Home shows first. Pick your teams under My teams.</p><p style="margin:6px 0 0"><a class="linkbtn" href="#customize">Customize Home</a></p></div>';
   h=h.replace('<h2 class="st">Appearance</h2>',roles+'<h2 class="st">Appearance</h2>');
   h=h.replace('<div class="setrow"><span><b>Text size</b>','<div class="setrow"><span><b>Game night look</b><small>Dark after 6 PM when Mode is Auto</small></span><input type="checkbox" class="sw" data-sw="night"'+(pref.night!==false?' checked':'')+' aria-label="Game night look"></div><div class="setrow"><span><b>Text size</b>');
   h=h.replace("data-set=\"start\" data-v=\"schedule\" aria-pressed=\"","data-set=\"start\" data-v=\"games\" aria-pressed=\"").replace('>Schedule</button>','>Games</button>');
@@ -1501,10 +1566,10 @@ function roleSheet(step){
   const draw=s=>{const multi=sel==='parent';
     d.innerHTML='<div class="rs-bk"></div><div class="rs-card">'+(s===1?'<div class="rs-logo"></div><h2 id="rs-h">How do you follow the Pumas?</h2><p>We\'ll set up Home for you. You can change this any time in Settings.</p><div class="rolegrid">'+Object.keys(ROLE).map(k=>'<button type="button" class="rolebtn" data-r="'+k+'" aria-pressed="'+(sel===k)+'">'+IC[k]+'<span><b>'+ROLE[k][0]+'</b><small>'+ROLE[k][1]+'</small></span></button>').join('')+'</div><div class="rs-bar"><button type="button" class="linkbtn" data-rs-skip="1">Skip for now</button><button type="button" class="btn sky small" data-rs-next="1"'+(sel?'':' disabled')+'>Continue</button></div>'
       :'<h2 id="rs-h">'+(multi?'Which teams is your athlete on?':'Which team do you play on or coach?')+'</h2><p>'+(multi?'Pick all that apply.':'Pick one.')+'</p><div class="tpick">'+BB.map(t=>'<button type="button" class="tpb'+(tm.has(t.id)?' on':'')+'" data-t="'+t.id+'"'+tstyle(t)+' aria-pressed="'+tm.has(t.id)+'"><span class="swatch'+(t.dark?' dk':'')+'" style="--c:'+esc(t.color)+'">'+esc(t.abbr)+'</span><b>'+esc(t.name)+'</b></button>').join('')+'</div><div class="rs-bar"><button type="button" class="linkbtn" data-rs-back="1">Back</button><button type="button" class="btn sky small" data-rs-done="1"'+(tm.size?'':' disabled')+'>Done</button></div>')+'</div>'};
-  const close=save=>{if(save){pref.role=sel||'fan';if(sel==='parent'||sel==='athlete')pref.fav=[...new Set([...(pref.fav||[]).filter(id=>!BB.some(t=>t.id===id)),...tm])];pref.gf=undefined;savePref();try{localStorage.setItem('upsn-rs','1')}catch(e){}}d.classList.remove('on');setTimeout(()=>d.remove(),220);show(true)};
+  const close=save=>{if(save){pref.role=sel||'fan';if(sel==='parent'||sel==='athlete')pref.fav=[...new Set([...(pref.fav||[]).filter(id=>!BB.some(t=>t.id===id)),...tm])];pref.gf=undefined;savePref();try{localStorage.setItem('upsn-rs','1')}catch(e){}}d.classList.remove('on');setTimeout(()=>d.remove(),220);show(true);if(save)stagger()};
   d.addEventListener('click',e=>{const r=e.target.closest('[data-r]');if(r){sel=r.dataset.r;draw(1);const h2=d.querySelector('[data-r="'+sel+'"]');h2&&h2.focus();return}
     const tb=e.target.closest('[data-t]');if(tb){const id=tb.dataset.t;if(sel==='athlete'){tm=new Set([id])}else tm.has(id)?tm.delete(id):tm.add(id);draw(2);return}
-    if(e.target.closest('[data-rs-next]')){if(sel==='parent'||sel==='athlete')draw(2);else close(true);return}
+    if(e.target.closest('[data-rs-next]')){if(sel==='parent'||sel==='athlete')draw(2);else{close(true);if(sel==='custom')setTimeout(()=>{location.hash='#customize'},240)}return}
     if(e.target.closest('[data-rs-back]')){draw(1);return}
     if(e.target.closest('[data-rs-done]')){close(true);return}
     if(e.target.closest('[data-rs-skip]')||e.target.classList.contains('rs-bk')){if(!pref.role){pref.role='fan';savePref()}try{localStorage.setItem('upsn-rs','1')}catch(err){}close(false)}});
@@ -1529,6 +1594,101 @@ show=function(keep){_show1(keep);
   if(!keep&&(r==='games'||r==='schedule'||r==='scores')){const el=$('today');if(el){const y=el.getBoundingClientRect().top+window.scrollY-(document.documentElement.classList.contains('desk')?84:12);window.scrollTo(0,Math.max(0,y))}}
   lastTab=tab;
 };
+
+/* ---------- v2.2: Custom Home, motion that marks moments ---------- */
+ROLE.custom=['Custom','Pick what Home shows, in what order, and when'];
+IC.custom='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>';
+const motionOK=()=>{try{return !pref.rm&&!matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return !pref.rm}};
+const LSJ=(k,d)=>{try{return JSON.parse(LS.get(k)||'')||d}catch(e){return d}};
+const isGameDay=now=>{const d=laDay(now),T=myTeams();return curGames().some(g=>g.date===d&&(!T.length||T.includes(g.team)))};
+
+/* Custom Home: sections, order, and when each shows */
+const SECS=[['next','Next game','The next game, or the live stream when UPSN is live'],['myteam','My team','Record, league place and form for your first team'],['results','Latest results','Final scores as scoreboard cards'],['standings','League standings','Where each team stands'],['week','This week','The week at a glance'],['coming','Coming up','The next games for every team'],['replays','Replays','Recent UPSN broadcasts'],['film','My team\'s film','Replays of your team\'s games'],['crew','My crew calls','Your next call, for UPSN crew'],['sup','Supervisor sign-ups','Games that still need an adult'],['follow','Follow UPSN','YouTube and Instagram']];
+const CDEF=[['next','a'],['results','a'],['standings','a'],['week','a'],['coming','a'],['replays','a'],['myteam','o'],['film','o'],['crew','o'],['sup','o'],['follow','a']];
+function cust(){let c=Array.isArray(pref.custom)?pref.custom.filter(x=>Array.isArray(x)&&SECS.some(s=>s[0]===x[0])&&['a','g','o'].includes(x[1])).map(x=>x.slice()):CDEF.map(x=>x.slice());SECS.forEach(s=>{if(!c.some(x=>x[0]===s[0]))c.push([s[0],'o'])});return c}
+function bandOf(id){const t=team(id);if(!t)return '';const r=record(id),pl=place(id),fl=formLine(id);
+  return '<div class="aband"'+tstyle(t)+'><div class="ab-l"><small>'+esc(t.season)+' &middot; '+esc(t.league||'')+'</small><h2>'+esc(t.name)+'</h2>'+(pl?'<span>'+pl.txt+'</span>':'')+'</div><div class="ab-r"><b>'+recShow(id,r.w+'-'+r.l)+'</b><span>'+(r.lw+r.ll?recShow(id,'League '+r.lw+'-'+r.ll):'Overall')+'</span></div>'+(fl&&!pref.hide?'<div class="ab-f">'+fl+'</div>':'')+'</div>'}
+function filmOf(id,now){const F=sorted().filter(g=>g.team===id&&start(g)<now&&safeUrl(g.replay)).reverse();if(!F.length)return '';
+  return '<div class="rhead"><h2 class="st">'+esc(team(id).short||team(id).name)+' film</h2></div><div class="rstrip">'+F.slice(0,10).map(g=>{const p=parts(g.date);return '<a class="rcard" href="'+esc(g.replay)+'"><span class="rplay">&#9654;</span><span class="rt">'+p.dow+' '+p.md+'</span><b>'+vsat(g)+'</b><span class="rs">'+(final(g)?res(g):'')+'</span><span class="rsrc">'+(g.upsn?'UPSN':'NFHS')+'</span></a>'}).join('')+'</div>'}
+function crewOf(now){if(!unlocked()||!me())return '<a class="card cso" href="#crewhub"><h3>My crew calls</h3><div class="big" style="font-size:20px;white-space:normal">Open the Crew hub</div><p>Enter the crew code and pick your name to see your calls here.</p></a>';
+  const g=sorted().find(x=>x.upsn&&start(x).getTime()+3*36e5>now&&myRoles(x).length);if(!g)return '<div class="card"><h3>My crew calls</h3><p>No games assigned yet.</p></div>';
+  const t=team(g.team),p=parts(g.date),rs=myRoles(g).map(k=>ROLES.find(x=>x[0]===k)[1]);
+  return '<div class="ccard"'+tstyle(t)+'><div class="mc-eye"><span class="mc-team"><i></i>Your next call</span><span class="mc-tag">'+esc(rs.join(', '))+'</span></div><h2>'+esc(t.short||t.name)+' '+vsat(g)+'</h2><div class="cc-times"><div><small>Crew call</small><b>'+callTime(g)+'</b></div><div><small>Tip</small><b>'+esc(g.time)+'</b></div><div><small>Day</small><b>'+p.dow+' '+p.md+'</b></div></div><div class="mc-acts"><a class="mcb pri" href="#prep-'+gkey(g)+'">Crew and checklist</a></div></div>'}
+function secOf(k,now,H){const T=myTeams();switch(k){
+  case 'next':return heroFan(now);
+  case 'myteam':return T[0]?bandOf(T[0]):'<a class="card cso" href="#settings"><h3>My team</h3><p>Pick your teams in Settings to show your team here.</p></a>';
+  case 'results':return sbStrip(curGames().filter(final).reverse().slice(0,8),'Latest results',['#games','All games &rsaquo;']);
+  case 'standings':return pick(H,/<a class="card stcard"[\s\S]*?<\/a>/);
+  case 'week':return pick(H,/<a class="card weekcard"[\s\S]*?<\/a>/);
+  case 'coming':return pick(H,/<div class="rhead"><h2 class="st">Coming up<\/h2><\/div><div class="rstrip upstrip">[\s\S]*?<\/a><\/div>/);
+  case 'replays':return replaysStrip(now);
+  case 'film':return T[0]?filmOf(T[0],now):'';
+  case 'crew':return crewOf(now);
+  case 'sup':return supBlock(now,false);
+  case 'follow':return followBlock();}return ''}
+function homeCustom(now){
+  const H=_home1(),i=H.indexOf('<div class="hcols">'),pre=(i>=0?H.slice(0,i):'').replace('<h1 class="sr">',modeBar()+'<h1 class="sr">'),gd=isGameDay(now);
+  let body='';cust().forEach(([k,w])=>{if(w==='o'||w==='g'&&!gd)return;const x=secOf(k,now,H);if(x)body+='<div class="csec">'+x+'</div>'});
+  if(!body)body='<div class="card"><h3>Nothing on Home yet</h3><p>Turn on a few sections and they show up here.</p></div>';
+  return pre+(gd?'<div class="gdtag"><i></i>Game day</div>':'')+body+'<p class="pswitch"><a class="linkbtn" href="#customize">Customize Home</a></p>';
+}
+const _hv2=views.home;views.home=()=>role()==='custom'?homeCustom(new Date()):_hv2();
+views.customize=()=>{const c=cust();
+  return '<a class="back" href="#home">&lsaquo; Home</a><h1 class="vt">Customize Home</h1><p class="sub">Choose what Home shows, in what order, and when. Game days are days '+(myTeams().length?'your teams play':'any Pumas team plays')+'.</p>'+
+  (role()!=='custom'?'<div class="card cuse"><div><b>You\'re viewing as '+ROLE[role()][0]+'</b><p>These choices take over Home once you switch to Custom.</p></div><button class="btn sky small" type="button" data-set="role" data-v="custom">Use Custom</button></div>':'')+
+  '<div class="list cust">'+c.map(([k,w],i)=>{const s=SECS.find(x=>x[0]===k);return '<div class="crw'+(w==='o'?' off':'')+'"><div class="crm"><button type="button" class="cmv" data-cmv="'+i+'" data-d="-1" aria-label="Move '+s[1]+' up"'+(i===0?' disabled':'')+'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg></button><button type="button" class="cmv" data-cmv="'+i+'" data-d="1" aria-label="Move '+s[1]+' down"'+(i===c.length-1?' disabled':'')+'><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10l6 6 6-6"/></svg></button></div><div class="crt"><b>'+s[1]+'</b><small>'+s[2]+'</small></div><div class="seg2 cwhen" role="group" aria-label="When to show '+s[1]+'">'+[['a','Always'],['g','Game days'],['o','Off']].map(([v,n])=>'<button type="button" data-cw="'+i+'" data-v="'+v+'" aria-pressed="'+(w===v)+'">'+n+'</button>').join('')+'</div></div>'}).join('')+'</div>'+
+  '<p class="note">My team, team film and crew calls use the teams and crew name you picked.</p><p class="pswitch"><button class="linkbtn" type="button" data-creset="1">Reset to default</button></p>'};
+TITLES.customize='Customize Home';TAB.customize='home';
+
+/* motion helpers */
+function stagger(){if(!motionOK())return;const r=document.documentElement;r.classList.remove('stag');void r.offsetWidth;r.classList.add('stag');clearTimeout(stagger.h);stagger.h=setTimeout(()=>r.classList.remove('stag'),1400)}
+function countUps(){if(!motionOK())return;const seen=new Set(LSJ('upsn-cu',[]));let add=false;
+  V.querySelectorAll('.sbc .sb-l em, .row.v2r .sc b, .mc-n .msc').forEach((el,i)=>{const a=el.closest('a[href^="#g-"]')||(el.closest('.row')&&el.closest('.row').querySelector('.rlink'))||el.closest('.mcard')&&el.closest('.mcard').querySelector('a.mc-split');
+    const key=((a&&a.getAttribute('href'))||'x')+':'+[...(el.parentNode.children)].indexOf(el)+':'+el.className+':'+(el.closest('.sb-l')?[...el.closest('.sbc').querySelectorAll('.sb-l')].indexOf(el.closest('.sb-l')):0);
+    const txt=el.textContent;if(!/\d/.test(txt)||seen.has(key))return;seen.add(key);add=true;
+    const nums=txt.match(/\d+/g).map(Number),t0=performance.now(),D=650;
+    const step=t=>{const u=Math.min(1,(t-t0)/D),e=1-Math.pow(1-u,3);let j=0;el.textContent=txt.replace(/\d+/g,()=>String(Math.round(nums[j++]*e)));if(u<1)requestAnimationFrame(step);else el.textContent=txt};requestAnimationFrame(step)});
+  if(add)LS.set('upsn-cu',JSON.stringify([...seen].slice(-600)))}
+function flips(){const now=new Date(),lv=new Set(LSJ('upsn-lv',[]));let ch=false;
+  S.games.forEach(g=>{const id=gid(g);if(isLive(g,now)&&!lv.has(id)){lv.add(id);ch=true}
+    else if(lv.has(id)&&final(g)){const A=V.querySelectorAll('a[href="#g-'+id+'"]');if(A.length){lv.delete(id);ch=true;if(motionOK())A.forEach(a=>{const c=a.closest('.sbc,.mcard,.row')||a;c.classList.add('flipin')})}}});
+  if(ch)LS.set('upsn-lv',JSON.stringify([...lv].slice(-50)))}
+function streak(id){const F=sorted().filter(g=>g.team===id&&final(g));let n=0;for(let i=F.length-1;i>=0&&won(F[i]);i--)n++;return n}
+function celebrate(now){if(!motionOK())return;const done=new Set(LSJ('upsn-cel',[])),T=myTeams().length?myTeams():BB.map(t=>t.id);
+  const L=curGames().filter(g=>final(g)&&won(g)&&T.includes(g.team)&&now-start(g)<3*864e5&&!done.has(gid(g))).reverse();
+  for(const g of L){const s=streak(g.team),why=isSenior(g)?'Senior Night win':isPost(g)?'Postseason win':s>=3?s+' straight wins':milestone(g)==='Opening night'?'Opening night win':milestone(g)==='Season finale'?'Season finale win':'';
+    if(!why)continue;done.add(gid(g));LS.set('upsn-cel',JSON.stringify([...done].slice(-100)));const t=team(g.team);
+    const b=document.createElement('div');b.className='burst';b.setAttribute('aria-hidden','true');const C=[tcol(t),'#7EC8E3','#01385E','#FFFFFF','#7DBFA0'];
+    b.innerHTML=[...Array(30)].map((_,i)=>'<i style="--x:'+(Math.random()*100).toFixed(1)+'vw;--dx:'+(Math.random()*24-12).toFixed(1)+'vw;--r:'+Math.round(Math.random()*720-360)+'deg;--d:'+(Math.random()*.35).toFixed(2)+'s;background:'+C[i%C.length]+'"></i>').join('');
+    document.body.appendChild(b);setTimeout(()=>b.remove(),2200);toast((t.short||t.name)+': '+why);break}}
+/* standings climb, worked out once per visit */
+const CLIMB={};try{const prev=LSJ('upsn-pl',{}),cur={};BB.forEach(t=>{const p=place(t.id);if(p){cur[t.id]=p.n;if(prev[t.id]&&p.n<prev[t.id])CLIMB[t.id]=prev[t.id]-p.n}});LS.set('upsn-pl',JSON.stringify(cur))}catch(e){}
+const _st1=standings;standings=function(k,o){let h=_st1(k,o);if(h&&CLIMB[k])h=h.replace('<tr class="us">','<tr class="us climb" data-up="'+CLIMB[k]+'">');return h};
+/* scoreboard countdown: digits flip as they change */
+tick=function(){const el=$('cd');if(!el)return;const ms=+el.dataset.t-Date.now();if(ms<=0){show(true);return}
+  const v=[Math.floor(ms/864e5),Math.floor(ms%864e5/36e5),Math.floor(ms%36e5/6e4)].concat(pref.rm?[]:[Math.floor(ms%6e4/1e3)]),lab=['days','hrs','min','sec'],B=el.querySelectorAll('b');
+  if(B.length!==v.length){el.innerHTML=v.map((x,i)=>'<span><b>'+String(x).padStart(2,'0')+'</b><i>'+lab[i]+'</i></span>').join('');return}
+  v.forEach((x,i)=>{const s=String(x).padStart(2,'0');if(B[i].textContent!==s){B[i].textContent=s;if(motionOK()){B[i].classList.remove('flip');void B[i].offsetWidth;B[i].classList.add('flip')}}})};
+/* game day sheen, once a day */
+try{const d=laDay(new Date());if(isGameDay(new Date())&&LS.get('upsn-sheen')!==d&&motionOK()){LS.set('upsn-sheen',d);const tb=document.querySelector('.topbar');tb&&tb.classList.add('sheen');setTimeout(()=>tb&&tb.classList.remove('sheen'),2400)}}catch(e){}
+
+/* render hook: entrance once per visit, count-ups, flips, today glow, milestones */
+const _show2=show;let entH=0,firstHome=true;
+show=function(keep){_show2(keep);const r=(location.hash||'#home').slice(1),root=document.documentElement;
+  if(!keep&&motionOK()){root.classList.remove('enter');void root.offsetWidth;root.classList.add('enter');clearTimeout(entH);entH=setTimeout(()=>root.classList.remove('enter'),1600)}
+  try{countUps();flips()}catch(e){}
+  if(!keep&&/^(games|schedule|scores)$/.test(r)){const el=$('today');if(el&&motionOK()){el.classList.remove('glow');void el.offsetWidth;el.classList.add('glow')}}
+  if(!keep&&(r==='home'||r==='')&&firstHome){firstHome=false;try{celebrate(new Date())}catch(e){}}
+};
+V.addEventListener('click',e=>{
+  const mv=e.target.closest('[data-cmv]');if(mv){const c=cust(),i=+mv.dataset.cmv,j=i+(+mv.dataset.d);if(j<0||j>=c.length)return;[c[i],c[j]]=[c[j],c[i]];pref.custom=c;savePref();show(true);const b=V.querySelector('[data-cmv="'+j+'"][data-d="'+mv.dataset.d+'"]')||V.querySelector('[data-cmv="'+j+'"]');b&&b.focus();const row=b&&b.closest('.crw');if(row&&motionOK()){row.classList.add('moved');setTimeout(()=>row.classList.remove('moved'),500)}return}
+  const cw=e.target.closest('[data-cw]');if(cw){const c=cust();c[+cw.dataset.cw][1]=cw.dataset.v;pref.custom=c;savePref();show(true);return}
+  if(e.target.closest('[data-creset]')){delete pref.custom;savePref();show(true);return}
+  if(e.target.closest('[data-set="role"]')){stagger();return}
+  if(e.target.closest('[data-jump]')){const el=$('today');if(el&&motionOK()){el.classList.remove('glow');void el.offsetWidth;el.classList.add('glow')}}
+  const ad=e.target.closest('[data-ics], .calrow a, .subbtns a');if(ad){setTimeout(()=>{ad.classList.add('added');ad.innerHTML='<svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Added'},ad.tagName==='A'?400:60)}
+});
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('.tabbar a');if(!a||!motionOK())return;const s=a.querySelector('svg');if(s){s.classList.remove('bump');void s.getBoundingClientRect();s.classList.add('bump');setTimeout(()=>s.classList.remove('bump'),420)}},true);
 
 show();
 setInterval(()=>{if(!/update|signup|crewhub/.test(location.hash))show(true)},60000);

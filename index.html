@@ -537,7 +537,7 @@ h2.st{letter-spacing:-.005em}
 <div class="fcol"><h2>Pumas</h2><a href="#games">Games</a><a href="#games-standings">Standings</a><a href="#teams">Teams</a><a href="#recap">Season recap</a><a href="https://www.universityprep.org" target="_blank" rel="noopener">UPrep site</a></div>
 <div class="fcol"><h2>About</h2><a href="#about">About UPSN</a><a href="#crew">Crew</a><a href="#join">Join the crew</a><a href="#contact">Contact</a></div></div>
 <div class="fcrew"><a href="#crewhub">Crew hub</a></div>
-<div class="fbot"><span>© 2026 University Prep Sports Network. Seattle, WA.</span><span>Founded by Zinedine Smith and Desmond Payne-Goldman &middot; v2.1</span></div></div></footer>
+<div class="fbot"><span>© 2026 University Prep Sports Network. Seattle, WA.</span><span>Founded by Zinedine Smith and Desmond Payne-Goldman &middot; v2.1.1</span></div></div></footer>
 <nav class="tabbar" aria-label="Sections"><div class="in">
 <a href="#home" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
 <a href="#games" data-tab="games"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Games</a>
@@ -1244,7 +1244,7 @@ window.addEventListener('hashchange',()=>{show();try{window.goatcounter&&window.
 if(location.hostname==='upsn-live.github.io'){try{const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://upsn.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.head.appendChild(s)}catch(e){}}
 V.addEventListener('keydown',e=>{if(e.target.id==='rstrip'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();e.target.scrollBy({left:(e.key==='ArrowRight'?1:-1)*e.target.clientWidth*0.8,behavior:'smooth'})}});
 /* ---------- v2.0: modes, Games, matchup cards, scoreboards, live takeover, game night ---------- */
-const VER='v2.1';
+const VER='v2.1.1';
 const IC={
  fan:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l6 4V6L6 10z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
  parent:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 20c.6-3.6 2.8-5.5 5.5-5.5s4.9 1.9 5.5 5.5M13.5 20c.4-2.6 1.8-4 3.5-4s3.1 1.4 3.5 4"/></svg>',
@@ -1526,7 +1526,6 @@ const _show1=show;let lastTab=null;
 show=function(keep){_show1(keep);
   const r=(location.hash||'#home').slice(1),tab=r.startsWith('team-')?'teams':r.startsWith('g-')?'games':r.startsWith('prep-')?'more':(TAB[r]||r);
   document.querySelectorAll('.tabbar a').forEach(a=>{const on=a.dataset.tab===tab;a.toggleAttribute('aria-current',on);if(on)a.setAttribute('aria-current','page')});
-  if(!keep&&lastTab&&tab!==lastTab&&!pref.rm&&!document.documentElement.classList.contains('rm')){const s=document.createElement('div');s.className='swoosh';s.setAttribute('aria-hidden','true');s.innerHTML='<i></i><i></i><i></i>';document.body.appendChild(s);setTimeout(()=>s.remove(),700)}
   if(!keep&&(r==='games'||r==='schedule'||r==='scores')){const el=$('today');if(el){const y=el.getBoundingClientRect().top+window.scrollY-(document.documentElement.classList.contains('desk')?84:12);window.scrollTo(0,Math.max(0,y))}}
   lastTab=tab;
 };

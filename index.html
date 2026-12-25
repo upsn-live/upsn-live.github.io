@@ -315,19 +315,222 @@ h2.st::before{content:"";display:inline-block;width:9px;height:.8em;background:v
 .hol b{font-size:24px;margin:2px 0 0}
 .holst{right:12px}
 .holic{right:22px;bottom:8px;width:84px;height:42px}
+
+/* ===== v2.0 ===== */
+:root{--red:#E5484D;--win2:#7DBFA0}
+.tabbar .in{grid-template-columns:repeat(4,minmax(0,1fr));max-width:520px}
+h1.vt{letter-spacing:-.01em}
+h2.st{letter-spacing:-.005em}
+.rhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.rhead .linkbtn{text-decoration:none;font-weight:700;color:var(--skyl,var(--ink))}
+
+/* mode bar */
+.modebar{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:6px 6px 6px 8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;width:max-content;max-width:100%}
+.mb-i{width:30px;height:30px;border-radius:50%;background:var(--navy);color:var(--onp,#fff);display:grid;place-items:center;flex:none}
+.mb-i svg,.rolebtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mb-t{display:flex;align-items:baseline;gap:6px;font-size:14px}.mb-t small{color:var(--muted);font-weight:600;font-size:13px}.mb-t b{font-weight:800}
+.mb-c{border:0;background:var(--sunk);color:var(--ink);font:700 13px Raleway,sans-serif;border-radius:999px;padding:7px 12px;cursor:pointer;min-height:32px}
+
+/* matchup card */
+.mcard,.lto,.pcard,.ccard{position:relative;overflow:hidden;background:var(--board);color:var(--onp,#fff);border-radius:20px;padding:18px 18px 18px;display:grid;gap:12px;isolation:isolate}
+.mcard::before,.pcard::before,.ccard::before,.lto::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--tc,var(--sky))}
+.mcard::after,.pcard::after,.ccard::after{content:"";position:absolute;right:-60px;top:-40px;bottom:-40px;width:200px;z-index:-1;background:repeating-linear-gradient(90deg,color-mix(in srgb,var(--sky) 22%,transparent) 0 10px,transparent 10px 26px);transform:skewX(-16deg);opacity:.55}
+.mc-eye{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.mc-team{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--onp2,#CFE6F3)}
+.mc-team i{width:10px;height:10px;border-radius:3px;background:var(--tc,var(--sky));transform:skewX(-16deg)}
+.mc-tag{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--sky);color:var(--onsky,var(--navy))}
+.mc-split{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch;text-decoration:none;color:inherit;border-radius:16px;overflow:hidden;background:color-mix(in srgb,var(--onp,#fff) 7%,transparent)}
+.mc-side{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:16px 10px;min-width:0}
+.mc-side.them{background:var(--surface);color:var(--ink);clip-path:polygon(18px 0,100% 0,100% 100%,0 100%);margin-left:-18px;padding-left:24px}
+.mc-side .crest{width:56px;height:56px;margin:0;border-radius:12px;padding:5px;flex:none;background:#fff}
+.mc-side.us .crest{background:#fff}
+.mc-n{display:grid;gap:2px;min-width:0;justify-items:center}.mc-n b{font-size:clamp(17px,4.4vw,22px);font-weight:800;line-height:1.15;text-wrap:balance}.mc-n small{font-size:14px;font-weight:700;opacity:.8}
+.mc-n .msc{font-size:clamp(30px,8vw,40px);line-height:1;font-variant-numeric:tabular-nums}
+.mc-side.lose .msc{opacity:.55}
+.mvs{align-self:center;justify-self:center;z-index:1;margin:0 -6px;min-width:46px;text-align:center;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;background:var(--sky);color:var(--onsky,var(--navy));padding:7px 10px;border-radius:10px;transform:skewX(-10deg)}
+.mvs.fin{background:var(--navy);color:#fff;border:2px solid var(--sky)}
+.mvs.live{background:var(--red);color:#fff;display:flex;gap:6px;align-items:center}.mvs.live i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.mc-when{display:flex;gap:9px;align-items:center;font-size:15px;color:var(--onp2,#CFE6F3)}.mc-when b{color:var(--onp,#fff)}
+.mc-when svg,.mcb svg,.ba svg,.ract svg,.gshare svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.mcb svg,.ract svg{fill:currentColor;stroke:none}
+.mc-acts{display:flex;flex-wrap:wrap;gap:8px}
+.mcb{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none;color:var(--onp,#fff);border:2px solid color-mix(in srgb,var(--onp,#fff) 28%,transparent);flex:1 1 auto}
+.mcb.pri{background:var(--sky);color:var(--onsky,var(--navy));border-color:var(--sky)}
+.mc-call{font-size:14px;font-weight:600;color:var(--onp2,#CFE6F3);border-top:1px solid color-mix(in srgb,var(--onp,#fff) 15%,transparent);padding-top:10px}
+.mcard .cd span{background:color-mix(in srgb,var(--onp,#fff) 10%,transparent)}
+.hcols .mcard{align-self:start}
+
+/* live takeover */
+.lto{background:linear-gradient(160deg,#0A1E2E,#01385E);color:#fff;gap:10px}
+.lto::before{background:var(--red);height:6px}
+.lto-top{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#CFE6F3}
+.lto-pill{display:inline-flex;align-items:center;gap:7px;background:var(--red);color:#fff;padding:5px 11px;border-radius:999px;letter-spacing:.1em}.lto-pill i{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+.lto-h{margin:0;font-size:clamp(24px,6vw,32px);font-weight:800;line-height:1.1;color:#fff}.lto-h span{color:var(--sky)}
+.lto .gvid{margin:2px 0}
+.lto .mcb{color:#fff}
+
+/* scoreboard result cards */
+.sbstrip .sbc{flex:0 0 min(230px,70%)}
+.sbc{scroll-snap-align:start;display:grid;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px 12px 18px;text-decoration:none;position:relative;overflow:hidden}
+.sbc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--line)}
+.sbc.w::before{background:var(--win)}.sbc.l::before{background:var(--loss)}
+.sb-top{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.sb-t{display:inline-flex;align-items:center;gap:6px}.sb-t i{width:9px;height:9px;border-radius:2px;background:var(--tc);transform:skewX(-16deg)}
+.sbc.w .sb-top>span:last-child{color:var(--win)}.sbc.l .sb-top>span:last-child{color:var(--loss)}
+.sb-l{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center}
+.sb-l .crest{width:28px;height:28px;margin:0;border-radius:7px;padding:2px}
+.sb-l b{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb-l em{font-style:normal;font-size:24px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.sb-l.lose{color:var(--muted)}.sb-l.win b{font-weight:800}
+.sb-d{font-size:13px;color:var(--muted);font-weight:600}
+
+/* game rows */
+.row.v2r{position:relative;grid-template-columns:3.6em 34px minmax(0,1fr) auto;gap:12px;padding:12px 14px 12px 18px}
+.row.v2r::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 3px 3px 0;background:var(--tc,var(--sky))}
+.row.v2r .rlink{position:absolute;inset:0;z-index:0}
+.row.v2r .rlink:hover{background:color-mix(in srgb,var(--sky) 7%,transparent)}
+.row.v2r>.crest{width:34px;height:34px;margin:0;border-radius:9px;padding:3px}
+.row.v2r .d b{font-size:17px}
+.row.v2r .ro{font-size:16px;font-weight:800;line-height:1.2}
+.row.v2r .meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:13px;color:var(--muted);font-weight:600}
+.rteam{color:var(--ink);font-weight:700}
+.rt{font-size:11px;font-weight:800;letter-spacing:.03em;padding:1px 7px;border-radius:999px;border:1.5px solid var(--line);color:var(--muted)}
+.rt.u{background:var(--navy);border-color:var(--navy);color:#fff}
+.rt.post{border-color:#F5A623;color:var(--ink)}.rt.sen{border-color:#F49AB9;color:var(--ink)}.rt.riv{border-color:var(--red);color:var(--ink)}.rt.ms{border-color:var(--sky);color:var(--ink)}
+.row.v2r .r{display:flex;flex-direction:column;align-items:flex-end;gap:6px;position:relative;z-index:1;pointer-events:none}
+.row.v2r .r a,.row.v2r .r button{pointer-events:auto}
+.sc{display:inline-flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums}
+.sc i{font-style:normal;font-size:11px;font-weight:800;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;color:#fff;background:var(--muted)}
+.sc.w i{background:var(--win)}.sc.l i{background:var(--loss)}
+.sc b{font-size:19px;font-weight:800}
+.tm{font-weight:800;font-size:15px}.tbd{font-size:13px;color:var(--muted);font-weight:700}
+.lvp{display:inline-flex;gap:6px;align-items:center;font-weight:800;font-size:13px;color:#fff;background:var(--red);padding:4px 9px;border-radius:999px}.lvp i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+.row .r a.ract{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;text-decoration:none;padding:5px 10px;border-radius:999px;background:var(--sky);color:var(--onsky,var(--navy))}
+.row .r a.ract svg{width:12px;height:12px}.row .r a.ract.nf{background:var(--sunk);color:var(--ink)}.row .r a.ract.lv{background:var(--red);color:#fff}
+.row.v2r.islive{background:color-mix(in srgb,var(--red) 6%,var(--surface))}
+.row.v2r .top{grid-column:auto}
+.pk{font-size:12px;color:var(--muted);font-weight:700}
+
+/* Games */
+.dayh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px;font-weight:800;color:var(--muted);margin:20px 2px 8px;scroll-margin-top:90px}
+.dayh em{font-style:normal;font-weight:700;font-size:12px;color:var(--muted)}
+.dayh.today{color:var(--ink);padding:9px 12px;border-radius:12px;background:var(--sunk);margin:24px 0 10px;position:relative;padding-left:20px}
+.dayh.today::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:4px;border-radius:2px;background:var(--sky)}
+.gtools{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* parent card */
+.pc-m{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;text-decoration:none;color:inherit;font-size:clamp(22px,5.6vw,30px);font-weight:800;line-height:1.1}
+.pc-m .crest{width:48px;height:48px;margin:0;border-radius:12px;padding:4px;background:#fff}
+.pc-dl{margin:0;display:grid;gap:0;background:var(--surface);color:var(--ink);border-radius:14px;overflow:hidden}
+.pc-dl>div{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px;padding:12px 14px;border-top:1px solid var(--line)}.pc-dl>div:first-child{border-top:0}
+.pc-dl dt{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.pc-dl dd{margin:0;display:grid;gap:2px}.pc-dl dd b{font-size:17px;font-weight:800}.pc-dl dd span{font-size:14px;color:var(--muted)}
+.bigacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));grid-auto-flow:column;gap:8px}
+.ba{display:grid;justify-items:center;gap:4px;text-align:center;min-height:72px;align-content:center;padding:10px 6px;border-radius:14px;border:2px solid color-mix(in srgb,var(--onp,#fff) 28%,transparent);background:none;color:var(--onp,#fff);text-decoration:none;font:inherit;cursor:pointer}
+.ba b{font-size:15px;font-weight:800}.ba small{font-size:12px;opacity:.8;font-weight:600;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ba svg{width:22px;height:22px}.ba.pri{background:var(--sky);border-color:var(--sky);color:var(--onsky,var(--navy))}.ba.pri svg{fill:currentColor;stroke:none}
+.ba.off{opacity:.6;cursor:default}
+.pcard .calrow,.bigacts+.calrow{justify-content:center}
+.bigacts.g3{margin:14px 0 4px}
+.bigacts.g3 .ba{color:var(--ink);border-color:var(--line);background:var(--surface)}
+.bigacts.g3 .ba.pri{background:var(--sky);border-color:var(--sky);color:var(--onsky,var(--navy))}
+.gshare{margin:4px 0 0;text-align:center}.gshare .linkbtn{display:inline-flex;gap:6px;align-items:center;text-decoration:none;font-weight:700}
+.phelp ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px;color:var(--ink);font-size:15px}
+.pempty h2{margin:0 0 4px;font-size:22px;font-weight:800}
+.pswitch{text-align:center;margin:14px 0 0}
+
+/* team picker */
+.tpick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 0}
+.tpb{display:flex;align-items:center;gap:10px;padding:12px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--ink);font:700 15px Raleway,sans-serif;text-align:left;cursor:pointer;min-height:56px}
+.tpb.on,.tpb[aria-pressed=true]{border-color:var(--tc,var(--sky));box-shadow:inset 0 0 0 2px var(--tc,var(--sky));background:color-mix(in srgb,var(--tc,var(--sky)) 12%,var(--surface))}
+.tpb .swatch{width:32px;height:32px;border-radius:8px;font-size:11px;flex:none}
+
+/* athlete band */
+.aband{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:end;padding:18px;border-radius:20px;background:var(--tc);color:#01385E;margin-bottom:12px}
+.aband::after{content:"";position:absolute;right:30%;top:-30px;bottom:-30px;width:120px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.28) 0 8px,transparent 8px 20px);transform:skewX(-16deg)}
+.aband>*{position:relative;z-index:1}
+.aband small{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.aband h2{margin:2px 0 2px;font-size:clamp(24px,6vw,32px);font-weight:800;line-height:1.05}
+.aband .ab-l span{font-weight:700}
+.ab-r{text-align:right}.ab-r b{display:block;font-size:clamp(32px,9vw,44px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}.ab-r span{font-size:13px;font-weight:700}
+.ab-f{grid-column:1/-1;font-size:13px;font-weight:700;opacity:.85}
+:root:not(.lt) .aband[style*="#2D2926"],.aband[style*="#2d2926"]{color:#fff}
+
+/* crew */
+.ccard h2{margin:0;font-size:clamp(22px,5.6vw,28px);font-weight:800;line-height:1.1}
+.ccard p{margin:0;color:var(--onp2,#CFE6F3)}
+.cc-times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.cc-times div{background:color-mix(in srgb,var(--onp,#fff) 9%,transparent);border-radius:12px;padding:10px 12px}
+.cc-times small,.cc-crew small{display:block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--onp2,#CFE6F3)}
+.cc-times b{font-size:20px;font-weight:800}
+.cc-crew{display:flex;flex-wrap:wrap;gap:6px 16px}.cc-crew b{font-size:14px}
+.crow{display:grid;grid-template-columns:3.6em minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-top:1px solid var(--line);text-decoration:none;position:relative}
+.crow:first-child{border-top:0}.crow small{display:block;color:var(--muted);font-size:13px;font-weight:600}.crow em{font-style:normal;color:var(--muted);font-size:20px}
+.crow b{font-weight:800}
+.cso{margin-top:14px}
+
+/* roles */
+.rolegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rolebtn{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:start;text-align:left;padding:12px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}
+.rolebtn svg{width:22px;height:22px;margin:4px auto 0;display:block}
+.rolebtn>svg{grid-row:1/3}
+.rolebtn b{display:block;font-size:15px;font-weight:800}.rolebtn small{display:block;font-size:13px;color:var(--muted);line-height:1.35}
+.rolebtn[aria-pressed=true]{border-color:var(--skyl,var(--sky));box-shadow:inset 0 0 0 2px var(--skyl,var(--sky));background:color-mix(in srgb,var(--sky) 12%,var(--surface))}
+.rolegrid.one{grid-template-columns:1fr}.rolegrid.one .rolebtn{grid-template-columns:36px minmax(0,1fr);align-items:center}.rolegrid.one .rolebtn>svg{grid-row:auto;margin:0 auto}
+.rolesec{padding-bottom:14px!important}.rolesec .rolegrid{margin-top:12px}
+
+/* first-visit sheet */
+.rsheet{position:fixed;inset:0;z-index:60;display:grid;align-items:end;justify-items:center}
+.rs-bk{position:absolute;inset:0;background:rgba(1,20,34,.55);opacity:0;transition:opacity .22s}
+.rs-card{position:relative;width:min(560px,100%);background:var(--bg);color:var(--ink);border-radius:22px 22px 0 0;padding:22px 18px calc(18px + env(safe-area-inset-bottom,0px));transform:translateY(30px);opacity:0;transition:transform .25s,opacity .22s;max-height:92vh;overflow:auto}
+.rsheet.on .rs-bk{opacity:1}.rsheet.on .rs-card{transform:none;opacity:1}
+.rs-card h2{margin:0 0 4px;font-size:24px;font-weight:800;line-height:1.15}.rs-card>p{margin:0 0 14px;color:var(--muted)}
+.rs-logo{width:84px;height:28px;background:var(--navy) var(--logo) center/70px auto no-repeat;border-radius:8px;margin-bottom:12px}
+.rs-bar{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.rs-bar .btn{flex:none;min-width:130px}
+.rs-bar .btn:disabled{opacity:.45}
+.desk .rsheet{align-items:center}.desk .rs-card{border-radius:22px}
+
+/* tab sweep */
+.swoosh{position:fixed;inset:0;z-index:55;pointer-events:none;overflow:hidden}
+.swoosh i{position:absolute;top:-10%;bottom:-10%;left:0;width:34vw;transform:translateX(-60vw) skewX(-18deg);background:var(--navy);animation:sweep .62s cubic-bezier(.6,.05,.3,1) forwards}
+.swoosh i:nth-child(2){width:5vw;background:var(--sky);animation-delay:.04s;margin-left:36vw}
+.swoosh i:nth-child(3){width:2vw;background:var(--sky);opacity:.6;animation-delay:.07s;margin-left:43vw}
+@keyframes sweep{to{transform:translateX(160vw) skewX(-18deg)}}
+.rm .swoosh{display:none}
+
+/* game night */
+.night .topbar{border-bottom-color:var(--red)}
+
+/* team page color */
+.tview .teamhead{position:relative;padding-bottom:14px;margin-bottom:4px}
+.tview .teamhead::after{content:"";position:absolute;left:0;bottom:0;width:120px;height:5px;border-radius:3px;background:var(--tc);box-shadow:130px 0 0 -1px color-mix(in srgb,var(--tc) 45%,transparent)}
+.board.gboard::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--tc,var(--sky))}
+
+@media (min-width:760px){
+ .desk .hcols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px;align-items:start}
+ .rolegrid.one{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rs-card .rolegrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tpick{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:380px){.mc-side .crest{width:42px;height:42px}.mc-side{padding:12px 10px;gap:8px}.bigacts{grid-auto-flow:row;grid-template-columns:1fr 1fr}}
+.rm .mvs.live i,.rm .lvp i,.rm .lto-pill i{animation:none}
+
+.rs-card h2:focus{outline:none}
+.mc-team i,.sb-t i{box-shadow:0 0 0 1.5px color-mix(in srgb,currentColor 35%,transparent)}
 </style></head><body><template id="shell">
 <header class="topbar" role="banner"><div class="wrap"><a href="#home" aria-label="UPSN home"><img src="data:image/webp;base64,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" alt="UPSN"></a><span class="tbr"><span id="livebadge"></span><a class="gear soc" href="https://www.youtube.com/@UPSN_live" target="_blank" rel="noopener" aria-label="UPSN on YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"></path></svg></a><a class="gear soc" href="https://www.instagram.com/upsn_live/" target="_blank" rel="noopener" aria-label="UPSN on Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"></circle></svg></a><a class="gear" href="#settings" aria-label="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg></a></span></div></header>
 <div id="livebar" role="region" aria-label="Live now" aria-live="polite"></div><main class="wrap" id="view"></main>
 <footer class="foot"><div class="wrap"><div class="fgrid"><div class="fbrand"><a href="#home" aria-label="UPSN home"><img src="data:image/webp;base64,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" alt="UPSN"></a><p>The University Prep Sports Network is a student-run sports broadcasting program at University Prep in Seattle. We livestream UPrep athletics with student commentary.</p></div>
 <div class="fcol"><h2>Watch</h2><a href="https://www.youtube.com/@UPSN_live" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/upsn_live/" target="_blank" rel="noopener">Instagram</a><a href="#replays">Replays</a><a href="#scouting">Scouting Report</a></div>
-<div class="fcol"><h2>Pumas</h2><a href="#schedule">Schedule</a><a href="#scores">Scores</a><a href="#teams">Teams</a><a href="#recap">Season recap</a><a href="https://www.universityprep.org" target="_blank" rel="noopener">UPrep site</a></div>
+<div class="fcol"><h2>Pumas</h2><a href="#games">Games</a><a href="#games-standings">Standings</a><a href="#teams">Teams</a><a href="#recap">Season recap</a><a href="https://www.universityprep.org" target="_blank" rel="noopener">UPrep site</a></div>
 <div class="fcol"><h2>About</h2><a href="#about">About UPSN</a><a href="#crew">Crew</a><a href="#join">Join the crew</a><a href="#contact">Contact</a></div></div>
 <div class="fcrew"><a href="#crewhub">Crew hub</a></div>
-<div class="fbot"><span>© 2026 University Prep Sports Network. Seattle, WA.</span><span>Founded by Zinedine Smith and Desmond Payne-Goldman</span></div></div></footer>
+<div class="fbot"><span>© 2026 University Prep Sports Network. Seattle, WA.</span><span>Founded by Zinedine Smith and Desmond Payne-Goldman &middot; v2.0</span></div></div></footer>
 <nav class="tabbar" aria-label="Sections"><div class="in">
 <a href="#home" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
-<a href="#schedule" data-tab="schedule"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Schedule</a>
-<a href="#scores" data-tab="scores"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M12 5v14M6 10v4M16 10h3v4h-3"></path></svg>Scores</a>
+<a href="#games" data-tab="games"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Games</a>
 <a href="#teams" data-tab="teams"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg>Teams</a>
 <a href="#more" data-tab="more"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.5"></circle><circle cx="12" cy="12" r="1.5"></circle><circle cx="19" cy="12" r="1.5"></circle></svg>More</a>
 </div></nav>
@@ -1030,6 +1233,284 @@ document.addEventListener('click',e=>{const l=e.target.closest&&e.target.closest
 window.addEventListener('hashchange',()=>{show();try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:location.pathname+location.hash,title:document.title})}catch(e){}});
 if(location.hostname==='upsn-live.github.io'){try{const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://upsn.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.head.appendChild(s)}catch(e){}}
 V.addEventListener('keydown',e=>{if(e.target.id==='rstrip'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();e.target.scrollBy({left:(e.key==='ArrowRight'?1:-1)*e.target.clientWidth*0.8,behavior:'smooth'})}});
+/* ---------- v2.0: modes, Games, matchup cards, scoreboards, live takeover, game night ---------- */
+const VER='v2.0';
+const IC={
+ fan:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l6 4V6L6 10z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
+ parent:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 20c.6-3.6 2.8-5.5 5.5-5.5s4.9 1.9 5.5 5.5M13.5 20c.4-2.6 1.8-4 3.5-4s3.1 1.4 3.5 4"/></svg>',
+ athlete:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3.2 3.2 3.2 9.6 0 12.8M18.4 5.6c-3.2 3.2-3.2 9.6 0 12.8"/></svg>',
+ crew:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20c0 1-1.5 2-4 2h-2"/></svg>',
+ play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>',
+ pin:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+ cal:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>',
+ share:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>',
+ bell:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></svg>',
+ clock:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>'
+};
+const ROLE={fan:['Fan','Every game, score and standing'],parent:['Parent or family','Your athlete\'s games, how to watch and where to go'],athlete:['Athlete','Your team\'s schedule, film and standings'],crew:['UPSN crew','Your call times, assignments and sign-ups']};
+const role=()=>ROLE[pref.role]?pref.role:'fan';
+const LONGMON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const longDate=d=>{const [y,m,dd]=d.split('-').map(Number),dt=new Date(Date.UTC(y,m-1,dd));return LONGDAY[dt.getUTCDay()]+', '+LONGMON[m-1]+' '+dd};
+const tcol=t=>(t&&t.color)||'#7EC8E3';
+const tstyle=t=>' style="--tc:'+esc(tcol(t))+'"';
+const myTeams=()=>{const F=favs().filter(id=>team(id)&&team(id).season===SEA);return F};
+const curGames=()=>sorted().filter(g=>(team(g.team)||{}).season===SEA);
+function watchOf(g,now){
+  const live=isLive(g,now),past=start(g)<now&&!live,yt=safeUrl(g.replay);
+  if(g.upsn&&(yt||conf(g,now)||past)){
+    if(live)return{href:yt||YT+'/live',label:'Watch live',note:'Free on YouTube, no account needed',kind:'upsn'};
+    if(past)return{href:yt||YT+'/streams',label:yt?'Watch the replay':'Replays on YouTube',note:'Full broadcast on YouTube',kind:'upsn'};
+    return{href:yt||YT+'/streams',label:'Watch on YouTube',note:'Free, no account needed. Starts about 10 minutes before tip',kind:'upsn'}}
+  if(g.upsn&&!past)return{pending:true,label:'Stream link coming',note:'UPSN posts the stream the week of the game',kind:'upsn'};
+  if(safeUrl(g.nfhs))return{href:g.nfhs,label:past?'NFHS replay':'Watch on NFHS',note:'NFHS Network, subscription required',kind:'nfhs'};
+  return null;
+}
+const scoreLine=g=>{if(!final(g))return '';if(hid(sk(g)))return spoil(sk(g));const w=won(g),tie=!g.pk&&+g.us==+g.them;return '<span class="sc '+(tie?'t':w?'w':'l')+'"><i>'+(tie?'T':w?'W':'L')+'</i><b>'+esc(g.us)+'-'+esc(g.them)+'</b></span>'};
+
+/* game rows: one tap to the game page, one action, team color down the side */
+gameRow=function(g,now,opts={}){
+  const t=team(g.team),p=parts(g.date),live=isLive(g,now),past=start(g)<now&&!live,fin=final(g);
+  let right;
+  if(fin)right=scoreLine(g)+(g.pk&&!hid(sk(g))?'<small class="pk">'+esc(g.pk.slice(2))+' PK</small>':'');
+  else if(live)right='<span class="lvp"><i></i>Live</span>';
+  else if(past)right='<span class="tbd">Score TBD</span>';
+  else right='<span class="tm">'+esc(g.time||'TBA')+'</span>';
+  const w=watchOf(g,now);let act='';
+  if(w&&!w.pending&&(live||past&&(safeUrl(g.replay)||w.kind==='nfhs')||!past&&safeUrl(g.replay)&&g.upsn))act='<a class="ract'+(w.kind==='nfhs'?' nf':'')+(live?' lv':'')+'" href="'+esc(w.href)+'" aria-label="'+esc(w.label)+'">'+IC.play+'<span>'+(live?'Live':w.kind==='nfhs'?'NFHS':past?'Replay':'Watch')+'</span></a>';
+  const where=g.ha==='at'?'Away':g.ha==='n'?'Neutral':'Home';
+  const tags=(g.league?'<span class="rt">League</span>':'')+(isPost(g)?'<span class="rt post">Postseason</span>':'')+(isRival(g)?'<span class="rt riv">Rivalry</span>':'')+(isSenior(g)?'<span class="rt sen">Senior Night</span>':'')+(milestone(g)?'<span class="rt ms">'+milestone(g)+'</span>':'')+(g.note&&g.ha!=='n'?'<span class="rt">'+esc(g.note)+'</span>':'')+(g.upsn&&(conf(g,now)||past||fin)?'<span class="rt u">UPSN</span>':'');
+  return '<div class="row v2r'+(opts.next?' next':'')+(live?' islive':'')+'"'+tstyle(t)+'><a class="rlink" href="#g-'+esc(gid(g))+'" aria-label="'+esc((t.short||t.name)+' '+vsat(g).replace(/&#39;/g,"'").replace(/&amp;/g,'&')+', '+p.dow+' '+p.md)+'"></a>'+
+    '<div class="d"><b>'+p.md+'</b><span>'+p.dow+'</span></div>'+crest(g.opp)+
+    '<div class="g"><b class="ro">'+vsat(g)+'</b><span class="meta">'+(opts.noTeam?'':'<span class="rteam">'+esc(t.short||t.name)+'</span>')+'<span class="rwhere">'+where+'</span>'+tags+'</span>'+(g.top&&fin?'<span class="top">Top performer: '+esc(g.top)+'</span>':'')+'</div>'+
+    '<div class="r">'+right+act+'</div></div>';
+};
+
+/* matchup card: UPrep on navy, opponent on the light side, split on the diagonal */
+function matchCard(g,now,o={}){
+  const t=team(g.team),live=isLive(g,now),fin=final(g),hide=hid(sk(g)),past=start(g)<now&&!live;
+  const r=record(t.id),orc=((S.opprec||{})[g.team]||{})[g.opp];
+  const us=(fin&&!hide)?'<b class="msc">'+esc(g.us)+'</b>':'<small>'+recShow(t.id,r.w+'-'+r.l)+'</small>';
+  const them=(fin&&!hide)?'<b class="msc">'+esc(g.them)+'</b>':'<small>'+(orc&&orc.w!=null&&orc.w!==''?esc(orc.w)+'-'+esc(orc.l):'&nbsp;')+'</small>';
+  const mid=fin?(hide?spoil(sk(g)):'<span class="mvs fin">Final</span>'):live?'<span class="mvs live"><i></i>Live</span>':'<span class="mvs">'+(g.ha==='at'?'at':'vs')+'</span>';
+  const w=fin?won(g):null;
+  const when=live?'<b>Streaming now</b>':'<b>'+longDate(g.date)+'</b>'+(g.time&&g.time!=='TBA'?' &middot; '+esc(g.time):'')+(o.rel?' &middot; '+rel(g.date,now):'');
+  const wo=watchOf(g,now),q=placeQ(g),i=S.games.indexOf(g);
+  const acts=o.noActs?'':'<div class="mc-acts">'+(wo&&!wo.pending?'<a class="mcb pri" href="'+esc(wo.href)+'">'+IC.play+wo.label+'</a>':'')+'<a class="mcb" href="#g-'+esc(gid(g))+'">Game details</a></div>';
+  const call=onCall(g);
+  return '<div class="mcard'+(live?' live':'')+(o.cls?' '+o.cls:'')+'"'+tstyle(t)+'>'+
+    '<div class="mc-eye"><span class="mc-team"><i></i>'+esc(o.eye||t.name)+'</span>'+(o.tag?'<span class="mc-tag">'+o.tag+'</span>':'')+'</div>'+
+    '<a class="mc-split" href="#g-'+esc(gid(g))+'"><span class="mc-side us'+(fin&&!hide?(w?' win':' lose'):'')+'"><img class="crest" alt="" src="'+PUMA+'"><span class="mc-n"><b>UPrep</b>'+us+'</span></span>'+mid+'<span class="mc-side them'+(fin&&!hide?(!w?' win':' lose'):'')+'">'+crest(g.opp)+'<span class="mc-n"><b>'+esc(g.opp)+'</b>'+them+'</span></span></a>'+
+    '<div class="mc-when">'+IC.clock+'<span>'+when+'</span></div>'+(o.where!==false?'<div class="mc-when">'+IC.pin+'<span>'+esc(placeName(g))+(g.ha==='at'?' &middot; Away':g.ha==='n'?'':' &middot; Home')+'</span></div>':'')+
+    (!past&&!live&&!fin&&o.cd&&g.time&&g.time!=='TBA'?'<div class="cd" id="cd" data-t="'+start(g).getTime()+'"></div>':'')+
+    acts+(call&&o.call!==false?'<div class="mc-call">'+(past?'Called by ':'On the call: ')+esc(call)+'</div>':'')+(o.extra||'')+'</div>';
+}
+
+/* live takeover: the stream right on Home */
+function liveTO(g,now){
+  const t=team(g.team),vid=ytId(g.replay),call=onCall(g);
+  const player=vid?(onClaude?'<a class="gvid" href="'+esc(g.replay)+'" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/'+vid+'/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="gplay">'+IC.play+'</span><span class="gvcap">Watch live</span></a>':'<div class="gvid"><iframe src="https://www.youtube-nocookie.com/embed/'+vid+'?autoplay=1&mute=1&rel=0&playsinline=1" title="UPSN live stream" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>'):'';
+  return '<section class="lto"'+tstyle(t)+' aria-label="Live now"><div class="lto-top"><span class="lto-pill"><i></i>LIVE</span><span>'+esc(t.name)+'</span></div><h2 class="lto-h"><span>UPrep</span> '+vsat(g)+'</h2>'+player+
+    '<div class="mc-acts"><a class="mcb pri" href="'+esc(safeUrl(g.replay)||YT+'/live')+'">'+IC.play+(vid?'Open on YouTube':'Watch live')+'</a><a class="mcb" href="#g-'+esc(gid(g))+'">Game details</a></div>'+(call?'<div class="mc-call">On the call: '+esc(call)+'</div>':'')+'</section>';
+}
+
+/* scoreboard result cards */
+function sbCard(g){
+  const t=team(g.team),p=parts(g.date),hide=hid(sk(g)),w=won(g),tie=!g.pk&&+g.us==+g.them;
+  const line=(logo,name,sc,win)=>'<span class="sb-l'+(hide?'':win?' win':' lose')+'">'+logo+'<b>'+name+'</b><em>'+(hide?'&bull;':esc(sc))+'</em></span>';
+  return '<a class="sbc '+(hide?'':tie?'t':w?'w':'l')+'" href="#g-'+esc(gid(g))+'"'+tstyle(t)+'><span class="sb-top"><span class="sb-t"><i></i>'+esc(t.short||t.name)+'</span><span>'+(hide?'Final':'Final &middot; '+(tie?'T':w?'W':'L'))+'</span></span>'+
+    line('<img class="crest" alt="" src="'+PUMA+'">','UPrep',g.us,w)+line(crest(g.opp),esc(g.opp),g.them,!w&&!tie)+'<span class="sb-d">'+p.dow+' '+p.md+(g.pk&&!hide?' &middot; '+esc(g.pk.slice(2))+' PK':'')+'</span></a>';
+}
+function sbStrip(L,title,more){if(!L.length)return '';return '<div class="rhead"><h2 class="st">'+title+'</h2>'+(more?'<a class="linkbtn" href="'+more[0]+'">'+more[1]+'</a>':'')+'</div><div class="rstrip sbstrip">'+L.map(sbCard).join('')+'</div>'}
+
+/* pieces of the old Home that every mode keeps: banners, editor finals, seasonal effects */
+const _home1=views.home;
+const homeParts=()=>{const h=_home1(),i=h.indexOf('<div class="hcols">');return{h,pre:i>=0?h.slice(0,i):'',full:h}};
+const pick=(h,re)=>{const m=h.match(re);return m?m[0]:''};
+const modeBar=()=>{const r=role();return '<div class="modebar"><span class="mb-i">'+IC[r]+'</span><span class="mb-t"><small>Viewing as</small><b>'+ROLE[r][0]+'</b></span><button type="button" class="mb-c" data-roleopen="1">Change</button></div>'};
+const followBlock=()=>'<h2 class="st">Follow UPSN</h2><div class="follow2"><a class="btn ink" href="'+YT+'">YouTube @UPSN_live</a><a class="btn line" href="'+IG+'">Instagram @upsn_live</a></div>'+(standalone()||!isMobile()?'':'<a class="getapp" href="#install"><span class="gi"></span><span><b>Get the UPSN app</b><span>Add it to your home screen in 3 taps</span></span><em>&rsaquo;</em></a>');
+const teamPicker=(multi)=>'<div class="tpick">'+BB.map(t=>'<button type="button" class="tpb'+(favs().includes(t.id)?' on':'')+'" data-pfav="'+t.id+'" data-multi="'+(multi?1:0)+'"'+tstyle(t)+'><span class="swatch'+(t.dark?' dk':'')+'" style="--c:'+esc(t.color)+'">'+esc(t.abbr)+'</span><b>'+esc(t.name)+'</b></button>').join('')+'</div>';
+
+function homeFan(now){
+  const P=homeParts();let h=P.full;
+  const all=sorted(),live=all.find(g=>g.upsn&&isLive(g,now)),nextAny=all.find(g=>start(g)>now);
+  const nextU=all.find(g=>g.upsn&&conf(g,now)&&start(g)>now);
+  let hero;
+  if(live)hero=liveTO(live,now);
+  else if(nextU&&(!nextAny||nextU.date<=nextAny.date))hero=matchCard(nextU,now,{eye:team(nextU.team).name,tag:'Next on UPSN',cd:1,rel:0});
+  else if(nextAny){const nu=all.find(g=>g.upsn&&start(g)>now);
+    hero=matchCard(nextAny,now,{eye:team(nextAny.team).name,tag:'Next UPrep game',rel:1,call:false,extra:nu&&nu!==nextAny?'<a class="nextupsn" href="#g-'+esc(gid(nu))+'"><small>Next on UPSN</small><b>'+esc(team(nu.team).short||team(nu.team).name)+' '+vsat(nu)+'</b><span>'+parts(nu.date).dow+' '+parts(nu.date).md+' &middot; '+esc(nu.time)+' &middot; '+rel(nu.date,now)+'</span><em>&rsaquo;</em></a>':''})}
+  else hero='<div class="mcard"><div class="mc-eye"><span class="mc-team"><i></i>Season complete</span></div><h2 class="lto-h">Thanks for watching</h2><div class="mc-acts"><a class="mcb pri" href="'+YT+'">Watch replays</a></div></div>';
+  const b0=h.indexOf('<div class="board'),b1=h.indexOf('<div class="grid2 hside">');
+  if(b0>=0&&b1>b0)h=h.slice(0,b0)+hero+h.slice(b1);
+  h=h.replace(/<a class="card lastres"[\s\S]*?<\/a>/,'');
+  const res=sbStrip(curGames().filter(final).reverse().slice(0,8),'Latest results',['#games','All games &rsaquo;']);
+  const k=h.indexOf('<div class="rhead">');h=k>=0?h.slice(0,k)+res+h.slice(k):h+res;
+  h=h.replace('<h1 class="sr">',modeBar()+'<h1 class="sr">');
+  return h;
+}
+function homeParent(now){
+  const P=homeParts(),T=myTeams();
+  let h=P.pre.replace('<h1 class="sr">',modeBar()+'<h1 class="sr">');
+  if(!T.length)return h+'<div class="card pempty"><h2>Which team is your athlete on?</h2><p>Pick one or more. Home will show their next game, how to watch and where to go.</p>'+teamPicker(true)+'</div>'+followBlock();
+  const all=sorted().filter(g=>T.includes(g.team)),live=all.find(g=>isLive(g,now)),nx=all.filter(g=>start(g)>now);
+  if(live)h+=liveTO(live,now);
+  const g=nx[0];
+  if(g){const wo=watchOf(g,now),q=placeQ(g),i=S.games.indexOf(g),t=team(g.team);
+    h+='<div class="pcard"'+tstyle(t)+'><div class="mc-eye"><span class="mc-team"><i></i>'+esc(t.name)+'</span><span class="mc-tag">Next game</span></div>'+
+     '<a class="pc-m" href="#g-'+esc(gid(g))+'"><img class="crest" alt="" src="'+PUMA+'"><span>UPrep '+vsat(g)+'</span>'+crest(g.opp)+'</a>'+
+     '<dl class="pc-dl"><div><dt>When</dt><dd><b>'+longDate(g.date)+(g.time&&g.time!=='TBA'?' at '+esc(g.time):'')+'</b><span>'+rel(g.date,now)+(g.time&&g.time!=='TBA'?'':' &middot; Time to be announced')+'</span></dd></div>'+
+     '<div><dt>Where</dt><dd><b>'+esc(placeName(g))+'</b><span>'+(g.ha==='at'?'Away game':g.ha==='n'?'Neutral site':'Home game')+(q?' &middot; '+esc(q):'')+'</span></dd></div>'+
+     '<div><dt>Watch</dt><dd><b>'+(wo?(wo.pending?'Planned for UPSN':wo.kind==='upsn'?'Live on UPSN':'On NFHS'):'Not streamed')+'</b><span>'+(wo?esc(wo.note):'Catch the final score here after the game')+'</span></dd></div></dl>'+
+     '<div class="bigacts">'+(wo&&!wo.pending?'<a class="ba pri" href="'+esc(wo.href)+'">'+IC.play+'<b>Watch</b></a>':'')+(q?'<a class="ba" href="'+mapUrl(q)+'" target="_blank" rel="noopener">'+IC.pin+'<b>Directions</b></a>':'')+'<button class="ba" type="button" data-cal="'+i+'" aria-expanded="false">'+IC.cal+'<b>Add to calendar</b></button></div><div class="calrow" id="cal'+i+'" hidden></div></div>'}
+  else h+='<div class="card"><h3>No games left</h3><p>That\'s the season. Replays are on YouTube.</p></div>';
+  const later=nx.slice(1,6);
+  if(later.length)h+='<h2 class="st">Coming up</h2><div class="list">'+later.map(x=>gameRow(x,now,{noTeam:T.length===1})).join('')+'</div>';
+  h+=sbStrip(all.filter(final).reverse().slice(0,6),'Recent results',['#games','All games &rsaquo;']);
+  h+='<h2 class="st">Never miss a game</h2>'+T.map(id=>subH(id,'Add every '+esc(team(id).short||team(id).name)+' game to your calendar')).join('');
+  h+='<div class="card phelp"><h3>New to UPSN?</h3><ul><li><b>UPSN is run by UPrep students.</b> They call and stream home games live.</li><li><b>It\'s free.</b> Streams are on YouTube, no account needed.</li><li><b>Missed it?</b> Every broadcast stays on YouTube as a replay.</li></ul><p><a class="linkbtn" href="#about">How to watch &rsaquo;</a></p></div>';
+  return h+'<p class="pswitch"><button class="linkbtn" type="button" data-roleopen="2">Change teams</button></p>'+followBlock();
+}
+function homeAthlete(now){
+  const P=homeParts(),T=myTeams(),id=T[0];
+  let h=P.pre.replace('<h1 class="sr">',modeBar()+'<h1 class="sr">');
+  if(!id)return h+'<div class="card pempty"><h2>Which team are you on?</h2><p>Home turns into your team\'s page: next game, film and standings.</p>'+teamPicker(false)+'</div>'+followBlock();
+  const t=team(id),r=record(id),pl=place(id),gs=sorted().filter(g=>g.team===id),live=gs.find(g=>isLive(g,now)),nx=gs.filter(g=>start(g)>now),done=gs.filter(final);
+  const fl=formLine(id);
+  h+='<div class="aband"'+tstyle(t)+'><div class="ab-l"><small>'+esc(t.season)+' &middot; '+esc(t.league||'')+'</small><h2>'+esc(t.name)+'</h2>'+(pl?'<span>'+pl.txt+'</span>':'')+'</div><div class="ab-r"><b>'+recShow(id,r.w+'-'+r.l)+'</b><span>'+(r.lw+r.ll?recShow(id,'League '+r.lw+'-'+r.ll):'Overall')+'</span></div>'+(fl&&!pref.hide?'<div class="ab-f">'+fl+'</div>':'')+'</div>';
+  if(live)h+=liveTO(live,now);else if(nx[0])h+=matchCard(nx[0],now,{eye:'Next game',tag:nx[0].upsn&&conf(nx[0],now)?'Live on UPSN':'',cd:1});
+  const film=gs.filter(g=>start(g)<now&&safeUrl(g.replay)).reverse();
+  if(film.length)h+='<div class="rhead"><h2 class="st">Game film</h2></div><div class="rstrip">'+film.slice(0,10).map(g=>{const p=parts(g.date);return '<a class="rcard" href="'+esc(g.replay)+'"><span class="rplay">&#9654;</span><span class="rt">'+p.dow+' '+p.md+'</span><b>'+vsat(g)+'</b><span class="rs">'+(final(g)?res(g):'')+'</span><span class="rsrc">'+(g.upsn?'UPSN':'NFHS')+'</span></a>'}).join('')+'</div>';
+  h+=sbStrip(done.slice().reverse().slice(0,6),'Results',['#team-'+id,'Full season &rsaquo;']);
+  const stH=standings(id,{compact:1});if(stH)h+='<h2 class="st">Standings</h2>'+stH.replace('<h2 class="st">Standings</h2>','');
+  if(nx.length>1)h+='<h2 class="st">Rest of the season</h2><div class="list">'+nx.slice(1,8).map(x=>gameRow(x,now,{noTeam:true})).join('')+'</div>';
+  return h+'<p class="pswitch"><a class="linkbtn" href="#team-'+id+'">Team page and roster &rsaquo;</a> &nbsp; <button class="linkbtn" type="button" data-roleopen="2">Change team</button></p>'+followBlock();
+}
+function homeCrew(now){
+  const P=homeParts();let h=P.pre.replace('<h1 class="sr">',modeBar()+'<h1 class="sr">');
+  const all=sorted(),U=all.filter(g=>g.upsn&&start(g).getTime()+3*36e5>now);
+  const mine=unlocked()&&me()?U.filter(g=>myRoles(g).length):[];
+  if(!unlocked())h+='<div class="ccard"><div class="mc-eye"><span class="mc-team"><i></i>Crew hub</span></div><h2>See your games and prep</h2><p>Enter the crew code once on this device. Your call times, roles and checklists show up here after that.</p><div class="mc-acts"><a class="mcb pri" href="#crewhub">Open the Crew hub</a></div></div>';
+  else if(!me())h+='<div class="ccard"><h2>Pick your name</h2><p>Your games show up here once you choose your name in the Crew hub.</p><div class="mc-acts"><a class="mcb pri" href="#crewhub">Choose my name</a></div></div>';
+  else if(mine.length){const g=mine[0],t=team(g.team),p=parts(g.date),rs=myRoles(g).map(k=>ROLES.find(x=>x[0]===k)[1]),a=asg(g)||{};
+    h+='<div class="ccard"'+tstyle(t)+'><div class="mc-eye"><span class="mc-team"><i></i>Your next call</span><span class="mc-tag">'+esc(rs.join(', '))+'</span></div><h2>'+esc(t.short||t.name)+' '+vsat(g)+'</h2>'+
+      '<div class="cc-times"><div><small>Crew call</small><b>'+callTime(g)+'</b></div><div><small>Tip</small><b>'+esc(g.time)+'</b></div><div><small>Day</small><b>'+p.dow+' '+p.md+'</b></div></div>'+
+      '<div class="cc-crew">'+ROLES.filter(([k])=>a[k]).map(([k,n])=>'<span><small>'+n+'</small><b>'+esc(a[k])+'</b></span>').join('')+'</div>'+
+      '<div class="mc-acts"><a class="mcb pri" href="#prep-'+gkey(g)+'">Crew and checklist</a><a class="mcb" href="#g-'+esc(gid(g))+'">Game page</a></div></div>';
+    if(mine.length>1)h+='<h2 class="st">Your other games</h2><div class="list">'+mine.slice(1,6).map(x=>'<a class="crow" href="#prep-'+gkey(x)+'"><span class="d"><b>'+parts(x.date).md+'</b><span>'+parts(x.date).dow+'</span></span><span><b>'+esc(team(x.team).short)+' '+vsat(x)+'</b><small>'+myRoles(x).map(k=>ROLES.find(r=>r[0]===k)[1]).join(', ')+' &middot; Crew call '+callTime(x)+'</small></span><em>&rsaquo;</em></a>').join('')+'</div>'}
+  else h+='<div class="ccard"><h2>No games assigned yet</h2><p>Hi '+esc(me())+'. Pick games in the sign-up and they show up here.</p><div class="mc-acts"><a class="mcb pri" href="#crewhub">Open the Crew hub</a></div></div>';
+  const wk=U.filter(g=>conf(g,now));
+  if(wk.length)h+='<h2 class="st">Broadcasts this week</h2><div class="list">'+wk.map(x=>'<a class="crow" href="#g-'+esc(gid(x))+'"'+tstyle(team(x.team))+'><span class="d"><b>'+parts(x.date).md+'</b><span>'+parts(x.date).dow+'</span></span><span><b>'+esc(team(x.team).short)+' '+vsat(x)+'</b><small>Crew call '+callTime(x)+' &middot; Tip '+esc(x.time)+(onCall(x)?' &middot; '+esc(onCall(x)):'')+'</small></span><em>&rsaquo;</em></a>').join('')+'</div>';
+  if(typeof signGames==='function'&&signGames().length)h+='<a class="card cso" href="#crewhub"><h3>'+esc((S.signup&&S.signup.title)||'Crew sign-up')+'</h3><div class="big" style="font-size:22px;white-space:normal">Sign-up is open</div><p>'+signGames().length+' games to pick from. Tick the roles you want in the Crew hub.</p></a>';
+  h+='<h2 class="st">Crew links</h2><div class="mlist"><a href="#crewhub"><span><b>Crew hub</b><span>Your games, prep and checklists</span></span><em>&rsaquo;</em></a><a href="#crew"><span><b>Crew</b><span>Everyone behind every broadcast</span></span><em>&rsaquo;</em></a><a href="#join"><span><b>Join the crew</b><span>Send this to a friend</span></span><em>&rsaquo;</em></a></div>';
+  return h;
+}
+views.home=()=>{const now=new Date(),r=role();return r==='parent'?homeParent(now):r==='athlete'?homeAthlete(now):r==='crew'?homeCrew(now):homeFan(now)};
+
+/* Games: schedule and results in one list that opens on today */
+const _scores1=views.scores;
+views.games=()=>{
+  const now=new Date(),T=BB.length?BB:S.teams.filter(t=>t.season===SEA);
+  let f=pref.gf||((role()==='parent'||role()==='athlete')&&myTeams().length?'mine':'all');if(f==='mine'&&!myTeams().length)f='all';if(f!=='all'&&f!=='mine'&&!T.some(t=>t.id===f))f='all';
+  const only=!!pref.upsn;
+  const base=curGames().filter(g=>(f==='all'||(f==='mine'?myTeams().includes(g.team):g.team===f))&&(!only||g.upsn));
+  const today=laDay(now);let body='',cur='',marked=false;
+  const dayHead=d=>{const tt=d===today;return '<div class="dayh'+(tt?' today':'')+'"'+(tt?' id="today"':'')+'><span>'+(tt?'Today &middot; ':'')+longDate(d)+'</span>'+(dh(d,now)?'<em>UPSN doubleheader</em>':'')+'</div>'};
+  base.forEach(g=>{
+    if(!marked&&g.date>=today){if(cur)body+='</div>';cur='';if(g.date!==today)body+='<div class="dayh today" id="today"><span>Today &middot; '+longDate(today)+'</span><em>No games today</em></div>';marked=true}
+    if(g.date!==cur){if(cur)body+='</div>';cur=g.date;body+=dayHead(g.date)+'<div class="list">'}
+    body+=gameRow(g,now,{noTeam:f!=='all'&&f!=='mine'})});
+  if(cur)body+='</div>';
+  if(!marked&&base.length)body+='<div class="dayh today" id="today"><span>Today &middot; '+longDate(today)+'</span><em>Season complete</em></div>';
+  if(!base.length)body='<div class="list"><div class="empty">'+(only?'No UPSN broadcasts for this filter.':'No games yet.')+'</div></div>';
+  const fin=base.filter(final).length,left=base.filter(g=>start(g)>now).length;
+  const sc=_scores1(),si=sc.indexOf('<div class="tpane" data-tp="S"'),standH=si>=0?sc.slice(sc.indexOf('>',si)+1,sc.lastIndexOf('</div>')):'';
+  const recs=pick(sc,/<div class="recs">[\s\S]*?<\/a><\/div>/);
+  const wantSt=/standings$/.test(location.hash);
+  const chipsH='<div class="chips" id="fchips">'+[['all','All']].concat(myTeams().length?[['mine','My teams']]:[]).concat(T.map(t=>[t.id,t.short||t.name])).map(([id,n])=>'<button class="chip" data-gf="'+id+'" aria-pressed="'+(id===f)+'">'+esc(n)+'</button>').join('')+'</div>';
+  return '<h1 class="vt">Games</h1><p class="sub">'+esc(SL(SEA))+' &middot; '+fin+' played, '+left+' to go. All times Pacific.</p>'+
+   '<div class="ttabs top" role="tablist">'+[['G','Games',IC.cal],['S','Standings','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>']].map(([k,n,ic])=>'<button type="button" role="tab" data-tt="'+k+'" aria-selected="'+((k==='S')===wantSt)+'">'+ic+n+'</button>').join('')+'</div>'+
+   '<div class="tpane" data-tp="G"'+(wantSt?' hidden':'')+'>'+chipsH+'<div class="gtools"><label class="toggle"><input type="checkbox" id="onlyupsn"'+(only?' checked':'')+'> Only UPSN broadcasts</label><button class="linkbtn" type="button" data-jump="today">Jump to today</button></div>'+body+
+   (f!=='all'&&f!=='mine'?subH(f,'Add every '+esc(team(f).short||team(f).name)+' game to your calendar'):subH('upsn','Subscribe to every UPSN broadcast'))+'</div>'+
+   '<div class="tpane" data-tp="S"'+(wantSt?'':' hidden')+'>'+recs+standH+'</div>';
+};
+views.schedule=views.games;views.scores=views.games;views['scores-standings']=views.games;views['games-standings']=views.games;
+Object.assign(TAB,{games:'games',schedule:'games',scores:'games','scores-standings':'games','games-standings':'games'});
+Object.assign(TITLES,{games:'Games','games-standings':'Standings'});
+
+/* game page: parent-proof actions, replay first after the final */
+const _gv1=gameView;
+gameView=function(id){
+  let h=_gv1(id);const g=gameBy(id);if(!g)return h.replace('href="#schedule">&lsaquo; Schedule','href="#games">&lsaquo; Games');
+  const now=new Date(),t=team(g.team),past=start(g)<now&&!isLive(g,now),i=S.games.indexOf(g),q=placeQ(g),wo=watchOf(g,now);
+  h=h.replace('href="#schedule">&lsaquo; Schedule','href="#games">&lsaquo; Games');
+  h=h.replace('<div class="board gboard','<div'+tstyle(t)+' class="board gboard');
+  h=h.replace(/<a class="btn sky" href="[^"]*">[^<]*<\/a>(?=(<div class="then">|<\/div>))/,'');
+  const big='<div class="bigacts g3">'+(wo&&wo.pending?'<span class="ba off">'+IC.play+'<b>Stream TBA</b><small>Game week</small></span>':wo?'<a class="ba pri" href="'+esc(wo.href)+'">'+IC.play+'<b>'+(past?'Replay':'Watch')+'</b><small>'+esc(wo.kind==='upsn'?'YouTube':'NFHS')+'</small></a>':'<span class="ba off">'+IC.play+'<b>Not streamed</b><small>Score here after</small></span>')+
+    (q?'<a class="ba" href="'+mapUrl(q)+'" target="_blank" rel="noopener">'+IC.pin+'<b>Directions</b><small>'+esc(placeName(g))+'</small></a>':'')+
+    (!past?'<button class="ba" type="button" data-cal="'+i+'" aria-expanded="false">'+IC.cal+'<b>Calendar</b><small>Apple, Google</small></button>':'<button class="ba" type="button" data-share="'+esc(gid(g))+'">'+IC.share+'<b>Share</b><small>Send the game</small></button>')+'</div><div class="calrow" id="cal'+i+'" hidden></div>'+
+    (!past?'<p class="gshare"><button class="linkbtn" type="button" data-share="'+esc(gid(g))+'">'+IC.share+'Share this game</button></p>':'');
+  h=h.replace(/<div class="gacts">[\s\S]*?<\/div><div class="calrow" id="cal\d+" hidden><\/div>/,big);
+  if(past){const m=h.match(/<a class="gvid"[\s\S]*?<\/a>/);if(m){h=h.replace(m[0],'');const k=h.indexOf('<div'+tstyle(t)+' class="board gboard');if(k>=0)h=h.slice(0,k)+m[0]+h.slice(k)}}
+  return h;
+};
+/* team pages carry the team color */
+const _tv1=teamView;teamView=function(id){const t=team(id);return '<div class="tview"'+(t?tstyle(t):'')+'>'+_tv1(id)+'</div>'};
+
+/* settings: how you follow, game night */
+const _set1=views.settings;
+views.settings=()=>{let h=_set1();
+  const roles='<h2 class="st">How you follow</h2><div class="setsec rolesec"><div class="rolegrid one">'+Object.keys(ROLE).map(k=>'<button type="button" class="rolebtn" data-set="role" data-v="'+k+'" aria-pressed="'+(role()===k)+'">'+IC[k]+'<span><b>'+ROLE[k][0]+'</b><small>'+ROLE[k][1]+'</small></span></button>').join('')+'</div><p class="note" style="margin:10px 0 0">Changes what Home shows first. Pick your teams under My teams.</p></div>';
+  h=h.replace('<h2 class="st">Appearance</h2>',roles+'<h2 class="st">Appearance</h2>');
+  h=h.replace('<div class="setrow"><span><b>Text size</b>','<div class="setrow"><span><b>Game night look</b><small>Dark after 6 PM when Mode is Auto</small></span><input type="checkbox" class="sw" data-sw="night"'+(pref.night!==false?' checked':'')+' aria-label="Game night look"></div><div class="setrow"><span><b>Text size</b>');
+  h=h.replace("data-set=\"start\" data-v=\"schedule\" aria-pressed=\"","data-set=\"start\" data-v=\"games\" aria-pressed=\"").replace('>Schedule</button>','>Games</button>');
+  h=h.replace(/<button type="button" data-set="start" data-v="scores"[^>]*>Scores<\/button>/,'');
+  h=h.replace('Your teams show first on Schedule, Scores and Teams','Your teams show first on Games and Teams');h=h.replace('Winter 2026-27.</p>','Winter 2026-27. '+VER+'</p>');
+  return h};
+
+/* game night: dark after 6 PM unless Mode is set */
+const isNight=()=>{const h=+new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',hour12:false});return h>=18||h<5};
+const _ap1=applyPrefs;
+applyPrefs=function(){_ap1();const r=document.documentElement,auto=!pref.mode||pref.mode==='auto',on=auto&&pref.night!==false&&isNight();if(auto){on?r.setAttribute('data-theme','dark'):r.removeAttribute('data-theme')}r.classList.toggle('night',on)};
+applyPrefs();setInterval(applyPrefs,60000);
+
+/* first visit: how do you follow the Pumas? */
+function roleSheet(step){
+  try{const old=document.querySelector('.rsheet');if(old)old.remove();
+  const d=document.createElement('div');d.className='rsheet';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-labelledby','rs-h');
+  let sel=pref.role||'',tm=new Set(favs());
+  const draw=s=>{const multi=sel==='parent';
+    d.innerHTML='<div class="rs-bk"></div><div class="rs-card">'+(s===1?'<div class="rs-logo"></div><h2 id="rs-h">How do you follow the Pumas?</h2><p>We\'ll set up Home for you. You can change this any time in Settings.</p><div class="rolegrid">'+Object.keys(ROLE).map(k=>'<button type="button" class="rolebtn" data-r="'+k+'" aria-pressed="'+(sel===k)+'">'+IC[k]+'<span><b>'+ROLE[k][0]+'</b><small>'+ROLE[k][1]+'</small></span></button>').join('')+'</div><div class="rs-bar"><button type="button" class="linkbtn" data-rs-skip="1">Skip for now</button><button type="button" class="btn sky small" data-rs-next="1"'+(sel?'':' disabled')+'>Continue</button></div>'
+      :'<h2 id="rs-h">'+(multi?'Which teams is your athlete on?':'Which team are you on?')+'</h2><p>'+(multi?'Pick all that apply.':'Pick one.')+'</p><div class="tpick">'+BB.map(t=>'<button type="button" class="tpb'+(tm.has(t.id)?' on':'')+'" data-t="'+t.id+'"'+tstyle(t)+' aria-pressed="'+tm.has(t.id)+'"><span class="swatch'+(t.dark?' dk':'')+'" style="--c:'+esc(t.color)+'">'+esc(t.abbr)+'</span><b>'+esc(t.name)+'</b></button>').join('')+'</div><div class="rs-bar"><button type="button" class="linkbtn" data-rs-back="1">Back</button><button type="button" class="btn sky small" data-rs-done="1"'+(tm.size?'':' disabled')+'>Done</button></div>')+'</div>'};
+  const close=save=>{if(save){pref.role=sel||'fan';if(sel==='parent'||sel==='athlete')pref.fav=[...new Set([...(pref.fav||[]).filter(id=>!BB.some(t=>t.id===id)),...tm])];pref.gf=undefined;savePref();try{localStorage.setItem('upsn-rs','1')}catch(e){}}d.classList.remove('on');setTimeout(()=>d.remove(),220);show(true)};
+  d.addEventListener('click',e=>{const r=e.target.closest('[data-r]');if(r){sel=r.dataset.r;draw(1);const h2=d.querySelector('[data-r="'+sel+'"]');h2&&h2.focus();return}
+    const tb=e.target.closest('[data-t]');if(tb){const id=tb.dataset.t;if(sel==='athlete'){tm=new Set([id])}else tm.has(id)?tm.delete(id):tm.add(id);draw(2);return}
+    if(e.target.closest('[data-rs-next]')){if(sel==='parent'||sel==='athlete')draw(2);else close(true);return}
+    if(e.target.closest('[data-rs-back]')){draw(1);return}
+    if(e.target.closest('[data-rs-done]')){close(true);return}
+    if(e.target.closest('[data-rs-skip]')||e.target.classList.contains('rs-bk')){if(!pref.role){pref.role='fan';savePref()}try{localStorage.setItem('upsn-rs','1')}catch(err){}close(false)}});
+  d.addEventListener('keydown',e=>{if(e.key==='Escape')close(false)});
+  draw(step||1);document.body.appendChild(d);requestAnimationFrame(()=>d.classList.add('on'));const f=d.querySelector('#rs-h');if(f){f.tabIndex=-1;f.focus({preventScroll:true})}}catch(e){}
+}
+V.addEventListener('click',e=>{
+  const ro=e.target.closest('[data-roleopen]');if(ro){roleSheet(ro.dataset.roleopen==='2'?2:1);return}
+  const gf=e.target.closest('[data-gf]');if(gf){pref.gf=gf.getAttribute('aria-pressed')==='true'&&gf.dataset.gf!=='all'?'all':gf.dataset.gf;savePref();show(true);return}
+  if(e.target.id==='resetset'){['role','night','gf'].forEach(k=>delete pref[k]);savePref();applyPrefs();show(true);return}
+  const jp=e.target.closest('[data-jump]');if(jp){const el=$('today');if(el)el.scrollIntoView({block:'start',behavior:pref.rm?'auto':'smooth'});return}
+  const pf=e.target.closest('[data-pfav]');if(pf){const id=pf.dataset.pfav;let f=new Set(favs());if(pf.dataset.multi==='1')f.has(id)?f.delete(id):f.add(id);else f=new Set([...[...f].filter(x=>!BB.some(t=>t.id===x)),id]);pref.fav=[...f];savePref();show(true);return}
+});
+let rsShown=false;try{rsShown=!!localStorage.getItem('upsn-rs')}catch(e){rsShown=true}
+if(!rsShown&&!pref.role&&!onClaude&&(!location.hash||location.hash==='#home'))setTimeout(()=>{if(!document.querySelector('.nudge.on'))roleSheet(1)},900);
+
+/* tab changes sweep in on the broadcast diagonal */
+const _show1=show;let lastTab=null;
+show=function(keep){_show1(keep);
+  const r=(location.hash||'#home').slice(1),tab=r.startsWith('team-')?'teams':r.startsWith('g-')?'games':r.startsWith('prep-')?'more':(TAB[r]||r);
+  document.querySelectorAll('.tabbar a').forEach(a=>{const on=a.dataset.tab===tab;a.toggleAttribute('aria-current',on);if(on)a.setAttribute('aria-current','page')});
+  if(!keep&&lastTab&&tab!==lastTab&&!pref.rm&&!document.documentElement.classList.contains('rm')){const s=document.createElement('div');s.className='swoosh';s.setAttribute('aria-hidden','true');s.innerHTML='<i></i><i></i><i></i>';document.body.appendChild(s);setTimeout(()=>s.remove(),700)}
+  if(!keep&&(r==='games'||r==='schedule'||r==='scores')){const el=$('today');if(el){const y=el.getBoundingClientRect().top+window.scrollY-(document.documentElement.classList.contains('desk')?84:12);window.scrollTo(0,Math.max(0,y))}}
+  lastTab=tab;
+};
+
 show();
 setInterval(()=>{if(!/update|signup|crewhub/.test(location.hash))show(true)},60000);
 }

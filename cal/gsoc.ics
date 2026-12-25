@@ -100,8 +100,8 @@ DTSTAMP:20261008T000000Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:UPrep Girls Varsity Soccer vs Bear Creek (4-0)
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-08_gsoc_bear
- creek
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/watch?v=Z0NRzjxBd
+ 8I\nGame page: https://upsn-live.github.io/#g-2026-10-08_gsoc_bearcreek
 URL:https://upsn-live.github.io/#g-2026-10-08_gsoc_bearcreek
 LOCATION:Shoreline Stadium\, Shoreline\, WA
 END:VEVENT
@@ -122,8 +122,8 @@ DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:UPrep Girls Varsity Soccer vs Cedar Park (2-1)
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-16_gsoc_ceda
- rpark
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/watch?v=1SInqRmq-
+ oA\nGame page: https://upsn-live.github.io/#g-2026-10-16_gsoc_cedarpark
 URL:https://upsn-live.github.io/#g-2026-10-16_gsoc_cedarpark
 LOCATION:Shoreline Stadium\, Shoreline\, WA
 END:VEVENT

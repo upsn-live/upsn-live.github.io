@@ -142,8 +142,8 @@ DTSTAMP:20261019T000000Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:UPrep Girls Varsity Volleyball vs Granite Falls (3-0)
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-19_gvb_grani
- tefalls
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/watch?v=jMLzJQwnx
+ tE\nGame page: https://upsn-live.github.io/#g-2026-10-19_gvb_granitefalls
 URL:https://upsn-live.github.io/#g-2026-10-19_gvb_granitefalls
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT
@@ -153,8 +153,8 @@ DTSTAMP:20261020T000000Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:UPrep Girls Varsity Volleyball vs Bear Creek (2-3)
-DESCRIPTION:Game page: https://upsn-live.github.io/#g-2026-10-20_gvb_bearc
- reek
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/watch?v=2mC6Fw_5u
+ HU\nGame page: https://upsn-live.github.io/#g-2026-10-20_gvb_bearcreek
 URL:https://upsn-live.github.io/#g-2026-10-20_gvb_bearcreek
 LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
 END:VEVENT

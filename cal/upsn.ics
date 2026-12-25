@@ -8,6 +8,50 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:2026-10-08_gsoc_bearcreek@upsn-live.github.io
+DTSTAMP:20261008T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:UPrep Girls Varsity Soccer vs Bear Creek (4-0)
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/watch?v=Z0NRzjxBd
+ 8I\nGame page: https://upsn-live.github.io/#g-2026-10-08_gsoc_bearcreek
+URL:https://upsn-live.github.io/#g-2026-10-08_gsoc_bearcreek
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-16_gsoc_cedarpark@upsn-live.github.io
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:UPrep Girls Varsity Soccer vs Cedar Park (2-1)
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/watch?v=1SInqRmq-
+ oA\nGame page: https://upsn-live.github.io/#g-2026-10-16_gsoc_cedarpark
+URL:https://upsn-live.github.io/#g-2026-10-16_gsoc_cedarpark
+LOCATION:Shoreline Stadium\, Shoreline\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-19_gvb_granitefalls@upsn-live.github.io
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:UPrep Girls Varsity Volleyball vs Granite Falls (3-0)
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/watch?v=jMLzJQwnx
+ tE\nGame page: https://upsn-live.github.io/#g-2026-10-19_gvb_granitefalls
+URL:https://upsn-live.github.io/#g-2026-10-19_gvb_granitefalls
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-20_gvb_bearcreek@upsn-live.github.io
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:UPrep Girls Varsity Volleyball vs Bear Creek (2-3)
+DESCRIPTION:Live on UPSN. Watch: https://www.youtube.com/watch?v=2mC6Fw_5u
+ HU\nGame page: https://upsn-live.github.io/#g-2026-10-20_gvb_bearcreek
+URL:https://upsn-live.github.io/#g-2026-10-20_gvb_bearcreek
+LOCATION:University Prep\, 8000 25th Ave NE\, Seattle\, WA
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-30_bjv_lynnwood@upsn-live.github.io
 DTSTAMP:20261130T000000Z
 DTSTART:20261201T000000Z

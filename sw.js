@@ -1,5 +1,7 @@
+// Game alerts: OneSignal's push worker runs inside this one.
+try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}
 // UPSN offline support: the latest copy of the site is kept on the phone so it opens on bad gym Wi-Fi.
-const CACHE='upsn-v1';
+const CACHE='upsn-v2';
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['/','/index.html']).catch(()=>{})))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{

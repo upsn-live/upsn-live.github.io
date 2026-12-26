@@ -805,7 +805,7 @@ h2.st.wkh+.dayh{margin-top:6px}
 <div class="fcol"><h2>Pumas</h2><a href="#games">Games</a><a href="#teams-standings">Standings</a><a href="#teams">Teams</a><a href="#recap">Season recap</a><a href="https://www.universityprep.org" target="_blank" rel="noopener">UPrep site</a></div>
 <div class="fcol"><h2>About</h2><a href="#about">About UPSN</a><a href="#crew">Crew</a><a href="#join">Join the crew</a><a href="#contact">Contact</a></div></div>
 <div class="fcrew"><a href="#crewhub">Crew hub</a></div>
-<div class="fbot"><span>© 2026 University Prep Sports Network. Seattle, WA.</span><span>Founded by Zinedine Smith and Desmond Payne-Goldman &middot; v2.12</span></div></div></footer>
+<div class="fbot"><span>© 2026 University Prep Sports Network. Seattle, WA.</span><span>Founded by Zinedine Smith and Desmond Payne-Goldman &middot; v2.13</span></div></div></footer>
 <nav class="tabbar" aria-label="Sections"><div class="in">
 <a href="#home" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
 <a href="#games" data-tab="games"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Games</a>
@@ -1512,7 +1512,7 @@ window.addEventListener('hashchange',()=>{show();try{window.goatcounter&&window.
 if(location.hostname==='upsn-live.github.io'){try{const s=document.createElement('script');s.async=true;s.dataset.goatcounter='https://upsn.goatcounter.com/count';s.src='https://gc.zgo.at/count.js';document.head.appendChild(s)}catch(e){}}
 V.addEventListener('keydown',e=>{if(e.target.id==='rstrip'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();e.target.scrollBy({left:(e.key==='ArrowRight'?1:-1)*e.target.clientWidth*0.8,behavior:'smooth'})}});
 /* ---------- v2.0: modes, Games, matchup cards, scoreboards, live takeover, game night ---------- */
-const VER='v2.12';
+const VER='v2.13';
 const IC={
  fan:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l6 4V6L6 10z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
  parent:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 20c.6-3.6 2.8-5.5 5.5-5.5s4.9 1.9 5.5 5.5M13.5 20c.4-2.6 1.8-4 3.5-4s3.1 1.4 3.5 4"/></svg>',
@@ -2189,7 +2189,7 @@ const _hq2=views.hq;views.hq=()=>{let h=_hq2();if(!OS_APP||!hqOn())return h;retu
 /* ---------- v2.10: team page tabs (Schedule, Standings, Roster), alerts + calendar on top, All games alerts ---------- */
 const TT_DEF=()=>({s:1,t:1,r:1})[pref.tt]?pref.tt:'s';
 function teamCalSheet(id){const t=team(id),u='upsn-live.github.io/cal/'+id+'.ics',d=document.createElement('div');d.className='rsheet';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');
-  d.innerHTML='<div class="rs-bk"></div><div class="rs-card"><h2>Add '+esc(t.name)+' to your calendar</h2><p>Every game shows up in your calendar and stays up to date when times change.</p><div class="calpick"><a class="btn sky" href="webcal://'+u+'">Apple or Outlook</a><a class="btn line" href="https://calendar.google.com/calendar/r?cid='+encodeURIComponent('webcal://'+u)+'" target="_blank" rel="noopener">Google Calendar</a></div><div class="rs-bar"><span></span><button type="button" class="btn line small" data-rs-skip="1">Close</button></div></div>';
+  d.innerHTML='<div class="rs-bk"></div><div class="rs-card"><h2>Add '+esc(t.name)+' to your calendar</h2><div class="calpick"><a class="btn sky" href="webcal://'+u+'">Apple or Outlook</a><a class="btn line" href="https://calendar.google.com/calendar/r?cid='+encodeURIComponent('webcal://'+u)+'" target="_blank" rel="noopener">Google Calendar</a></div><div class="rs-bar"><span></span><button type="button" class="btn line small" data-rs-skip="1">Close</button></div></div>';
   d.addEventListener('click',e=>{if(e.target.closest('[data-rs-skip]')||e.target.classList.contains('rs-bk')){d.classList.remove('on');setTimeout(()=>d.remove(),200)}});
   document.body.appendChild(d);requestAnimationFrame(()=>d.classList.add('on'))}
 teamView=function(id){
@@ -2199,8 +2199,8 @@ teamView=function(id){
   // top actions: alerts first, calendar beside it
   const calOK=hasG&&gsAll.some(g=>start(g)>now);
   if(cur&&(OS_APP||calOK)){const on=OS_APP&&alertsOn().includes(id);
-    html+='<div class="tacts">'+(OS_APP?'<button type="button" class="tact pri'+(on?' on':'')+'" data-alert="'+id+'">'+IC.bell+'<span><b>'+(on?'Alerts on':'Get game alerts')+'</b><small>'+(on?'Tap to turn off':'Live, finals, time changes')+'</small></span></button>':'')+
-      (calOK?'<button type="button" class="tact" data-tcal="'+id+'">'+IC.cal+'<span><b>Calendar</b><small>Apple, Google</small></span></button>':'')+'</div>'}
+    html+='<div class="tacts">'+(OS_APP?'<button type="button" class="tact pri'+(on?' on':'')+'" data-alert="'+id+'">'+IC.bell+'<span><b>'+(on?'Alerts on':'Get game alerts')+'</b></span></button>':'')+
+      (calOK?'<button type="button" class="tact" data-tcal="'+id+'">'+IC.cal+'<span><b>Calendar</b></span></button>':'')+'</div>'}
   // record
   if(hasG){const r=record(id),fl=formLine(id)&&!hid('r:'+id)?formLine(id):'';
     html+='<div class="tsum"><div class="tsrec"><small>Record</small><b>'+recShow(id,r.w+'-'+r.l)+'</b></div><div class="tsinfo"><span>'+(t.recnote?esc(t.recnote):'League '+r.lw+'-'+r.ll+(place(id)?' &middot; '+place(id).txt:''))+'</span>'+(fl?'<small>'+fl+'</small>':'')+'</div></div>';
@@ -2248,8 +2248,8 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
 /* Settings: All games on top of the alerts list, and the team page tab choice */
 const _set4=views.settings;views.settings=()=>{let h=_set4();
   if(OS_APP){h=h.replace(/A notification when a UPSN broadcast goes live, and the final when it\\?'s in\./,'A notification when a UPSN broadcast goes live, the final when it\'s in, and a heads up if a game we already posted about changes time.');
-    h=h.replace('<div class="alist">','<button type="button" class="tact pri wide'+(allOn()?' on':'')+'" data-alertall="1">'+IC.bell+'<span><b>'+(allOn()?'All games &middot; on':'All UPSN games')+'</b><small>'+(allOn()?'Tap to turn off':'Every team, one alert per game')+'</small></span></button><p class="note" style="margin:10px 0 6px">Or pick teams:</p><div class="alist">')}
-  const seg='<div class="setrow tdefrow"><span><b>Team pages open to</b><small>Pick the tab you see first on a team page</small></span><div class="seg2">'+[['s','Schedule'],['t','Standings'],['r','Roster']].map(([v,n])=>'<button type="button" data-set="tt" data-v="'+v+'" aria-pressed="'+(TT_DEF()===v)+'">'+n+'</button>').join('')+'</div></div>';
+    h=h.replace('<div class="alist">','<button type="button" class="tact pri wide'+(allOn()?' on':'')+'" data-alertall="1">'+IC.bell+'<span><b>'+(allOn()?'All games &middot; on':'All UPSN games')+'</b></span></button><div class="alist" style="margin-top:8px">')}
+  const seg='<div class="setrow tdefrow"><span><b>Team pages open to</b></span><div class="seg2">'+[['s','Schedule'],['t','Standings'],['r','Roster']].map(([v,n])=>'<button type="button" data-set="tt" data-v="'+v+'" aria-pressed="'+(TT_DEF()===v)+'">'+n+'</button>').join('')+'</div></div>';
   return h.replace('<h2 class="st">General</h2><div class="setsec">','<h2 class="st">General</h2><div class="setsec">'+seg)};
 
 /* Every so often, a nudge for people with no alerts on */
@@ -2261,7 +2261,7 @@ function alertNudge(){try{
   if(!/^#?(home)?$/.test(location.hash.replace('#','')))return;
   LS.set(k,String(Date.now()));
   const d=document.createElement('div');d.className='rsheet';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');
-  d.innerHTML='<div class="rs-bk"></div><div class="rs-card"><span class="anb">'+IC.bell+'</span><h2>Never miss a Puma game</h2><p>Get a notification when UPSN goes live and when the final is in. Turn it off any time in Settings.</p><div class="calpick"><button type="button" class="btn sky" data-alertall="1">Alerts for all games</button><a class="btn line" href="#settings" data-rs-skip>Pick teams</a></div><div class="rs-bar"><span></span><button type="button" class="btn line small" data-rs-skip="1">Not now</button></div></div>';
+  d.innerHTML='<div class="rs-bk"></div><div class="rs-card"><span class="anb">'+IC.bell+'</span><h2>Never miss a Puma game</h2><div class="calpick"><button type="button" class="btn sky" data-alertall="1">Alerts for all games</button><a class="btn line" href="#settings" data-rs-skip>Pick teams</a></div><div class="rs-bar"><span></span><button type="button" class="btn line small" data-rs-skip="1">Not now</button></div></div>';
   d.addEventListener('click',e=>{if(e.target.closest('[data-rs-skip]')||e.target.classList.contains('rs-bk')){d.classList.remove('on');setTimeout(()=>d.remove(),200)}});
   document.body.appendChild(d);requestAnimationFrame(()=>d.classList.add('on'))}catch(e){}}
 setTimeout(alertNudge,25000);
@@ -2344,6 +2344,38 @@ addEventListener('scroll',()=>{const nav=document.querySelector('.setjump');if(!
   document.querySelectorAll('.setgrp').forEach(g=>{if(g.getBoundingClientRect().top<=top)cur=g.id.slice(4)});if(!cur){const f=document.querySelector('.setgrp');cur=f&&f.id.slice(4)}
   nav.querySelectorAll('[data-jump]').forEach(a=>{const on=a.dataset.jump===cur;if(on!==(a.getAttribute('aria-current')==='true')){a.setAttribute('aria-current',on);if(on)a.scrollIntoView({block:'nearest',inline:'nearest'})}})},{passive:true});
 const _set6=views.settings;views.settings=()=>_set6().replace('<a href="#settings" data-jump="follow">','<a href="#settings" data-jump="follow" aria-current="true">');
+
+/* ---------- v2.13: say only what people need. Explanations and captions trimmed site-wide ---------- */
+const CUT=[ // whole elements whose text is exactly one of these go away
+ 'League games only. Source: Emerald Sound Conference.','Swing players play for both varsity and JV.',
+ 'Tip: pick My teams in Settings to pin them here and on Games.','Everything else UPSN.','Saved on this device.',
+ 'Every game, score and standing',"Your athlete's games, how to watch and where to go","Your team's schedule, film and standings",
+ 'Call times, assignments and supervisor sign-ups','Pick what Home shows, in what order, and when',
+ 'Changes what Home shows first. Pick your teams under My teams.','Your teams show first on Games and Teams, and Home shows your next game.',
+ 'Subscribe on YouTube and tap the bell','The UPSN broadcast look','University Prep school colors',
+ 'Snow, leaves or petals on Home','Calmer countdown, no animations',
+ 'Scores and records stay covered until you tap them. Good for watching replays.','Tips, shoutouts, corrections',
+ 'Every UPSN broadcast stays on YouTube, sorted into a playlist per team.','Home games at Shoreline AB','Home matches in the Pumadome',
+ 'Team by team. Updates after every game.','UPSN is built and run by UPrep students, with faculty and staff supervising every broadcast.',
+ 'Story tips, shoutouts for a player or team, or a correction to something on the site.',
+ 'These choices take over Home once you switch to Custom.','The next game, or the live stream when UPSN is live','Final scores as scoreboard cards',
+ 'Where each team stands','The week at a glance','The next games for every team','Recent UPSN broadcasts',
+ 'Record, league place and form for your first team',"Replays of your team's games",'Your next call, for UPSN crew',
+ 'Games that still need an adult','Apple, Google','Send the game','YouTube and Instagram','My team, team film and crew calls use the teams and crew name you picked.'];
+const SWAP=[ // shorter wording
+ [/^A notification when a UPSN broadcast goes live.*$/,null],
+ [/^Choose what Home shows, in what order, and when\..*$/,null],
+ [/^No experience needed\..*$/,'No experience needed.'],
+ [/^Copy the message, then send it by email to (\S+) or as an Instagram DM to (\S+)\.$/,'Send it to $1 or DM $2.'],
+ [/^For the UPSN crew\. Enter the crew code.*$/,'Enter the crew code.'],
+ [/^UPSN's weekly preview show\..*$/,'New episode every Sunday.'],
+ [/^Three plays from the week go up as an Instagram story poll\..*$/,'Vote for Play of the Week on @upsn_live.']];
+const CUTSET=new Set(CUT);
+function trimCopy(root){if(!root)return;
+  root.querySelectorAll('p,small,span.note,div.note').forEach(el=>{if(el.children.length>2)return;const t=el.textContent.trim();
+    if(CUTSET.has(t)){el.remove();return}
+    for(const [re,to] of SWAP){if(re.test(t)){if(to===null)el.remove();else el.textContent=t.replace(re,to);return}}})}
+const _show10=show;show=function(){const r=_show10.apply(this,arguments);try{trimCopy(document.querySelector('main')||document.body)}catch(e){}return r};
 
 show();
 setInterval(()=>{if(!/update|signup|crewhub/.test(location.hash))show(true)},60000);

@@ -1295,7 +1295,7 @@ const unlocked=()=>S.crewcode&&LS.get('upsn-crew')===S.crewcode;
 views.crewhub=()=>{
   let html='<a class="back" href="#more">&lsaquo; More</a><h1 class="vt">Crew hub</h1>';
   if(!unlocked())return html+'<p class="sub">For the UPSN crew. Enter the crew code to see your games and prep.</p><form class="ed" id="codef"><label>Crew code<input id="crewcode" autocomplete="off" autocapitalize="none"></label><button class="btn sky" type="submit">Open</button><span class="msg" id="msg"></span></form>';
-  if(!me())return html+'<p class="sub">Pick your name so we can show your games. This is saved on this device.</p><div class="ed"><label>Who are you?<select id="whoami"><option value="">Choose your name</option>'+crewNames().map(n=>'<option>'+esc(n)+'</option>').join('')+'</select></label><button class="btn sky" type="button" id="whosave">Save</button><span class="msg" id="msg"></span></div>';
+  if(!me())return html+'<p class="sub">Pick your name so we can show your games. This is saved on this device.</p><div class="ed"><label>Who are you?<select id="whoami"><option value="">Choose your name</option>'+crewNames().map(n=>'<option>'+esc(n)+'</option>').join('')+'</select></label><label>Not on the list? Type your name<input id="whonew" autocomplete="name" maxlength="40" placeholder="First name"></label><button class="btn sky" type="button" id="whosave">Save</button><span class="msg" id="msg"></span></div>';
   const now=new Date(),mine=sorted().filter(g=>myRoles(g).length);
   const up=mine.filter(g=>start(g).getTime()+3*36e5>now),past=mine.filter(g=>start(g).getTime()+3*36e5<=now).reverse();
   const card=g=>{const a=asg(g),t=team(g.team),p=parts(g.date),r=myRoles(g).map(k=>ROLES.find(x=>x[0]===k)[1]).join(', ');
@@ -1439,7 +1439,7 @@ V.addEventListener('click',async e=>{
   const sh=e.target.closest('[data-share]');if(sh){const g=gameBy(sh.dataset.share);if(g)shareGame(g);return}
   const cb=e.target.closest('[data-cal]');if(cb){const i=+cb.dataset.cal,box=$('cal'+i),g=S.games[i];const open=box.hidden;box.hidden=!open;cb.setAttribute('aria-expanded',open);if(open)box.innerHTML='<button class="btn line small" type="button" data-ics="'+i+'">Apple or Outlook</button>'+'<a class="btn line small" href="'+gcal(g)+'">Google Calendar</a>';return}
   const ic=e.target.closest('[data-ics]');if(ic){const g=S.games[+ic.dataset.ics],fn='UPrep '+team(g.team).short+' vs '+g.opp.replace(/[^\w ]/g,'')+'.ics',blob=new Blob([ics(g)],{type:'text/calendar'});if(dl){try{await dl.save({filename:fn,data:blob})}catch(err){}}else{const u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download=fn;document.body.appendChild(l);l.click();setTimeout(()=>{URL.revokeObjectURL(u);l.remove()},1000)}return}
-  if(e.target.id==='whosave'){const v=$('whoami').value;if(!v){$('msg').textContent='Pick your name.';return}LS.set('upsn-me',v);show(true);return}
+  if(e.target.id==='whosave'){const t=($('whonew')&&$('whonew').value||'').trim().replace(/\s+/g,' '),v=t||$('whoami').value;if(!v){$('msg').textContent='Pick your name or type it in.';return}LS.set('upsn-me',v);show(true);return}
   if(e.target.id==='whochange'){LS.del('upsn-me');show(true);return}
   if(e.target.id==='crewlock'){LS.del('upsn-crew');LS.del('upsn-me');show(true);return}
   const cp=e.target.closest('[data-copy]');if(cp){try{await navigator.clipboard.writeText($(cp.dataset.copy).textContent);cp.textContent='Copied'}catch(err){cp.textContent='Select and copy the text above'}return}
